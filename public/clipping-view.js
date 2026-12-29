@@ -140,6 +140,7 @@
     renderPicks();
     if (fullPage) showFull(true);
     else showCrop();
+    document.body.classList.add("ready");
   }
 
   toggle.addEventListener("click", function () {

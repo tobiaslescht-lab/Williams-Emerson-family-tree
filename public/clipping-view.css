@@ -9,7 +9,8 @@ body.clip-page{margin:0;background:#2c2a26;color:#1e242b;height:100vh;height:100
 .clip-picks button[aria-pressed="true"]{background:#244775;color:#fff;border-color:#244775}
 .clip-stage{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;background:#2c2a26}
 .clip-frame{position:relative;overflow:hidden;margin:0 auto;background:#111}
-.clip-frame img{display:block;max-width:none;height:auto;user-select:none}
+.clip-frame img{display:block;max-width:none;height:auto;user-select:none;visibility:hidden}
+.clip-page.ready .clip-frame img{visibility:visible}
 .clip-page.full .clip-frame{overflow:visible;background:transparent}
 .clip-page.full .clip-frame img{width:100%;height:auto}
 @media(max-width:720px){

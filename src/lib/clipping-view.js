@@ -21,7 +21,7 @@ export function clippingViewHtml({ filename, imageUrl, boxes, driveUrl }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(title)}</title>
 <link rel="stylesheet" href="/site.css">
-<link rel="stylesheet" href="/clipping-view.css">
+<link rel="stylesheet" href="/clipping-view.css?v=2">
 </head>
 <body class="plain-page clip-page">
 ${siteBar()}
@@ -39,7 +39,7 @@ ${siteBar()}
   </div>
 </div>
 <script type="application/json" id="clip-data">${payload}</script>
-<script src="/clipping-view.js"></script>
+<script src="/clipping-view.js?v=2"></script>
 </body>
 </html>`;
 }
