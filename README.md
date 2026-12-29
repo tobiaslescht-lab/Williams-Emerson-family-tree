@@ -17,6 +17,7 @@ Replace the files in `content/` and leave the rest of the repo unchanged.
 1. Extract the new files over `content/` so these paths exist:
    - `content/family_tree.html`
    - `content/bios_deep.md` (and `content/bios_deep.pdf` if the update still includes it)
+   - `content/transcription.md`
    - `content/newspapers/`
    - `content/records/`
 2. Run `npm run sync-assets`. This copies newspaper page images into the assets folder used for hosting.
