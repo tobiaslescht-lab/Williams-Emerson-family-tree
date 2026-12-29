@@ -1,0 +1,146 @@
+FreeBMD, lead 3: marriage of Evan Owen Williams and Emma Waters, 1851-1856
+
+=== L3_mar_williams_evan_1851_1856 {'qtype': 'Marriages', 'surname': 'Williams', 'given': 'Evan', 'start': '1851', 'end': '1856'} (126) ===
+  Mar 1851 | Williams, Evan | Llandovery | 26/739 | spouse: 0
+  Mar 1851 | Williams, Evan | Anglesea | 27/481 |   | spouse: 1
+  Mar 1851 | Williams, Evan | St Geo East | 2/75 |  
+  Jun 1851 | ,  | Festiniog | 27/293 |  
+  Jun 1851 | ,  | Corwen | 27/243 |   | spouse: 0
+  Jun 1851 | ,  | Carnarvon | 27/513 |  
+  Jun 1851 | ,  | Cardiff | 26/646 |  
+  Jun 1851 | ,  | Pwllheli | 27/573 |   | spouse: 1
+  Jun 1851 | ,  | Festiniog | 27/291 |  
+  Jun 1851 | ,  | Anglesea | 27/621 |  
+  Sep 1851 | ,  | Bangor | /346 |   | spouse: 0
+  Sep 1851 | ,  | Abergavenny | 26/44 |  
+  Sep 1851 | ,  | Pwllheli | 27/437 |   | spouse: 1
+  Sep 1851 | ,  | Sheffield | 22/569 |   | spouse: 0
+  Sep 1851 | ,  | Festiniog | 27/225 |   | spouse: 1
+  Sep 1851 | ,  | Wrexham | 27/327 |   | spouse: 0
+  Sep 1851 | ,  | Neath | 26/628 |  
+  Sep 1851 | ,  | Neath | 26/639 |  
+  Dec 1851 | WILLIAMS,  | Dolgelly | 27/293 |  
+  Dec 1851 | WILLIAMS,  | Festiniog | 27/321 |   | spouse: 1
+  Dec 1851 | WILLIAMS,  | Newtown | 27/223 |   | spouse: 0
+  Dec 1851 | WILLIAMS,  | Aberayron | 27/17 |  
+  Dec 1851 | WILLIAMS,  | Marylebone | 1/193 |  
+  Dec 1851 | WILLIAMS,  | Dolgelly | 27/293 |  
+  Dec 1851 | WILLIAMS,  | Holywell | 27/431 |  
+  Dec 1851 | WILLIAMS,  | Carmarthen | 26/815 |  
+  Mar 1852 | Williams,  | Neath | 11a/443 |  
+  Mar 1852 | Williams,  | Newport M | 11a/175 |  
+  Mar 1852 | Williams,  | Bridgend | 11a/411 |  
+  Mar 1852 | Williams,  | Bridgend | 11a/407 |  
+  Mar 1852 | Williams,  | Neath | 11a/441 |  
+  Mar 1852 | Williams,  | Newtown | 11b/338 |  
+  Jun 1852 | ,  | Carmarthen | 11a/835 |  
+  Jun 1852 | ,  | Ruthin | 11b/633 |  
+  Jun 1852 | ,  | Crickhowell | 11b/213 |  
+  Jun 1852 | ,  | Anglesey | 11b/1007 |   | spouse: 1
+  Sep 1852 | WILLIAMS,  | Neath | 11a/542b |   | spouse: 0
+  Sep 1852 | Williams,  | Aberystwyth | 11b/98 |  
+  Dec 1852 | ,  | Brecknock | /235 |  
+  Dec 1852 | ,  | Llandovery | 11a/820 |  
+  Dec 1852 | ,  | Pembroke | 11a/1033 |  
+  Dec 1852 | ,  | St Asaph | 11b/648 |  
+  Dec 1852 | ,  | Bangor | 11b/867 |  
+  Dec 1852 | ,  | Dolgelly | 11b/737 |  
+  Mar 1853 | WILLIAMS,  | Swansea | 11a/511 |  
+  Mar 1853 | WILLIAMS,  | Conway | 11b/723 |   | spouse: 1
+  Mar 1853 | WILLIAMS,  | Pwllheli | 11b/637 |  
+  Mar 1853 | WILLIAMS,  | Tregaron | 11b/139 |   | spouse: 0
+  Mar 1853 | WILLIAMS,  | Narberth | 11a/699 |  
+  Mar 1853 | WILLIAMS,  | Anglesey | 11b/777 |   | spouse: 1
+  Jun 1853 | Williams,  | Aberayron | /65 |   | spouse: 0
+  Jun 1853 | Williams,  | Cardiff | 11a/402 |  
+  Jun 1853 | Williams,  | Pwllheli | 11b/793 |   | spouse: 1
+  Jun 1853 | Williams,  | Newtown | 11b/373 |   | spouse: 0
+  Jun 1853 | Williams,  | Neath | 11a/699 |  
+  Jun 1853 | Williams,  | Newcastle E. | 11b/36 |   | spouse: 1
+  Jun 1853 | Williams,  | Abergavenny | 11a/155 |   | spouse: 0
+  Jun 1853 | Williams,  | Neath | 11a/710 |  
+  Jun 1853 | Williams, Evan Owen | Kensington | 1a/202 |  
+  Sep 1853 | WILLIAMS, Evan | Pwllheli | 11b/587 |   | spouse: 1
+  Dec 1853 | ,  | Abergavenny | 11a/167 |   | spouse: 0
+  Dec 1853 | ,  | Abergavenny | 11a/82 |  
+  Dec 1853 | ,  | Cardiff | 11a/464 |  
+  Dec 1853 | , Evan Owen | Anglesey | 11b/952 |   | spouse: 1
+  Mar 1854 | , Evan | Llandovery | 11a/629 |   | spouse: 0
+  Mar 1854 | , Evan | Dolgelly | 11b/575 |  
+  Mar 1854 | , Evan | Liverpool | 8b/448 |   | spouse: 1
+  Mar 1854 | , Evan | Llanrwst | 11b/519 |   | spouse: 0
+  Jun 1854 | Williams,  | Newport M | 11a/247 |  
+  Jun 1854 | WILLIAMS,  | W. Ham | 4a/11 |   | spouse: 1
+  Jun 1854 | WILLIAMS,  | Carnarvon | 11b/871 |   | spouse: 0
+  Jun 1854 | WILLIAMS,  | Carnarvon | 11b/865 |  
+  Jun 1854 | WILLIAMS,  | Montgomery | 11b/472 |  
+  Sep 1854 | ,  | Newport M | 11a/226 |  
+  Sep 1854 | Williams,  | Neath | 11a/623 |  
+  Sep 1854 | Williams,  | Merthyr Tydfil | 11a/543 |  
+  Sep 1854 | Williams,  | Anglesey | 11b/755 |   | spouse: 1
+  Sep 1854 | Williams,  | Carnarvon | 11b/681 |   | spouse: 0
+  Sep 1854 | Williams,  | Wrexham | 11b/465 |  
+  Sep 1854 | Williams,  | Carnarvon | 11b/678 |  
+  Dec 1854 | ,  | Clifton | 6a/267 |  
+  Dec 1854 | ,  | Merthyr Tydfil | 11a/502 |  
+  Dec 1854 | ,  | W Derby | 8b/757 |   | spouse: 1
+  Dec 1854 | ,  | Wolverhampton | 6b/658 |   | spouse: 0
+  Dec 1854 | ,  | Holywell | 11b/590 |  
+  Dec 1854 | ,  | Anglesey | 11b/1038 |   | spouse: 1
+  Dec 1854 | ,  | Newport | 6a/1507 |  
+  Mar 1855 | WILLIAMS,  | Merthyr T | 11a/316 |  
+  Jun 1855 | ,  | Neath | /662 |   | spouse: 0
+  Jun 1855 | ,  | Aberayron | 11b/63 |  
+  Jun 1855 | ,  | Pwllheli | 11b/787 |   | spouse: 1
+  Jun 1855 | ,  | Llandilofawr | 11a/825 |   | spouse: 0
+  Jun 1855 | ,  | Brecknock | 11b/156a |  
+  Sep 1855 | ,  | Manchester | 8d/458 |  
+  Sep 1855 | ,  | Uttoxeter | 6b/314 |  
+  Sep 1855 | ,  | Llanfyllin | 11b/323 |  
+  Dec 1855 | ,  | Lampeter | /93 |  
+  Dec 1855 | ,  | Newtown | /411 |  
+  Dec 1855 | ,  | Cardiff | 11a/423 |  
+  Dec 1855 | ,  | Pwllheli | 11b/841 |   | spouse: 1
+  Dec 1855 | ,  | Llandilofawr | 11a/939 |   | spouse: 0
+  Dec 1855 | ,  | Pontypool | 11a/192 |  
+  Dec 1855 | ,  | Abergavenny | 11a/116 |  
+  Dec 1855 | ,  | W. Derby | 8b/684 |   | spouse: 1
+  Dec 1855 | ,  | Uttoxeter | 6b/411 |   | spouse: 0
+  Mar 1856 | Williams,  | Abergavenny | 11a/99 |  
+  Mar 1856 | Williams,  | Neath | 11a/515 |  
+  Mar 1856 | Williams,  | Neath | 11a/575 |   | spouse: 32
+  Jun 1856 | WILLIAMS,  | Bala | 11b/699 |   | spouse: 0
+  Jun 1856 | WILLIAMS,  | W Derby | 8b/707 |   | spouse: 1
+  Jun 1856 | WILLIAMS,  | Liverpool | 8b/177 |  
+  Sep 1856 | Williams,  |  | /355 |  
+  Sep 1856 | Williams,  | Birmingham | 6d/31 |   | spouse: 0
+  Sep 1856 | Williams,  | Crickhowell | 11b/199 |  
+  Sep 1856 | Williams,  | Swansea | 11a/683 |  
+  Sep 1856 | Williams,  | Pwllheli | 11b/634 |   | spouse: 1
+  Dec 1856 | ,  | Wrexham | /551 |   | spouse: 0
+  Dec 1856 | ,  | Dolgelly | /771 |  
+  Dec 1856 | ,  | Bangor | /889 |  
+  Dec 1856 | ,  | Llanfyllin | /483 |  
+  Dec 1856 | ,  | Bangor | /897 |  
+  Dec 1856 | ,  | Macclesfield | 8a/167 |  
+  Dec 1856 | ,  | Liverpool | 8b/416 |   | spouse: 1
+  Dec 1856 | ,  | Swansea | 11a/845 |   | spouse: 0
+  Dec 1856 | ,  | Swansea | 11a/841 |  
+  Dec 1856 | ,  | Llandovery | 11a/950 |  
+=== L3_mar_waters_emma_1851_1856 {'qtype': 'Marriages', 'surname': 'Waters', 'given': 'Emma', 'start': '1851', 'end': '1856'} (10) ===
+  Mar 1851 | Waters, Emma | Westminster | 1/396 | spouse: 1
+  Jun 1851 | ,  | Milton | 5/509 |   | spouse: 0
+  Dec 1852 | WATERS,  | Birmingham | 6d/125 |  
+  Mar 1853 | ,  | St Pancras | 1b/37 |   | spouse: 1
+  Jun 1853 | Waters,  | Kensington | 1a/202 |   | spouse: 0
+  Dec 1853 | ,  | Linton | 3b/1183 |  
+  Dec 1853 | ,  | Stoke D | 5b/636 |   | spouse: 1
+  Sep 1854 | ,  | Bridgend | 11a/573 |   | spouse: 0
+  Dec 1854 | WATERS, EMMA CATHERINE | WHITECHAPEL | 1C/769 |  
+  Dec 1855 | Waters, Emma | Canterbury | 2a/1021 |  
+
+PAGE Marriages Jun 1853 Kensington 1a/202
+  Jun 1853 | Cousins, Frederick | Kensington | 1a/202 | spouse: 0
+  Jun 1853 | Marsh, Margaret Sophia | Kensington | 1a/ |  
+  Jun 1853 | Waters, Emma | Kensington | 1a/ |  
+  Jun 1853 | Williams, Evan Owen | Kensington | 1a/ |  

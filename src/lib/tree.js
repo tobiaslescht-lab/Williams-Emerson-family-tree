@@ -37,7 +37,7 @@ export async function renderTreePage() {
 <div id="site-bar">
   <div class="site-title">Williams – Emerson Family Tree</div>
   <nav>
-    <a href="/bios_deep.pdf">Download bios PDF</a>
+    <a href="/bios_deep.md">Download bios</a>
     <a href="/comments">Comments &amp; corrections</a>
   </nav>
 </div>`,

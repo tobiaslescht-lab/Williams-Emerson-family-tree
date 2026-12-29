@@ -1,0 +1,40 @@
+FreeBMD, lead 2: marriage of Albert George Hartley and Elizabeth Westwood, 1890
+
+=== L2_mar_hartley_albert_1888_1892 {'qtype': 'Marriages', 'surname': 'Hartley', 'given': 'Albert', 'start': '1888', 'end': '1892'} (17) ===
+  Sep 1888 | HARTLEY, Albert | Darlington | 10a/11 | spouse: 0
+  Sep 1888 | HARTLEY, Albert | Manchester | 8d/238 |  
+  Mar 1889 | Hartley,  | Dewsbury | 9b/766 |  
+  Sep 1889 | ,  | Sheffield | 9c/689 |  
+  Sep 1889 | ,  | Haslingden | 8e/262 |  
+  Mar 1890 | , Albert George | Bradford, Y. | 9b/231 |   | spouse: 1
+  Jun 1890 | HARTLEY, Albert | Auckland | 10a/317 |   | spouse: 0
+  Jun 1890 | HARTLEY, Albert | Oldham | 8d/918 |  
+  Dec 1890 | ,  | Bradford, Y. | 9b/388 |   | spouse: 1
+  Mar 1891 | Hartley,  | Wakefield | 9c/59 |   | spouse: 0
+  Mar 1891 | Hartley,  | Blackburn | 8e/502 |  
+  Sep 1891 | HARTLEY,  | Rochdale | /98 |  
+  Sep 1891 | HARTLEY,  | Burnley | /338 |  
+  Sep 1891 | HARTLEY,  | Huddersfield | 9a/632 |  
+  Dec 1891 | , Albert Edward | Sheffield | 9c/878 |  
+  Mar 1892 | , Albert | Haslingden | 8e/145 |  
+  Jun 1892 | ,  | Bradford Y | 9b/255 |   | spouse: 1
+=== L2_mar_westwood_elizabeth_1888_1892 {'qtype': 'Marriages', 'surname': 'Westwood', 'given': 'Elizabeth', 'start': '1888', 'end': '1892'} (14) ===
+  Mar 1888 | WESTWOOD, Elizabeth | Wakefield | 9c/49 | spouse: 0
+  Sep 1888 | Westwood,  | Wolverhampton | 6b/744 |  
+  Dec 1888 | WESTWOOD,  |  | /941 |  
+  Jun 1889 | Westwood,  | Salford | 8d/255 |  
+  Jun 1889 | Westwood,  | Aston | 6d/460 |  
+  Dec 1889 | ,  | Dudley | 6c/130 |   | spouse: 1
+  Mar 1890 | ,  | Bradford,Y. | 9b/231 |  
+  Sep 1890 | WESTWOOD,  | Burnley | 8e/361 |   | spouse: 0
+  Dec 1890 | Westwood,  | Aston | 6d/517 |  
+  Sep 1891 | , Elizabeth Florence | Stourbridge | 6c/191 |  
+  Sep 1891 | , Elizabeth Mary | Lambeth | 1d/911 |  
+  Jun 1892 | WESTWOOD, Elizabeth Caroline | Kings Norton | 6c/752 |  
+  Dec 1892 | Westwood, Elizabeth | Dudley | /96 |   | spouse: 1
+  Dec 1892 | WESTWOOD, Elizabeth | Dudley | /67 |  
+=== PAGE L2_page_1890Q1_9b_231: Marriages 1890 Q1 9b/231 (4) ===
+  Mar 1890 | Frankland, Samuel | Bradford, Y. | 9b/231 | spouse: 1
+  Mar 1890 | Hartley, Albert George | Bradford, Y. | 9b/ |  
+  Mar 1890 | Hey, Ada | Bradford, Y. | 9b/ |  
+  Mar 1890 | Westwood, Elizabeth | Bradford,Y. | 9b/ |  

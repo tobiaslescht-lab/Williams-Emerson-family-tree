@@ -1,0 +1,877 @@
+FreeBMD, lead 6: births of the children of Herbert Owen Williams and Edith Jane Edwards (married Oct 1878), and a check for Una
+
+=== L6_birth_williams_Vaughan_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Vaughan', 'start': '1878', 'end': '1900'} (11) ===
+  Mar 1880 | Williams, Vaughan Owen | Luton | 3b/433 |  
+=== L6_birth_williams_Gwynne_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Gwynne', 'start': '1878', 'end': '1900'} (13) ===
+  Jun 1881 | WILLIAMS, Gwynne Evan O | Luton | 3b/462 |  
+=== L6_birth_williams_Dorothy_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Dorothy', 'start': '1878', 'end': '1900'} (763) ===
+  Mar 1881 | , Dorothy Ann |  | /911 |  
+  Sep 1883 | , Dorothy Frances | Luton | 3b/404 |  
+  Mar 1896 | , Dorothy Mary | Luton | 3b/412 |   | spouse: 0
+=== L6_birth_williams_Gladys_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Gladys', 'start': '1878', 'end': '1900'} (841) ===
+  Mar 1882 | ,  |  | /507 |  
+  Mar 1882 | ,  |  | /493 |  
+  Dec 1885 | WILLIAMS, Gladys Myfanwy | Luton | 3b/429 |  
+=== L6_birth_williams_Judith_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Judith', 'start': '1878', 'end': '1900'} (15) ===
+  Mar 1891 | WILLIAMS, Judith Mary O | Luton | 3b/452 |  
+=== L6_birth_williams_Meredyth_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Meredyth', 'start': '1878', 'end': '1900'} (1) ===
+  Jun 1894 | WILLIAMS, Meredyth Robert O | Luton | 3b/420 | spouse: 0
+=== L6_birth_williams_Una_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Una', 'start': '1878', 'end': '1900'} (6) ===
+  Jun 1892 | WILLIAMS, Una | Newport, M. | 11a/262 | spouse: 1
+  Mar 1895 | Williams, Una Beryl | Llanelly | /1103 |   | spouse: 0
+  Jun 1895 | , Una Kathleen | Shardlow | 7b/516 |  
+  Dec 1896 | , Una | Merthyr T. | 11a/707 |   | spouse: 1
+  Sep 1898 | WILLIAMS,  | Chorlton | 8c/829 |   | spouse: 0
+  Dec 1900 | Williams, Una May | Merthyr T. | 11a/781 |   | spouse: 1
+  -- all districts:
+    Jun 1892 | WILLIAMS, Una | Newport, M. | 11a/262 | spouse: 1
+    Mar 1895 | Williams, Una Beryl | Llanelly | /1103 |   | spouse: 0
+    Jun 1895 | , Una Kathleen | Shardlow | 7b/516 |  
+    Dec 1896 | , Una | Merthyr T. | 11a/707 |   | spouse: 1
+    Sep 1898 | WILLIAMS,  | Chorlton | 8c/829 |   | spouse: 0
+    Dec 1900 | Williams, Una May | Merthyr T. | 11a/781 |   | spouse: 1
+=== L6_birth_williams_Owen_1878_1900 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Owen', 'start': '1878', 'end': '1900'} (813) ===
+  Mar 1878 | Williams, Owen | Festiniog | 11b/405 | spouse: 1
+  Mar 1878 | Williams, Owen | Bangor | 11b/503 |   | spouse: 0
+  Mar 1878 | Williams, Owen | Bangor | 11b/502 |  
+  Mar 1878 | Williams, Owen | W. Derby | 8b/378 |   | spouse: 1
+  Mar 1878 | Williams, Owen | Bangor | 11b/493 |   | spouse: 0
+  Mar 1878 | Williams, Owen | Anglesey | 11b/535 |   | spouse: 1
+  Mar 1878 | Williams, Owen | Anglesey | 11b/541 |  
+  Mar 1878 | Williams, Owen | Llanrwst | 11b/367 |   | spouse: 0
+  Mar 1878 | Williams, Owen | Anglesey | 11b/536 |   | spouse: 1
+  Mar 1878 | Williams, Owen | Anglesey | 11b/539 |  
+  Mar 1878 | Williams, Owen | Bangor | 11b/502 |   | spouse: 0
+  Mar 1878 | Williams, Owen Richard | Anglesey | 11b/548 |   | spouse: 1
+  Mar 1878 | Williams, Owen Richard | Conway | 11b/513 |  
+  Mar 1878 | Williams, Owen Richard | Carnarvon | 11b/483 |   | spouse: 0
+  Jun 1878 | , Owen |  | /521 |  
+  Jun 1878 | , Owen | Pontypridd | 11a/373 |  
+  Jun 1878 | , Owen | Chorlton | 8c/835 |  
+  Jun 1878 | , Owen | Festiniog | 11b/472 |   | spouse: 1
+  Jun 1878 | , Owen | Holywell | 11b/265 |   | spouse: 0
+  Jun 1878 | , Owen | Anglesey | 11b/619 |   | spouse: 1
+  Jun 1878 | , Owen | Conway | 11b/582 |  
+  Jun 1878 | , Owen | Carnarvon | 11b/511 |   | spouse: 0
+  Jun 1878 | , Owen John | Anglesey | 11b/615 |   | spouse: 1
+  Jun 1878 | , Owen Pritchard | Anglesey | 11b/602 |  
+  Jun 1878 | , Owen Richard | Carnarvon | 11b/533 |   | spouse: 0
+  Jun 1878 | , Owen Thomas H | Stourbridge | 6c/216 |  
+  Sep 1878 | , Owen | Carnarvon | 11b/486 |  
+  Sep 1878 | , Owen | Carnarvon | 11b/500 |  
+  Sep 1878 | , Owen | Carnarvon | 11b/485 |  
+  Sep 1878 | , Owen | Festiniog | 11b/457 |   | spouse: 1
+  Sep 1878 | , Owen | Carnarvon | 11b/509 |   | spouse: 0
+  Sep 1878 | , Owen | Bangor | 11b/535 |  
+  Sep 1878 | , Owen | Anglesey | 11b/606 |   | spouse: 1
+  Sep 1878 | , Owen | Bangor | 11b/561 |   | spouse: 0
+  Sep 1878 | , Owen Caradoc | Chorlton | 8c/883 |  
+  Sep 1878 | WILLIAMS, Owen Carodoc | Chorlton | 8c/ |  
+  Sep 1878 | Williams, Owen Gilbert J | Maidstone | 2a/671 |  
+  Sep 1878 | Williams, Owen Griffith | W. Derby | 8b/276 |   | spouse: 1
+  Sep 1878 | Williams, Owen Henry | Anglesey | 11b/607 |  
+  Dec 1878 | WILLIAMS, Owen | Newcastle E. | /25 |  
+  Dec 1878 | WILLIAMS, Owen | Ruthin | /311 |   | spouse: 0
+  Dec 1878 | WILLIAMS, Owen | Conway | /519 |   | spouse: 1
+  Dec 1878 | WILLIAMS, Owen | Bangor | /502 |   | spouse: 0
+  Dec 1878 | WILLIAMS, Owen | Carnarvon | /455 |  
+  Dec 1878 | WILLIAMS, Owen | Cardigan | /8 |  
+  Dec 1878 | WILLIAMS, Owen | Anglesey | /532 |   | spouse: 1
+  Dec 1878 | WILLIAMS, Owen Humphrey | Festiniog | /409 |  
+  Dec 1878 | WILLIAMS, Owen Isaac | Llanelly | 11a/721 |   | spouse: 0
+  Dec 1878 | WILLIAMS, Owen John | Bangor | 11b/488 |  
+  Dec 1878 | WILLIAMS, Owen Stanley | W. Derby | 8b/249 |   | spouse: 1
+  Dec 1878 | WILLIAMS, Owen Willie | Bangor | 11b/502 |   | spouse: 0
+  Mar 1879 | Williams, Owen | Anglesey | /572 |   | spouse: 1
+  Mar 1879 | Williams, Owen | Walsall | 6b/698 |   | spouse: 0
+  Mar 1879 | Williams, Owen | Festiniog | 11b/423 |   | spouse: 1
+  Mar 1879 | Williams, Owen | Carnarvon | 11b/479 |   | spouse: 0
+  Mar 1879 | Williams, Owen | Anglesey | 11b/570 |   | spouse: 1
+  Mar 1879 | Williams, Owen | Carnarvon | 11b/501 |   | spouse: 0
+  Mar 1879 | Williams, Owen | Llandilofawr | 11a/804 |  
+  Mar 1879 | Williams, Owen Howard | Birmingham | 6d/252 |  
+  Mar 1879 | Williams, Owen Parry | Bangor | 11b/522 |  
+  Mar 1879 | Williams, Owen Richard | Nantwich | 8a/360 |  
+  Mar 1879 | Williams, Owen Thomas | Chorlton | 8c/850 |  
+  Jun 1879 | WILLIAMS, Owen | Pontardawe | 11a/614 |  
+  Jun 1879 | WILLIAMS, Owen | W. Derby | 8b/431 |   | spouse: 1
+  Jun 1879 | WILLIAMS, Owen | Anglesey | 11b/611 |  
+  Jun 1879 | WILLIAMS, Owen | Pwllheli | 11b/468 |  
+  Jun 1879 | WILLIAMS, Owen | Bangor | 11b/556 |   | spouse: 0
+  Jun 1879 | WILLIAMS, Owen | Bangor | 11b/535 |  
+  Jun 1879 | WILLIAMS, Owen | Carnarvon | 11b/513 |  
+  Jun 1879 | WILLIAMS, Owen | Bangor | 11b/565 |  
+  Jun 1879 | WILLIAMS, Owen George | Southampton | 2c/5 |  
+  Sep 1879 | Williams, Owen | Anglesey | 11b/567 |   | spouse: 1
+  Sep 1879 | Williams, Owen | Bangor | 11b/540 |   | spouse: 0
+  Sep 1879 | Williams, Owen | Anglesey | 11b/577 |   | spouse: 1
+  Sep 1879 | Williams, Owen | Bangor | 11b/531 |   | spouse: 0
+  Sep 1879 | Williams, Owen | Carnarvon | 11b/477 |  
+  Sep 1879 | Williams, Owen Robert | Festiniog | 11b/426 |   | spouse: 1
+  Dec 1879 | WILLIAMS, Owen |  | /390 |  
+  Dec 1879 | WILLIAMS, Owen | Swansea | 11a/580 |   | spouse: 0
+  Dec 1879 | WILLIAMS, Owen | Bangor | 11b/481 |  
+  Dec 1879 | WILLIAMS, Owen | Carnarvon | 11b/464 |  
+  Dec 1879 | WILLIAMS, Owen | Bangor | 11b/485 |  
+  Dec 1879 | WILLIAMS, Owen | Bangor | 11b/475 |  
+  Dec 1879 | WILLIAMS, Owen | Conway | 11b/512 |   | spouse: 1
+  Dec 1879 | WILLIAMS, Owen | Bangor | 11b/485 |   | spouse: 0
+  Dec 1879 | WILLIAMS, Owen | Bangor | 11b/484 |  
+  Dec 1879 | WILLIAMS, Owen | Festiniog | 11b/401 |   | spouse: 1
+  Dec 1879 | WILLIAMS, Owen Franklin | Liverpool | 8b/156 |  
+  Mar 1880 | Williams, Owen | Pwllheli | 11b/415 |  
+  Mar 1880 | Williams, Owen | Carnarvon | 11b/435 |   | spouse: 0
+  Mar 1880 | Williams, Owen | Carnarvon | 11b/495 |   | spouse: 32
+  Mar 1880 | Williams, Owen | Festiniog | 11b/396 |   | spouse: 1
+  Mar 1880 | Williams, Owen | Festiniog | 11b/382 |  
+  Mar 1880 | Williams, Owen | Anglesey | 11b/515 |  
+  Mar 1880 | Williams, Owen | Pwllheli | 11b/426 |  
+  Mar 1880 | Williams, Owen | Wrexham | 11b/287 |   | spouse: 0
+  Mar 1880 | Williams, Owen Leonard | Warwick | 6d/605 |   | spouse: 1
+  Mar 1880 | Williams, Owen Thomas | Carnarvon | 11b/430 |   | spouse: 0
+  Mar 1880 | Williams, Owen Thomas | Carnarvon | 11b/490 |   | spouse: 32
+  Jun 1880 | WILLIAMS, Owen | Wrexham | /328 |   | spouse: 0
+  Jun 1880 | WILLIAMS, Owen | Festiniog | /455 |   | spouse: 1
+  Jun 1880 | WILLIAMS, Owen | Anglesey | /610 |  
+  Jun 1880 | WILLIAMS, Owen | Anglesey | /621 |  
+  Jun 1880 | WILLIAMS, Owen | Llanrwst | /397 |   | spouse: 0
+  Jun 1880 | WILLIAMS, Owen Ellis | Bangor | /544 |  
+  Jun 1880 | WILLIAMS, Owen Richard | Carnarvon | /534 |  
+  Sep 1880 | , Owen |  | /465 |  
+  Sep 1880 | , Owen |  | /488 |  
+  Sep 1880 | , Owen | Bangor | /530 |  
+  Sep 1880 | , Owen | Carnarvon | /477 |  
+  Sep 1880 | , Owen | Carnarvon | /464 |  
+  Sep 1880 | , Owen | Carnarvon | /497 |  
+  Sep 1880 | , Owen | Carnarvon | /464 |  
+  Sep 1880 | , Owen | Carnarvon | /468 |  
+  Sep 1880 | , Owen Emmanuel | Llanelly | 11a/758 |  
+  Sep 1880 | , Owen Henry M | Bangor | 11b/511 |  
+  Sep 1880 | , Owen Jones | Bangor | 11b/531 |  
+  Sep 1880 | , Owen Stanley | Pembroke | 11a/861 |  
+  Sep 1880 | , Owen Thomas | Bangor | 11b/521 |  
+  Dec 1880 | Williams, Owen | Festiniog | /382 |   | spouse: 1
+  Dec 1880 | Williams, Owen | St. Asaph | /304 |  
+  Dec 1880 | Williams, Owen | Carnarvon | /408 |   | spouse: 0
+  Dec 1880 | Williams, Owen | Anglesey | /509 |   | spouse: 1
+  Dec 1880 | Williams, Owen | Bangor | /456 |   | spouse: 0
+  Dec 1880 | WILLIAMS, Owen | Banbury | 3a/ |   | spouse: 32
+  Dec 1880 | Williams, Owen | Festiniog | 11b/384 |   | spouse: 1
+  Dec 1880 | Williams, Owen | Llanrwst | 11b/330 |   | spouse: 0
+  Dec 1880 | Williams, Owen | Anglesey | 11b/509 |   | spouse: 1
+  Dec 1880 | Williams, Owen | Birkenhead | 8a/470A |  
+  Dec 1880 | Williams, Owen Caradoc | Conway | 11b/482 |  
+  Dec 1880 | Williams, Owen Lloyd | Festiniog | 11b/379 |  
+  Dec 1880 | Williams, Owen Richard | Anglesey | 11b/502 |  
+  Mar 1881 | WILLIAMS, Owen | Carnarvon | /442 |   | spouse: 0
+  Mar 1881 | WILLIAMS, Owen | Carnarvon | /467 |  
+  Mar 1881 | WILLIAMS, Owen | W. Derby | 8b/348 |   | spouse: 1
+  Mar 1881 | WILLIAMS, Owen | Anglesey | 11b/535 |  
+  Mar 1881 | WILLIAMS, Owen Evan | Carnarvon | 11b/437 |   | spouse: 0
+  Mar 1881 | WILLIAMS, Owen John | Keynsham | 5c/659 |  
+  Mar 1881 | WILLIAMS, Owen Trevor | Carnarvon | 11b/445 |  
+  Mar 1881 | WILLIAMS, Owen Watkin | Abingdon | 2c/300 |  
+  Jun 1881 | , Owen | Anglesey | 11b/593 |   | spouse: 1
+  Jun 1881 | , Owen | Bangor | 11b/538 |   | spouse: 0
+  Jun 1881 | , Owen | Newtown | 11b/213 |  
+  Jun 1881 | , Owen | Carnarvon | 11b/504 |  
+  Jun 1881 | , Owen John | Festiniog | 11b/466 |   | spouse: 1
+  Jun 1881 | , Owen Richard | Anglesey | 11b/594 |  
+  Jun 1881 | , Owen Robert | Pwllheli | 11b/475 |  
+  Sep 1881 | , Owen | Carnarvon | /472 |   | spouse: 0
+  Sep 1881 | , Owen | Anglesey | /551 |   | spouse: 1
+  Sep 1881 | , Owen | Bangor | /495 |   | spouse: 0
+  Sep 1881 | , Owen | Anglesey | /557 |   | spouse: 1
+  Sep 1881 | , Owen | Toxteth Park | 8b/224 |   | spouse: 0
+  Sep 1881 | , Owen Ellis | Ormskirk | 8b/814 |  
+  Sep 1881 | , Owen Haywood | Chorlton | 8c/816 |  
+  Sep 1881 | , Owen John | Carnarvon | 11b/465 |  
+  Sep 1881 | , Owen Llewellyn | Dolgelly | 11b/395 |  
+  Dec 1881 | , Owen | Pwllheli | /423 |   | spouse: 1
+  Dec 1881 | , Owen | Chester | 8a/390 |   | spouse: 0
+  Dec 1881 | , Owen | Carnarvon | 11b/427 |  
+  Dec 1881 | , Owen | Basford | 7b/121 |  
+  Dec 1881 | , Owen | Newport M | 11a/174 |  
+  Dec 1881 | , Owen | Brecknock | 11b/88 |  
+  Dec 1881 | , Owen | Anglesey | 11b/521 |   | spouse: 1
+  Dec 1881 | , Owen Lloyd | Conway | 11b/495 |  
+  Mar 1882 | , Owen | Bangor | /477 |   | spouse: 0
+  Mar 1882 | , Owen | Anglesey | /514 |   | spouse: 1
+  Mar 1882 | , Owen | Anglesey | /526 |  
+  Mar 1882 | , Owen | Anglesey | /530 |  
+  Mar 1882 | , Owen Davies | Pontypridd | 11a/387 |   | spouse: 0
+  Mar 1882 | , Owen John | Carnarvon | 11b/472 |  
+  Mar 1882 | , Owen Lloyd | Aston | 6d/255 |  
+  Mar 1882 | , Owen Richard | Anglesey | 11b/525 |   | spouse: 1
+  Mar 1882 | , Owen Thomas | Anglesey | 11b/531 |  
+  Jun 1882 | Williams, Owen | W. Derby | 8b/467 |  
+  Jun 1882 | Williams, Owen | Bangor | 11b/527 |   | spouse: 0
+  Jun 1882 | Williams, Owen | Llanrwst | 11b/387 |  
+  Jun 1882 | Williams, Owen | Anglesey | 11b/595 |   | spouse: 1
+  Jun 1882 | Williams, Owen | Machynlleth | 11b/167 |   | spouse: 0
+  Jun 1882 | Williams, Owen | Carnarvon | 11b/498 |  
+  Jun 1882 | Williams, Owen John | Anglesey | 11b/578 |   | spouse: 1
+  Sep 1882 | WILLIAMS, Owen | W. Derby | 8b/362 |  
+  Sep 1882 | WILLIAMS, Owen | Pwllheli | 11b/435 |  
+  Sep 1882 | WILLIAMS, Owen | Conway | 11b/527 |  
+  Sep 1882 | WILLIAMS, Owen | Festiniog | 11b/426 |  
+  Sep 1882 | WILLIAMS, Owen | Festiniog | 11b/424 |  
+  Sep 1882 | WILLIAMS, Owen | Bangor | 11b/493 |   | spouse: 0
+  Sep 1882 | WILLIAMS, Owen | E. Grinstead | 2b/157 |   | spouse: 1
+  Sep 1882 | WILLIAMS, Owen | Liverpool | 8b/81 |  
+  Sep 1882 | WILLIAMS, Owen | Pwllheli | 11b/432 |  
+  Sep 1882 | WILLIAMS, Owen Ellis | Carnarvon | 11b/476 |   | spouse: 0
+  Sep 1882 | WILLIAMS, Owen Garnowy | Pontardawe | 11a/640 |  
+  Sep 1882 | WILLIAMS, Owen Griffith | Carnarvon | 11b/468 |  
+  Sep 1882 | WILLIAMS, Owen Morris | Festiniog | 11b/424 |   | spouse: 1
+  Sep 1882 | WILLIAMS, Owen Moses | W. Derby | 8b/385 |  
+  Sep 1882 | WILLIAMS, Owen William | Festiniog | 11b/412 |  
+  Dec 1882 | , Owen | W. Derby | 8b/354 |  
+  Dec 1882 | , Owen | W. Derby | 8b/363 |  
+  Dec 1882 | , Owen | W. Derby | 8b/528 |  
+  Dec 1882 | , Owen | Anglesey | 11b/511 |  
+  Dec 1882 | , Owen | Llanrwst | 11b/335 |   | spouse: 0
+  Dec 1882 | , Owen | Bangor | 11b/451 |  
+  Dec 1882 | , Owen | Holywell | 11b/241 |  
+  Dec 1882 | , Owen | Carnarvon | 11b/420 |  
+  Dec 1882 | , Owen | Bangor | 11b/451 |  
+  Dec 1882 | , Owen | Anglesey | 11b/490 |   | spouse: 1
+  Dec 1882 | , Owen Ellis | Bangor | 11b/465 |   | spouse: 0
+  Dec 1882 | , Owen Griffith | Carnarvon | 11b/442 |  
+  Dec 1882 | , Owen Thomas | Carnarvon | 11b/424 |  
+  Mar 1883 | , Owen | Bangor | /484 |  
+  Mar 1883 | , Owen | Carnarvon | /453 |  
+  Mar 1883 | , Owen | Carnarvon | /464 |  
+  Mar 1883 | , Owen | Anglesey | /523 |   | spouse: 1
+  Mar 1883 | , Owen | Carnarvon | /448 |   | spouse: 0
+  Mar 1883 | , Owen Griffith | Conway | /502 |   | spouse: 1
+  Jun 1883 | , Owen | Anglesey | /577 |  
+  Jun 1883 | , Owen | Bangor | /544 |   | spouse: 0
+  Jun 1883 | , Owen | Dolgelly | /423 |  
+  Jun 1883 | , Owen | Conway | /570 |   | spouse: 1
+  Jun 1883 | , Owen | Carnarvon | /517 |   | spouse: 0
+  Jun 1883 | , Owen | Anglesey | /576 |   | spouse: 1
+  Jun 1883 | , Owen Michael | Anglesey | /599 |  
+  Jun 1883 | , Owen Thomas | Anglesey | /589 |  
+  Sep 1883 | , Owen | Conway | /472 |  
+  Sep 1883 | , Owen | St. Asaph | /305 |  
+  Sep 1883 | , Owen | Pwllheli | /403 |  
+  Sep 1883 | , Owen | Anglesey | /487 |  
+  Sep 1883 | , Owen | W. Derby | 8b/363 |  
+  Sep 1883 | , Owen | Anglesey | 11b/491 |  
+  Sep 1883 | , Owen John | Anglesey | 11b/490 |  
+  Dec 1883 | Williams, Owen | Carmarthen | 11a/821 |   | spouse: 0
+  Dec 1883 | Williams, Owen | Anglesey | 11b/470 |   | spouse: 1
+  Dec 1883 | Williams, Owen | Festiniog | 11b/349 |  
+  Dec 1883 | Williams, Owen | Bangor | 11b/425 |   | spouse: 0
+  Dec 1883 | Williams, Owen | Bangor | 11b/436 |  
+  Dec 1883 | Williams, Owen Lavender A | Merthyr T. | 11a/526 |   | spouse: 1
+  Dec 1883 | Williams, Owen Richard | Anglesey | 11b/469 |  
+  Dec 1883 | Williams, Owen Robert | Carnarvon | 11b/397 |   | spouse: 0
+  Mar 1884 | , Owen | Anglesey | /479 |   | spouse: 1
+  Mar 1884 | , Owen | Haverfordwest | 11a/937 |   | spouse: 0
+  Mar 1884 | , Owen | Carnarvon | 11b/412 |  
+  Mar 1884 | , Owen | Knighton | 11b/127 |  
+  Mar 1884 | , Owen | Anglesey | 11b/477 |   | spouse: 1
+  Mar 1884 | , Owen | Pwllheli | 11b/390 |  
+  Mar 1884 | , Owen Griffith | Carnarvon | 11b/412 |   | spouse: 0
+  Mar 1884 | , Owen Herbert | W. Derby | 8b/502 |   | spouse: 1
+  Mar 1884 | , Owen John | Helston | 5c/186 |   | spouse: 0
+  Mar 1884 | , Owen John | E. Preston | 2b/370a |   | spouse: 1
+  Mar 1884 | , Owen Thomas | Carnarvon | 11b/418 |   | spouse: 0
+  Jun 1884 | WILLIAMS, Owen | St. Asaph | /346 |   | spouse: 1
+  Jun 1884 | WILLIAMS, Owen | Anglesey | /537 |  
+  Jun 1884 | WILLIAMS, Owen | Pontardawe | 11a/717 |   | spouse: 0
+  Jun 1884 | WILLIAMS, Owen | Festiniog | 11b/400 |   | spouse: 1
+  Jun 1884 | WILLIAMS, Owen | Carnarvon | 11b/449 |   | spouse: 0
+  Jun 1884 | WILLIAMS, Owen | Carnarvon | 11b/464 |  
+  Jun 1884 | WILLIAMS, Owen | Anglesey | 11b/555 |   | spouse: 1
+  Jun 1884 | WILLIAMS, Owen Hughes | Carnarvon | 11b/476 |   | spouse: 0
+  Sep 1884 | , Owen | Conway | 11B/513 |   | spouse: 1
+  Sep 1884 | , Owen | Bangor | 11B/478 |   | spouse: 0
+  Sep 1884 | , Owen | Liverpool | 8B/82 |   | spouse: 1
+  Sep 1884 | , Owen | Bristol | 6A/20 |   | spouse: 0
+  Sep 1884 | , Owen | Festiniog | 11B/417 |   | spouse: 1
+  Sep 1884 | , Owen | Carnarvon | 11B/444 |   | spouse: 0
+  Sep 1884 | , Owen | Carnarvon | 11B/456 |  
+  Sep 1884 | , Owen | Carnarvon | 11B/473 |  
+  Sep 1884 | , Owen | Anglesey | 11B/547 |   | spouse: 1
+  Sep 1884 | , Owen Richard | Pwllheli | 11B/429 |  
+  Sep 1884 | , Owen Roberts | Carnarvon | 11B/474 |   | spouse: 0
+  Dec 1884 | Williams, Owen |  | 11b/421 |  
+  Dec 1884 | Williams, Owen |  | 11b/406 |  
+  Dec 1884 | Williams, Owen | Anglesey | 11b/482 |   | spouse: 1
+  Dec 1884 | Williams, Owen | Anglesey | 11b/480 |  
+  Dec 1884 | Williams, Owen | Anglesey | 11b/479 |  
+  Dec 1884 | Williams, Owen | Bangor | 11b/449 |   | spouse: 0
+  Dec 1884 | Williams, Owen Thomas | Swansea | 11a/759 |  
+  Mar 1885 | WILLIAMS, Owen | Prescot | 8b/738 |  
+  Mar 1885 | WILLIAMS, Owen | Bangor | 11b/483 |  
+  Mar 1885 | WILLIAMS, Owen | Festiniog | 11b/397 |   | spouse: 1
+  Mar 1885 | WILLIAMS, Owen | Festiniog | 11b/390 |  
+  Mar 1885 | WILLIAMS, Owen | Carnarvon | 11b/455 |   | spouse: 0
+  Mar 1885 | WILLIAMS, Owen John | Pwllheli | 11b/407 |   | spouse: 1
+  Jun 1885 | , Owen | Carnarvon | 11B/441 |   | spouse: 0
+  Jun 1885 | , Owen | Carnarvon | 11B/448 |  
+  Jun 1885 | , Owen | Festiniog | 11B/419 |   | spouse: 1
+  Jun 1885 | , Owen Christopher | Birmingham | 6D/153 |   | spouse: 0
+  Jun 1885 | , Owen Henry | Merthyr T. | 11A/550 |   | spouse: 1
+  Jun 1885 | , Owen Llewellyn | Durham | 10A/357 |   | spouse: 0
+  Jun 1885 | , Owen Morris | Conway | 11B/514 |   | spouse: 1
+  Jun 1885 | , Owen Thomas | Carnarvon | 11B/455 |   | spouse: 0
+  Sep 1885 | , Owen | Bangor | 11b/463 |  
+  Sep 1885 | , Owen | Festiniog | 11b/396 |   | spouse: 1
+  Sep 1885 | , Owen | Carnarvon | 11b/434 |   | spouse: 0
+  Sep 1885 | , Owen | Anglesey | 11b/504 |   | spouse: 1
+  Sep 1885 | , Owen | Carnarvon | 11b/423 |   | spouse: 0
+  Sep 1885 | , Owen Davies | Machynlleth | 11b/159 |  
+  Sep 1885 | , Owen Edward | Pwllheli | 11b/411 |   | spouse: 1
+  Sep 1885 | , Owen Griffith | Carnarvon | 11b/455 |   | spouse: 0
+  Dec 1885 | Williams, Owen | W. Derby | 8b/322 |   | spouse: 1
+  Dec 1885 | Williams, Owen | Carnarvon | 11b/437 |   | spouse: 0
+  Dec 1885 | Williams, Owen | Pwllheli | 11b/410 |   | spouse: 1
+  Dec 1885 | Williams, Owen | Festiniog | 11b/376 |  
+  Dec 1885 | Williams, Owen | Carnarvon | 11b/415 |   | spouse: 0
+  Dec 1885 | Williams, Owen | Holyhead | 11b/510 |  
+  Dec 1885 | Williams, Owen | Anglesey | 11b/489 |   | spouse: 1
+  Dec 1885 | Williams, Owen | Holyhead | 11b/509 |   | spouse: 0
+  Dec 1885 | Williams, Owen | Bangor | 11b/447 |  
+  Dec 1885 | Williams, Owen Alaw | Toxteth Park | 8b/267 |  
+  Dec 1885 | Williams, Owen David | Newtown | 11b/178 |  
+  Dec 1885 | Williams, Owen John | Holyhead | 11b/507 |  
+  Mar 1886 | WILLIAMS, Owen | Llanrwst | /323 |  
+  Mar 1886 | WILLIAMS, Owen | Bangor | /431 |  
+  Mar 1886 | WILLIAMS, Owen | Carnarvon | /417 |  
+  Mar 1886 | WILLIAMS, Owen | Bangor | /430 |  
+  Mar 1886 | WILLIAMS, Owen | Bangor | /432 |  
+  Mar 1886 | WILLIAMS, Owen | Llanrwst | /327 |  
+  Mar 1886 | WILLIAMS, Owen | Bangor | /457 |  
+  Mar 1886 | WILLIAMS, Owen | Carnarvon | /403 |  
+  Mar 1886 | WILLIAMS, Owen | Pontardawe | 11a/730 |  
+  Mar 1886 | WILLIAMS, Owen | Festiniog | 11b/363 |   | spouse: 1
+  Mar 1886 | WILLIAMS, Owen | Festiniog | 11b/383 |   | spouse: 33
+  Mar 1886 | WILLIAMS, Owen | St.Asaph | 11b/317 |   | spouse: 1
+  Mar 1886 | WILLIAMS, Owen Edward | Holyhead | 11b/485 |   | spouse: 0
+  Jun 1886 | , Owen | Anglesey | /401 |   | spouse: 33
+  Jun 1886 | Williams, Owen | Anglesey | /529 |   | spouse: 1
+  Jun 1886 | WILLIAMS, Owen | Bangor | /503 |   | spouse: 0
+  Jun 1886 | WILLIAMS, Owen | Bangor | /482 |  
+  Jun 1886 | WILLIAMS, Owen | Pwllheli | /429 |   | spouse: 1
+  Jun 1886 | WILLIAMS, Owen | Anglesey | /525 |  
+  Jun 1886 | Williams, Owen | Festiniog | /423 |  
+  Jun 1886 | WILLIAMS, Owen | Anglesey | /532 |  
+  Jun 1886 | Williams, Owen | Festiniog | /416 |  
+  Jun 1886 | WILLIAMS, Owen | Holyhead | /545 |   | spouse: 0
+  Jun 1886 | Williams, Owen | Wrexham | /305 |  
+  Jun 1886 | WILLIAMS, Owen | Wrexham | /306 |  
+  Jun 1886 | WILLIAMS, Owen John | Neath | 11a/715 |  
+  Jun 1886 | WILLIAMS, Owen Richard | Bangor | 11b/489 |  
+  Sep 1886 | Williams, Owen | Cardigan | /6 |  
+  Sep 1886 | Williams, Owen | Birkenhead | 8a/493 |   | spouse: 1
+  Sep 1886 | Williams, Owen | Oldham | 8d/620 |   | spouse: 0
+  Sep 1886 | Williams, Owen Mansfield | W.Ham | 4a/157 |   | spouse: 1
+  Sep 1886 | Williams, Owen Rowland | Bangor | 11b/485 |   | spouse: 0
+  Sep 1886 | Williams, Owen Thomas | Wrexham | 11b/304 |  
+  Dec 1886 | , Owen | Holyhead | /475 |  
+  Dec 1886 | , Owen | St Asaph | /302 |  
+  Dec 1886 | , Owen | Pwllheli | /385 |   | spouse: 1
+  Dec 1886 | , Owen Gwynne R | Wandsworth | 1d/707 |   | spouse: 0
+  Mar 1887 | WILLIAMS, Owen | Anglesey | 11b/459 |   | spouse: 1
+  Mar 1887 | WILLIAMS, Owen | Holyhead | 11b/466 |   | spouse: 0
+  Mar 1887 | WILLIAMS, Owen | Holyhead | 11b/469 |  
+  Mar 1887 | WILLIAMS, Owen | St. Asaph | 11b/303 |   | spouse: 1
+  Mar 1887 | WILLIAMS, Owen | Anglesey | 11b/464 |  
+  Mar 1887 | WILLIAMS, Owen | Carnarvon | 11b/402 |   | spouse: 0
+  Mar 1887 | WILLIAMS, Owen | Anglesey | 11b/463 |   | spouse: 1
+  Mar 1887 | WILLIAMS, Owen Glendower | Woolwich | 1d/1209 |   | spouse: 0
+  Mar 1887 | WILLIAMS, Owen Lloyd | Aston | 6d/406 |  
+  Jun 1887 | , Owen | Anglesey | 11b/500 |   | spouse: 1
+  Jun 1887 | , Owen | Holyhead | 11b/515 |   | spouse: 0
+  Jun 1887 | , Owen | Bangor | 11b/462 |  
+  Jun 1887 | , Owen | Neath | 11a/724 |  
+  Jun 1887 | , Owen | Festiniog | 11b/382 |   | spouse: 1
+  Jun 1887 | , Owen | Holyhead | 11b/515 |   | spouse: 0
+  Jun 1887 | , Owen | Holyhead | 11b/512 |  
+  Jun 1887 | , Owen | Wakefield | 9c/9 |  
+  Jun 1887 | , Owen | W. Bromwich | 6b/796 |   | spouse: 1
+  Jun 1887 | , Owen | Oswestry | 6a/695 |   | spouse: 0
+  Jun 1887 | , Owen Edward | Bangor | 11b/479 |  
+  Jun 1887 | , Owen Humphrey | Carnarvon | 11b/445 |  
+  Jun 1887 | , Owen John | Festiniog | 11b/384 |   | spouse: 1
+  Jun 1887 | , Owen Llewyllyn | Newent | 6a/265 |   | spouse: 0
+  Sep 1887 | , Owen | Bangor | 11b/465 |  
+  Sep 1887 | , Owen Arthur | Bangor | 11b/487 |  
+  Sep 1887 | , Owen Ivor | Abergavenny | 11a/56 |  
+  Sep 1887 | , Owen Lewis | Wrexham | 11b/303 |  
+  Sep 1887 | , Owen Parry | W.Derby | 8b/542 |   | spouse: 1
+  Sep 1887 | , Owen William R | Carnarvon | 11b/454 |   | spouse: 0
+  Dec 1887 | Williams, Owen | Corwen | /326 |  
+  Dec 1887 | Williams, Owen | Pwllheli | /385 |   | spouse: 1
+  Dec 1887 | Williams, Owen | Anglesey | /463 |  
+  Dec 1887 | Williams, Owen | W. Derby | 8b/466 |  
+  Dec 1887 | Williams, Owen Hughes | W. Derby | 8b/475 |  
+  Dec 1887 | Williams, Owen Jones J | Carnarvon | 11b/418 |   | spouse: 0
+  Mar 1888 | , Owen |  | /405 |  
+  Mar 1888 | , Owen | Festiniog | /383 |   | spouse: 1
+  Mar 1888 | , Owen | Bangor | /442 |   | spouse: 0
+  Mar 1888 | , Owen | Bangor | /455 |  
+  Mar 1888 | , Owen | W. Derby | 8b/358 |   | spouse: 1
+  Mar 1888 | , Owen | Llanelly | 11a/871 |   | spouse: 0
+  Mar 1888 | , Owen Eynon | Edmonton | 3a/353 |  
+  Mar 1888 | , Owen Jones | Festiniog | 11b/379 |   | spouse: 1
+  Mar 1888 | , Owen Trefferwydd | W. Derby | 8b/509 |  
+  Jun 1888 | , Owen | Bangor | 11b/471 |   | spouse: 0
+  Jun 1888 | , Owen | Narberth | 11a/962 |  
+  Jun 1888 | , Owen Elias | Conway | 11b/493 |   | spouse: 1
+  Jun 1888 | , Owen James | W. Derby | 8b/609 |  
+  Jun 1888 | , Owen Lloyd | Carnarvon | 11b/434 |   | spouse: 0
+  Jun 1888 | , Owen Thomas | Pwllheli | 11b/426 |   | spouse: 1
+  Sep 1888 | WILLIAMS, Owen | Carnarvon | /415 |   | spouse: 0
+  Sep 1888 | Williams, Owen | St Asaph | /312 |  
+  Sep 1888 | WILLIAMS, Owen | Salford | 8d/167 |  
+  Sep 1888 | WILLIAMS, Owen Cowley | Wandsworth | 1d/688 |  
+  Sep 1888 | WILLIAMS, Owen Edwards | Pwllheli | 11b/392 |   | spouse: 1
+  Dec 1888 | , Owen | Carnarvon | /396 |   | spouse: 0
+  Dec 1888 | , Owen | Holyhead | /481 |  
+  Dec 1888 | , Owen | Festiniog | /355 |   | spouse: 1
+  Dec 1888 | , Owen | Chester | 8a/392 |   | spouse: 0
+  Dec 1888 | , Owen | Wigan | 8c/105 |  
+  Dec 1888 | , Owen | Chorlton | 8c/865 |  
+  Dec 1888 | , Owen Jorwerth | Fulham | 1a/297 |  
+  Dec 1888 | , Owen Richard | Bangor | 11b/434 |  
+  Dec 1888 | , Owen Thomas | Pwllheli | 11b/376 |   | spouse: 1
+  Mar 1889 | Williams, Owen | Merthyr T. | 11a/561 |  
+  Mar 1889 | Williams, Owen | Carnarvon | 11b/400 |   | spouse: 0
+  Mar 1889 | Williams, Owen | Bangor | 11b/429 |  
+  Mar 1889 | Williams, Owen | Carnarvon | 11b/395 |  
+  Mar 1889 | Williams, Owen | Bangor | 11b/407 |  
+  Mar 1889 | Williams, Owen Evan | Conway | 11b/443 |   | spouse: 1
+  Mar 1889 | Williams, Owen Francis | Westbury S. | 6a/253 |  
+  Mar 1889 | Williams, Owen James | Westbury S. | 6a/243 |  
+  Mar 1889 | Williams, Owen John | Pontypridd | 11a/393 |   | spouse: 0
+  Mar 1889 | Williams, Owen Parry | Pwllheli | 11b/367 |   | spouse: 1
+  Mar 1889 | Williams, Owen Tudor | Pontypridd | 11a/428 |   | spouse: 0
+  Jun 1889 | WILLIAMS, Owen | Carnarvon | 11b/431 |  
+  Jun 1889 | WILLIAMS, Owen | Festiniog | 11b/400 |   | spouse: 1
+  Jun 1889 | WILLIAMS, Owen | Wigan | 8c/166 |   | spouse: 0
+  Jun 1889 | WILLIAMS, Owen | Holyhead | 11b/526 |  
+  Jun 1889 | WILLIAMS, Owen | Anglesey | 11b/506 |   | spouse: 1
+  Jun 1889 | WILLIAMS, Owen | Bangor | 11b/451 |   | spouse: 0
+  Jun 1889 | WILLIAMS, Owen James | W. Derby | 8b/408 |   | spouse: 1
+  Jun 1889 | WILLIAMS, Owen John | Holyhead | 11b/511 |   | spouse: 0
+  Jun 1889 | WILLIAMS, Owen Richard | Bangor | 11b/468 |  
+  Sep 1889 | , Owen | Narberth | 11a/959 |  
+  Sep 1889 | , Owen | Holyhead | 11b/511 |  
+  Sep 1889 | , Owen | W. Derby | 8b/331 |   | spouse: 1
+  Sep 1889 | , Owen John | Festiniog | 11b/361 |  
+  Sep 1889 | , Owen Rudolph | Birmingham | 6d/98 |   | spouse: 0
+  Sep 1889 | , Owen Thomas | Chepstow | 11a/13 |  
+  Sep 1889 | , Owen William | Llanrwst | 11b/334 |  
+  Dec 1889 | , Owen | W. Derby | 8b/456 |   | spouse: 1
+  Dec 1889 | Williams, Owen | W. Derby | 8b/466 |  
+  Dec 1889 | Williams, Owen | Anglesey | 11b/448 |  
+  Dec 1889 | Williams, Owen | Bangor | 11b/416 |   | spouse: 0
+  Dec 1889 | Williams, Owen | Holyhead | 11b/453 |  
+  Dec 1889 | Williams, Owen Caradoc | Pwllheli | 11b/361 |   | spouse: 1
+  Dec 1889 | Williams, Owen John | Pwllheli | 11b/363 |  
+  Dec 1889 | Williams, Owen John | Holyhead | 11b/450 |   | spouse: 0
+  Dec 1889 | Williams, Owen John | Carnarvon | 11b/384 |  
+  Dec 1889 | Williams, Owen Jones | Llanrwst | 11b/300 |  
+  Dec 1889 | Williams, Owen Meredith | Lampeter | 11b/39 |  
+  Dec 1889 | Williams, Owen Richard | W. Derby | 8b/440 |   | spouse: 1
+  Mar 1890 | WILLIAMS, Owen | Anglesey | 11b/466 |  
+  Mar 1890 | WILLIAMS, Owen | Festiniog | 11b/356 |  
+  Mar 1890 | WILLIAMS, Owen | Bangor | 11b/438 |   | spouse: 0
+  Mar 1890 | WILLIAMS, Owen | Pwllheli | 11b/386 |   | spouse: 1
+  Mar 1890 | WILLIAMS, Owen | Anglesey | 11b/461 |  
+  Mar 1890 | WILLIAMS, Owen | Holyhead | 11b/471 |   | spouse: 0
+  Mar 1890 | WILLIAMS, Owen | Conway | 11b/444 |   | spouse: 1
+  Mar 1890 | WILLIAMS, Owen | W. Derby | 8b/325 |  
+  Mar 1890 | WILLIAMS, Owen | Carnarvon | 11b/394 |   | spouse: 0
+  Mar 1890 | WILLIAMS, Owen Arthur | Carnarvon | 11b/408 |  
+  Mar 1890 | WILLIAMS, Owen Edward | Bangor | 11b/439 |  
+  Mar 1890 | WILLIAMS, Owen Price | Conway | 11b/448 |   | spouse: 1
+  Jun 1890 | , Owen | Anglesey | /505 |  
+  Jun 1890 | , Owen | Carnarvon | /427 |   | spouse: 0
+  Jun 1890 | , Owen | Pwllheli | /403 |   | spouse: 1
+  Jun 1890 | , Owen | Bangor | /456 |   | spouse: 0
+  Jun 1890 | , Owen | Bangor | /453 |  
+  Jun 1890 | , Owen John | Carnarvon | /449 |  
+  Jun 1890 | , Owen Thomas | Holyhead | /511 |  
+  Sep 1890 | , Owen |  | /486 |  
+  Sep 1890 | , Owen | W. Derby | 8b/296 |   | spouse: 1
+  Sep 1890 | , Owen | Carnarvon | 11b/417 |   | spouse: 0
+  Sep 1890 | , Owen | Anglesey | 11b/481 |   | spouse: 1
+  Sep 1890 | , Owen | Anglesey | 11b/476 |  
+  Sep 1890 | , Owen Arthur | Cardiff | 11a/323 |   | spouse: 0
+  Sep 1890 | , Owen Edward | Holyhead | 11b/485 |  
+  Sep 1890 | , Owen Gabriel J | Festiniog | 11b/367 |   | spouse: 1
+  Sep 1890 | , Owen George | Prescot | 8b/676 |   | spouse: 0
+  Dec 1890 | Williams, Owen | Bangor | 11b/394 |  
+  Dec 1890 | Williams, Owen | Ruthin | 11b/264 |  
+  Dec 1890 | Williams, Owen | Bangor | 11b/387 |  
+  Dec 1890 | Williams, Owen | Prescot | 8b/613 |  
+  Dec 1890 | Williams, Owen John | Gower | 11a/797 |  
+  Dec 1890 | Williams, Owen Lloyd | W. Derby | 8b/378 |   | spouse: 1
+  Dec 1890 | Williams, Owen Rex | Basford | 7b/174 |   | spouse: 0
+  Mar 1891 | WILLIAMS, Owen | Conway | 11b/454 |   | spouse: 1
+  Mar 1891 | Williams, Owen | Bangor | 11b/422 |   | spouse: 0
+  Mar 1891 | Williams, Owen | Carnarvon | 11b/392 |  
+  Mar 1891 | Williams, Owen | Festiniog | 11b/368 |   | spouse: 1
+  Mar 1891 | Williams, Owen | Pontypridd | 11a/559 |   | spouse: 0
+  Mar 1891 | Williams, Owen | Carnarvon | 11b/391 |  
+  Mar 1891 | Williams, Owen | Bangor | 11b/423 |  
+  Mar 1891 | Williams, Owen Elias | Carnarvon | 11b/399 |  
+  Mar 1891 | Williams, Owen Griffiths | Pwllheli | 11b/389 |   | spouse: 1
+  Jun 1891 | , Owen | Holyhead | /587 |   | spouse: 32
+  Jun 1891 | , Owen | Wrexham | /316 |   | spouse: 0
+  Jun 1891 | , Owen | Conway | /517 |   | spouse: 1
+  Jun 1891 | , Owen | Liverpool | 8b/55 |  
+  Jun 1891 | , Owen Free | Wycombe | 3a/732 |   | spouse: 0
+  Jun 1891 | , Owen Griffith | Bangor | 11b/479 |  
+  Sep 1891 | WILLIAMS, Owen | Aberystwith | /65 |   | spouse: 33
+  Sep 1891 | WILLIAMS, Owen David | Llanrwst | /329 |   | spouse: 0
+  Sep 1891 | WILLIAMS, Owen Percival | Holyhead | /500 |  
+  Sep 1891 | WILLIAMS, Owen Pierce | Pwllheli | /384 |   | spouse: 1
+  Sep 1891 | WILLIAMS, Owen Richard | Bangor | /446 |   | spouse: 0
+  Sep 1891 | WILLIAMS, Owen Thomas | Pwllheli | /395 |   | spouse: 1
+  Sep 1891 | WILLIAMS, Owen Washington | W. Derby | 8b/524 |  
+  Dec 1891 | Williams, Owen | Carnarvon | 11b/386 |   | spouse: 0
+  Dec 1891 | Williams, Owen | Carnarvon | 11b/391 |  
+  Dec 1891 | Williams, Owen | Neath | 11a/778 |  
+  Dec 1891 | Williams, Owen | Wirral | 8a/441 |   | spouse: 1
+  Dec 1891 | Williams, Owen Thompson | Ashton | 8d/495 |  
+  Mar 1892 | , Owen | Pwllheli | 11b/363 |  
+  Mar 1892 | , Owen | Holyhead | 11b/443 |   | spouse: 0
+  Mar 1892 | , Owen Richard | Bangor | 11b/406 |  
+  Jun 1892 | WILLIAMS, Owen | Burnley | 8e/219 |  
+  Jun 1892 | WILLIAMS, Owen | Pontardawe | 11a/873 |  
+  Jun 1892 | WILLIAMS, Owen | Pwllheli | 11b/419 |   | spouse: 1
+  Jun 1892 | WILLIAMS, Owen | Bangor | 11b/461 |   | spouse: 0
+  Jun 1892 | WILLIAMS, Owen | Holyhead | 11b/519 |  
+  Jun 1892 | WILLIAMS, Owen | Holyhead | 11b/513 |  
+  Jun 1892 | WILLIAMS, Owen Austin | Birkenhead | 8a/544a |   | spouse: 1
+  Jun 1892 | WILLIAMS, Owen Gethin | Swansea | 11a/979 |   | spouse: 0
+  Jun 1892 | WILLIAMS, Owen Phillip | Bangor | 11b/469 |  
+  Jun 1892 | WILLIAMS, Owen Tudor | Anglesey | 11b/507 |   | spouse: 1
+  Jun 1892 | WILLIAMS, Owen Wynn | Edmonton | 3a/352 |   | spouse: 0
+  Jun 1892 | WILLIAMS, Owen Wynne | Bangor | 11b/466 |  
+  Sep 1892 | Williams, Owen | Wrexham | /249 |  
+  Sep 1892 | Williams, Owen | Festiniog | /368 |   | spouse: 1
+  Sep 1892 | Williams, Owen | Merthyr T. | 11a/694 |  
+  Sep 1892 | Williams, Owen | Llanrwst | 11b/332 |   | spouse: 0
+  Sep 1892 | Williams, Owen | Bala | 11b/351 |  
+  Sep 1892 | Williams, Owen Jones | Bangor | 11b/444 |  
+  Sep 1892 | Williams, Owen Lloyd | Ruthin | 11b/298 |  
+  Sep 1892 | Williams, Owen Thomas | Aberayron | 11b/39 |  
+  Dec 1892 | , Owen | Oswestry | 6a/631 |  
+  Dec 1892 | , Owen | Neath | 11a/761 |  
+  Dec 1892 | , Owen | Bangor | 11b/421 |  
+  Dec 1892 | , Owen | Carnarvon | 11b/386 |  
+  Dec 1892 | , Owen | Holyhead | 11b/469 |  
+  Dec 1892 | , Owen | Anglesey | 11b/461 |   | spouse: 1
+  Dec 1892 | , Owen | W. Derby | 8b/572 |  
+  Dec 1892 | , Owen | Pontypool | 11a/161 |   | spouse: 0
+  Dec 1892 | , Owen Edward | Festiniog | 11b/358 |   | spouse: 1
+  Dec 1892 | , Owen Evan | Festiniog | 11b/357 |  
+  Dec 1892 | , Owen Thomas | Carnarvon | 11b/389 |   | spouse: 0
+  Dec 1892 | , Owen Thomas | Wrexham | 11b/271 |  
+  Mar 1893 | WILLIAMS, Owen | Holywell | /209 |  
+  Mar 1893 | WILLIAMS, Owen | S. Shields | 10a/787 |   | spouse: 1
+  Mar 1893 | WILLIAMS, Owen | Bangor | 11b/421 |   | spouse: 0
+  Mar 1893 | WILLIAMS, Owen | Anglesey | 11b/463 |   | spouse: 1
+  Mar 1893 | WILLIAMS, Owen | Chorlton | 8c/863 |   | spouse: 0
+  Mar 1893 | WILLIAMS, Owen Edgar | Stourbridge | 6C/210A |  
+  Mar 1893 | WILLIAMS, Owen Henry | Festiniog | 11b/367 |   | spouse: 1
+  Mar 1893 | WILLIAMS, Owen Hugh | Holyhead | 11b/475 |   | spouse: 0
+  Mar 1893 | WILLIAMS, Owen John | Carnarvon | 11b/417 |  
+  Mar 1893 | WILLIAMS, Owen John | Anglesey | 11b/473 |   | spouse: 1
+  Jun 1893 | Williams, Owen | Bangor | /465 |   | spouse: 0
+  Jun 1893 | Williams, Owen | Caistor | 7a/689 |  
+  Jun 1893 | Williams, Owen | Festiniog | 11b/395 |   | spouse: 1
+  Jun 1893 | Williams, Owen David | Bridgend | 11a/817 |   | spouse: 0
+  Jun 1893 | Williams, Owen Griffith | Festiniog | 11b/412 |   | spouse: 1
+  Jun 1893 | Williams, Owen Harper | Bolton | 8c/437 |   | spouse: 0
+  Jun 1893 | Williams, Owen Lloyd | Holyhead | 11b/535 |  
+  Jun 1893 | Williams, Owen Phillip | Holyhead | 11b/541 |  
+  Jun 1893 | Williams, Owen Stephen | W. Derby | 8b/335 |   | spouse: 1
+  Jun 1893 | Williams, Owen William | W. Ham | 4a/18 |  
+  Sep 1893 | , Owen | Barnsley | 9c/273 |   | spouse: 0
+  Sep 1893 | , Owen | Festiniog | 11b/410 |   | spouse: 1
+  Sep 1893 | , Owen | Holyhead | 11b/546 |   | spouse: 0
+  Sep 1893 | , Owen | Holyhead | 11b/543 |  
+  Sep 1893 | , Owen | Pwllheli | 11b/441 |   | spouse: 1
+  Sep 1893 | , Owen Henry | Holyhead | 11b/553 |   | spouse: 0
+  Sep 1893 | , Owen John | Bangor | 11b/496 |  
+  Dec 1893 | WILLIAMS, Owen | Llanfyllin | /183 |  
+  Dec 1893 | WILLIAMS, Owen | Hertford | 3a/536 |  
+  Dec 1893 | WILLIAMS, Owen | Bangor | 11b/415 |  
+  Dec 1893 | WILLIAMS, Owen | Festiniog | 11b/363 |   | spouse: 1
+  Dec 1893 | WILLIAMS, Owen | Anglesey | 11b/457 |  
+  Dec 1893 | WILLIAMS, Owen | Carnarvon | 11b/397 |   | spouse: 0
+  Dec 1893 | WILLIAMS, Owen | Bangor | 11b/431 |  
+  Dec 1893 | WILLIAMS, Owen Henry | Anglesey | 11b/458 |   | spouse: 1
+  Dec 1893 | WILLIAMS, Owen Prys | Holyhead | 11b/475 |   | spouse: 0
+  Dec 1893 | WILLIAMS, Owen William | Holyhead | 11b/480 |  
+  Mar 1894 | Williams, Owen | Bangor | /429 |  
+  Mar 1894 | Williams, Owen | Bangor | /426 |  
+  Mar 1894 | Williams, Owen | Holyhead | /479 |  
+  Mar 1894 | Williams, Owen | Bedwelty | 11a/115 |   | spouse: 1
+  Mar 1894 | Williams, Owen | Carnarvon | 11b/401 |   | spouse: 0
+  Mar 1894 | Williams, Owen | Anglesey | 11b/468 |   | spouse: 1
+  Mar 1894 | Williams, Owen Henry | Pwllheli | 11b/375 |  
+  Mar 1894 | Williams, Owen James | Monmouth | 11a/35 |   | spouse: 0
+  Mar 1894 | Williams, Owen Thomas | W. Derby | 8b/404 |   | spouse: 1
+  Mar 1894 | Williams, Owen Thomas | Carnarvon | 11b/418 |   | spouse: 0
+  Jun 1894 | WILLIAMS, Owen |  | /424 |  
+  Jun 1894 | WILLIAMS, Owen | Pwllheli | /392 |   | spouse: 1
+  Jun 1894 | WILLIAMS, Owen | Anglesey | /485 |  
+  Jun 1894 | WILLIAMS, Owen Arthur | St. Asaph | /311 |  
+  Jun 1894 | WILLIAMS, Owen Hugh | Toxteth Park | 8b/161 |   | spouse: 0
+  Sep 1894 | Williams, Owen | Conway | 11b/464 |   | spouse: 1
+  Sep 1894 | Williams, Owen | Llanelly | 11a/978 |   | spouse: 0
+  Sep 1894 | Williams, Owen | Holyhead | 11b/482 |  
+  Sep 1894 | Williams, Owen John | Pontardawe | 11a/830 |  
+  Sep 1894 | Williams, Owen Whittall | Leominster | 6a/492 |  
+  Dec 1894 | , Owen | Carnarvon | 11b/381 |  
+  Dec 1894 | , Owen Claud | Plympton | 5b/204 |   | spouse: 1
+  Dec 1894 | , Owen Lloyd | Anglesey | 11b/444 |  
+  Dec 1894 | , Owen Morris | Pwllheli | 11b/359 |  
+  Mar 1895 | , Owen | Holyhead | /483 |   | spouse: 0
+  Mar 1895 | , Owen | Carnarvon | /419 |  
+  Mar 1895 | , Owen Evan | Wrexham | /272 |  
+  Mar 1895 | , Owen Henry | Carnarvon | /401 |  
+  Mar 1895 | , Owen John | Bangor | /427 |  
+  Mar 1895 | , Owen John | Cardigan | /11 |  
+  Mar 1895 | , Owen Jones | Conway | /451 |   | spouse: 1
+  Mar 1895 | , Owen Richard | Conway | /462 |  
+  Mar 1895 | , Owen Thomas | Holyhead | /487 |   | spouse: 0
+  Mar 1895 | , Owen Thomas | Bangor | /433 |  
+  Mar 1895 | , Owen Thomas | Bangor | /441 |  
+  Mar 1895 | , Owen Wddyn | Llanfyllin | /181 |  
+  Jun 1895 | , Owen | Pontypridd | 11a/666 |  
+  Jun 1895 | , Owen | Bangor | 11b/483 |  
+  Jun 1895 | , Owen | Anglesey | 11b/512 |   | spouse: 1
+  Jun 1895 | , Owen | Holyhead | 11b/530 |   | spouse: 0
+  Jun 1895 | , Owen | Conway | 11b/500 |   | spouse: 1
+  Jun 1895 | , Owen | Festiniog | 11b/388 |  
+  Jun 1895 | , Owen | Holyhead | 11b/531 |   | spouse: 0
+  Jun 1895 | , Owen Llewellyn | Richmond, S. | 2a/412 |   | spouse: 1
+  Jun 1895 | , Owen Sidney | Salford | 8d/26 |   | spouse: 0
+  Jun 1895 | , Owen Thomas | Anglesey | 11b/521 |   | spouse: 1
+  Jun 1895 | , Owen Wynne | Holyhead | 11b/533 |   | spouse: 0
+  Sep 1895 | , Owen | Carnarvon | /403 |  
+  Sep 1895 | , Owen | Pwllheli | /398 |   | spouse: 1
+  Sep 1895 | , Owen | Anglesey | /490 |  
+  Sep 1895 | , Owen | Carnarvon | /416 |   | spouse: 0
+  Sep 1895 | , Owen Edward | Holyhead | /505 |  
+  Dec 1895 | , Owen | Newcastle E. | /11 |   | spouse: 1
+  Dec 1895 | , Owen | Carnarvon | /382 |   | spouse: 0
+  Dec 1895 | , Owen | Holywell | /192 |  
+  Dec 1895 | , Owen | Festiniog | /347 |   | spouse: 1
+  Dec 1895 | , Owen | Chepstow | 11a/4 |   | spouse: 0
+  Dec 1895 | , Owen | Holyhead | 11b/453 |  
+  Dec 1895 | , Owen Guy | Stepney | 1c/369 |  
+  Dec 1895 | , Owen Jeffrey | Pontardawe | 11a/836 |  
+  Mar 1896 | , Owen | Pontypridd | /648 |  
+  Mar 1896 | , Owen | Dudley | 6c/3 |   | spouse: 1
+  Mar 1896 | , Owen | Holyhead | 11b/459 |   | spouse: 0
+  Mar 1896 | , Owen John | Carnarvon | 11b/387 |  
+  Mar 1896 | , Owen Orlando | Basford | 7b/266 |  
+  Mar 1896 | , Owen Thomas | Aberystwith | 11b/51 |   | spouse: 1
+  Mar 1896 | , Owen William | Llanrwst | 11b/312 |   | spouse: 0
+  Jun 1896 | , Owen | Lanchester | 10a/322 |  
+  Jun 1896 | , Owen | Bangor | 11b/456 |  
+  Jun 1896 | , Owen | Holyhead | 11b/513 |  
+  Jun 1896 | , Owen John | Corwen | 11b/336 |  
+  Jun 1896 | , Owen Medwin | Carnarvon | 11b/438 |  
+  Jun 1896 | , Owen Rees | Carmarthen | 11a/1156 |  
+  Jun 1896 | , Owen Richard | Anglesey | 11b/500 |   | spouse: 1
+  Jun 1896 | , Owen Richard | Bangor | 11b/447 |   | spouse: 0
+  Sep 1896 | , Owen | Anglesey | /486 |   | spouse: 1
+  Sep 1896 | , Owen | Anglesey | /487 |  
+  Sep 1896 | , Owen Hughes | Pwllheli | /397 |  
+  Sep 1896 | , Owen Islwyn | Pontypridd | 11a/591 |   | spouse: 0
+  Dec 1896 | , Owen | Festiniog | 11b/385 |   | spouse: 1
+  Dec 1896 | , Owen | Holyhead | 11b/496 |   | spouse: 0
+  Dec 1896 | , Owen | Anglesey | 11b/492 |   | spouse: 1
+  Dec 1896 | , Owen | Sunderland | 10a/641 |   | spouse: 0
+  Dec 1896 | , Owen | Carnarvon | 11b/428 |  
+  Dec 1896 | , Owen Charles | Chorlton | 8c/981 |  
+  Dec 1896 | , Owen Edward | Lambeth | 1d/343 |  
+  Dec 1896 | , Owen Henry | Holyhead | 11b/508 |  
+  Dec 1896 | , Owen John | Bangor | 11b/436 |  
+  Dec 1896 | , Owen John | Festiniog | 11b/384a |   | spouse: 1
+  Dec 1896 | , Owen Lloyd | W. Derby | 8b/533 |  
+  Dec 1896 | , Owen Lloyd | Pwllheli | 11b/389 |  
+  Dec 1896 | , Owen Morris | Bethnal G. | 1c/222 |  
+  Dec 1896 | , Owen Thomas H | Pembroke | 11a/1182 |   | spouse: 0
+  Mar 1897 | , Owen | Bangor | 11b/437 |  
+  Mar 1897 | , Owen | Festiniog | 11b/367 |   | spouse: 1
+  Mar 1897 | , Owen | Pwllheli | 11b/402 |  
+  Mar 1897 | , Owen | Carnarvon | 11b/418 |   | spouse: 0
+  Mar 1897 | , Owen | Prestwich | 8d/454 |  
+  Mar 1897 | , Owen William | W. Derby | 8b/504 |   | spouse: 1
+  Jun 1897 | , Owen | Festiniog | 11b/374 |  
+  Jun 1897 | , Owen | Wigan | 8c/120 |   | spouse: 0
+  Jun 1897 | , Owen | Bangor | 11b/446 |  
+  Jun 1897 | , Owen John | Carnarvon | 11b/438 |  
+  Jun 1897 | , Owen Richard | Holyhead | 11b/504 |  
+  Sep 1897 | , Owen | Anglesey | /495 |   | spouse: 1
+  Sep 1897 | , Owen | Corwen | /348 |   | spouse: 0
+  Sep 1897 | , Owen | Anglesey | /500 |   | spouse: 1
+  Sep 1897 | , Owen Glyndrwr | Swansea | 11a/933 |   | spouse: 0
+  Sep 1897 | , Owen Griffith | Carnarvon | 11b/429 |  
+  Sep 1897 | , Owen John | Carnarvon | 11b/415 |  
+  Sep 1897 | , Owen John | Anglesey | 11b/493 |   | spouse: 1
+  Sep 1897 | , Owen John | Llanelly | 11a/1076 |   | spouse: 0
+  Sep 1897 | , Owen Jones | Bangor | 11b/447 |  
+  Sep 1897 | , Owen Lloyd | Pwllheli | 11b/394 |   | spouse: 1
+  Sep 1897 | , Owen Parry | Pwllheli | 11b/402 |  
+  Sep 1897 | , Owen Victor | Festiniog | 11b/387 |  
+  Dec 1897 | , Owen |  | /339 |  
+  Dec 1897 | , Owen | Bangor | /410 |   | spouse: 0
+  Dec 1897 | , Owen | Anglesey | /443 |   | spouse: 1
+  Dec 1897 | , Owen | Wrexham | /247 |   | spouse: 0
+  Dec 1897 | , Owen | Holyhead | /453 |  
+  Dec 1897 | , Owen | Festiniog | /334 |   | spouse: 1
+  Dec 1897 | , Owen | Festiniog | /338 |  
+  Dec 1897 | , Owen John | Swansea | 11a/977 |   | spouse: 0
+  Dec 1897 | , Owen Thomas | St. Asaph | 11b/284 |   | spouse: 1
+  Dec 1897 | , Owen Tudor | Anglesey | 11b/445 |  
+  Mar 1898 | WILLIAMS, Owen | Preston | 8e/598a |   | spouse: 0
+  Mar 1898 | WILLIAMS, Owen | Llanrwst | 11b/316 |  
+  Mar 1898 | WILLIAMS, Owen | Holyhead | 11b/483 |  
+  Mar 1898 | WILLIAMS, Owen | Pwllheli | 11b/388 |   | spouse: 1
+  Mar 1898 | WILLIAMS, Owen Ellis | Llandovery | 11a/1110 |   | spouse: 0
+  Mar 1898 | WILLIAMS, Owen Henry | Holyhead | 11b/497 |  
+  Mar 1898 | WILLIAMS, Owen John | Llanelly | 11a/1090 |  
+  Mar 1898 | WILLIAMS, Owen John | Pwllheli | 11b/385 |   | spouse: 1
+  Mar 1898 | WILLIAMS, Owen Jones | Carnarvon | 11b/399 |   | spouse: 0
+  Jun 1898 | , Owen | Bangor | /491 |  
+  Jun 1898 | , Owen | Bangor | /475 |  
+  Jun 1898 | , Owen | Newcastle L. | 6b/71 |   | spouse: 1
+  Jun 1898 | , Owen Edward | Festiniog | 11b/404 |  
+  Jun 1898 | , Owen Glendower | Plymouth | 5b/205 |   | spouse: 0
+  Jun 1898 | , Owen Griffith | W. Derby | 8b/262 |   | spouse: 1
+  Jun 1898 | , Owen Hughes | Carnarvon | 11b/444 |   | spouse: 0
+  Jun 1898 | , Owen Morris | Anglesey | 11b/536 |   | spouse: 1
+  Jun 1898 | , Owen Philip | Bangor | 11b/500 |   | spouse: 0
+  Jun 1898 | , Owen Thomas | Bangor | 11b/476 |  
+  Sep 1898 | Williams, Owen | Festiniog | /379 |   | spouse: 1
+  Sep 1898 | Williams, Owen | Carnarvon | /420 |   | spouse: 0
+  Sep 1898 | Williams, Owen | Bangor | /464 |  
+  Sep 1898 | Williams, Owen Campbell E | Bodmin | 5c/62 |  
+  Sep 1898 | Williams, Owen Henry | Portsea | 2b/455 |   | spouse: 1
+  Sep 1898 | Williams, Owen Ivor | Llanfyllin | 11b/187 |   | spouse: 0
+  Sep 1898 | Williams, Owen John | Pontypridd | 11a/530 |  
+  Dec 1898 | , Owen | Carnarvon | 11b/407 |  
+  Dec 1898 | , Owen | Bangor | 11b/420 |  
+  Dec 1898 | , Owen | Festiniog | 11b/362 |   | spouse: 1
+  Dec 1898 | , Owen Davies | Haverfordwest | 11a/1156 |   | spouse: 0
+  Dec 1898 | , Owen Glyn | Oswestry | 6a/635 |  
+  Dec 1898 | , Owen Richard | Holyhead | 11b/480 |  
+  Mar 1899 | , Owen | Bangor | /435 |  
+  Mar 1899 | , Owen | Festiniog | /344 |   | spouse: 1
+  Mar 1899 | , Owen Henry | Carnarvon | /407 |   | spouse: 0
+  Mar 1899 | , Owen Morris | Bangor | /414 |  
+  Jun 1899 | , Owen | Carnarvon | /420 |  
+  Jun 1899 | , Owen | Festiniog | /385 |   | spouse: 1
+  Jun 1899 | , Owen | St. Asaph | /322 |  
+  Jun 1899 | , Owen | Anglesey | /517 |  
+  Jun 1899 | , Owen | Llanrwst | /335 |   | spouse: 0
+  Jun 1899 | , Owen | Carnarvon | /449 |  
+  Jun 1899 | , Owen | Prestwich | 8d/344 |  
+  Jun 1899 | , Owen Henry | W. Derby | 8b/348 |   | spouse: 1
+  Jun 1899 | , Owen Hugh | Bangor | 11b/459 |   | spouse: 0
+  Jun 1899 | , Owen John | Conway | 11b/489 |   | spouse: 1
+  Jun 1899 | , Owen John | Bangor | 11b/452 |   | spouse: 0
+  Jun 1899 | , Owen John | Pwllheli | 11b/404 |   | spouse: 1
+  Jun 1899 | , Owen Richard | Pwllheli | 11b/400 |  
+  Jun 1899 | , Owen Thomas | Holyhead | 11b/526 |   | spouse: 0
+  Sep 1899 | , Owen | Bangor | /454 |  
+  Sep 1899 | , Owen | Anglesey | /501 |   | spouse: 1
+  Sep 1899 | , Owen | Carnarvon | /409 |   | spouse: 0
+  Sep 1899 | , Owen | Conway | /489 |   | spouse: 1
+  Sep 1899 | , Owen Edward | Bangor | /448 |   | spouse: 0
+  Sep 1899 | , Owen Humphreys | Conway | /470 |   | spouse: 1
+  Sep 1899 | , Owen James | St. Asaph | /313 |  
+  Sep 1899 | , Owen Morris | Holyhead | /511 |   | spouse: 0
+  Sep 1899 | , Owen Samuel J | Carnarvon | /401 |  
+  Sep 1899 | , Owen Thomas | Holyhead | /516 |  
+  Dec 1899 | WILLIAMS, Owen | Carnarvon | /393 |  
+  Dec 1899 | WILLIAMS, Owen | Carnarvon | /383 |  
+  Dec 1899 | WILLIAMS, Owen | Anglesey | /465 |   | spouse: 1
+  Dec 1899 | WILLIAMS, Owen | Carnarvon | /382 |   | spouse: 0
+  Dec 1899 | WILLIAMS, Owen Henry | Carnarvon | /403 |  
+  Dec 1899 | WILLIAMS, Owen Thomas | Festiniog | /353 |   | spouse: 1
+  Dec 1899 | WILLIAMS, Owen Thomas | Bangor | /421 |   | spouse: 0
+  Mar 1900 | , Owen | Anglesey | /479 |   | spouse: 1
+  Mar 1900 | , Owen | Llandovery | 11a/1110 |   | spouse: 32
+  Mar 1900 | Williams, Owen | Llandovery | 11a/1119 |   | spouse: 0
+  Mar 1900 | WILLIAMS, Owen | Carnarvon | 11b/413 |  
+  Mar 1900 | WILLIAMS, Owen | Bangor | 11b/431 |  
+  Mar 1900 | WILLIAMS, Owen Griffith | Pwllheli | 11b/388 |   | spouse: 1
+  Mar 1900 | WILLIAMS, Owen Harries | Llanelly | 11a/1068 |   | spouse: 0
+  Mar 1900 | WILLIAMS, Owen Horace G | S. Stoneham | 2c/73 |   | spouse: 1
+  Mar 1900 | WILLIAMS, Owen Richard | Carnarvon | 11b/411 |   | spouse: 0
+  Mar 1900 | WILLIAMS, Owen Tudor | Festiniog | 11b/373 |   | spouse: 1
+  Jun 1900 | Williams, Owen | Holyhead | /527 |   | spouse: 0
+  Jun 1900 | Williams, Owen David | Festiniog | /388 |   | spouse: 1
+  Jun 1900 | Williams, Owen Hugh | W. Derby | 8b/597 |  
+  Jun 1900 | Williams, Owen Hugh | Anglesey | 11b/511 |  
+  Jun 1900 | Williams, Owen John | Festiniog | 11b/376 |  
+  Jun 1900 | Williams, Owen John | Anglesey | 11b/510 |  
+  Jun 1900 | Williams, Owen John | Carnarvon | 11b/446 |   | spouse: 0
+  Jun 1900 | Williams, Owen Rowland | Conway | 11b/480 |   | spouse: 1
+  Sep 1900 | WILLIAMS, Owen | Holyhead | /518 |   | spouse: 0
+  Sep 1900 | WILLIAMS, Owen | Ross | 6a/481 |  
+  Sep 1900 | WILLIAMS, Owen Augustus | Barton R. | 6a/238 |   | spouse: 1
+  Sep 1900 | WILLIAMS, Owen Charles | Swansea | 11a/954 |   | spouse: 0
+  Sep 1900 | WILLIAMS, Owen Glyn | Holyhead | 11b/518 |  
+  Sep 1900 | WILLIAMS, Owen Gwilym | Carnarvon | 11b/405 |  
+  Sep 1900 | WILLIAMS, Owen Herbert | W. Derby | 8b/559 |   | spouse: 1
+  Sep 1900 | WILLIAMS, Owen John | Bangor | 11b/442 |   | spouse: 0
+  Sep 1900 | WILLIAMS, Owen Thomas | Carnarvon | 11b/405 |  
+  Dec 1900 | Williams, Owen | Holyhead | /463 |  
+  Dec 1900 | Williams, Owen | Carnarvon | /402 |  
+  Dec 1900 | Williams, Owen | Carnarvon | /391 |  
+  Dec 1900 | WILLIAMS, Owen Cecil | W. Bromwich | 6b/90 |   | spouse: 33
+  Dec 1900 | Williams, Owen Cecil | W. Bromwich | 6b/900 |   | spouse: 1
+  Dec 1900 | Williams, Owen Griffith | Swansea | 11a/977 |   | spouse: 0
+  Dec 1900 | Williams, Owen James | Cardigan | 11b/4 |  
+  Dec 1900 | Williams, Owen John | W. Derby | 8b/318 |   | spouse: 1
+  Dec 1900 | Williams, Owen John | Poplar | 1c/619 |  
+  Dec 1900 | Williams, Owen Lloyd | Festiniog | 11b/342 |  
+  Dec 1900 | Williams, Owen Roberts | Carnarvon | 11b/406 |   | spouse: 0
+=== L6_death_williams_una_1878_1910 {'qtype': 'Deaths', 'surname': 'Williams', 'given': 'Una', 'start': '1878', 'end': '1910'} (2) ===
+  Jun 1895 | Williams, Una Kathleen | Shardlow | 7b/252 | 0 | spouse: 0
+  Mar 1898 | , Una | Merthyr T. | 11a/408 | 1 | spouse: 1
+=== PAGE L6_page_birth_1880Q1_3b_433: Births 1880 Q1 3b/433 (10) ===
+  Mar 1880 | Bellamy, Walter Ernest | Luton | 3b/433 | spouse: 0
+  Mar 1880 | BOND, Edwin Hugh | Luton | 3b/ |  
+  Mar 1880 | Brandon, Louisa | Luton | 3b/ |  
+  Mar 1880 | HONEYWOOD, Oliver David | Luton | 3b/ |  
+  Mar 1880 | HORSLER, Sidney | Luton | 3b/ |  
+  Mar 1880 | MINNEY, Maud | Luton | 3b/ |  
+  Mar 1880 | SAWYER, Percy Richard | Luton | 3b/ |  
+  Mar 1880 | STICKLES, Theodore | Luton | 3b/ |  
+  Mar 1880 | WARREN, Arthur | Luton | 3b/ |  
+  Mar 1880 | Williams, Vaughan Owen | Luton | 3b/ |  
+
+FreeBMD, lead 6 continued: Una Williams births 1901-1905, all districts; Chorlton Sep 1898 page
+
+=== L6_birth_williams_una_1901_1905 {'qtype': 'Births', 'surname': 'Williams', 'given': 'Una', 'start': '1901', 'end': '1905'} (2) ===
+  Dec 1904 | WILLIAMS, Una Dorothy | Dudley | 6c/104 | spouse: 1
+  Dec 1905 | Williams, Una Griselda | Merthyr T. | 11a/783 |  
+=== PAGE L6_page_birth_1898Q3_8c_829: Births 1898 Q3 8c/829 (10) ===
+  Sep 1898 | BEESTON, Richard | Chorlton | 8c/829 | spouse: 0
+  Sep 1898 | Greenough, Ethel | Chorlton | 8c/ |  
+  Sep 1898 | HAYES, Ada | Chorlton | 8c/ |  
+  Sep 1898 | Hines, John | Chorlton | 8c/ |  
+  Sep 1898 | Jones, Arthur | Chorlton | 8c/ |  
+  Sep 1898 | Massey, Emily | Chorlton | 8c/ |  
+  Sep 1898 | McNeil, Harold Peter | Chorlton | 8c/ |  
+  Sep 1898 | Moody, Florence Ruth | Chorlton | 8c/ |  
+  Sep 1898 | Weaver, George Edward | Chorlton | 8c/ |  
+  Sep 1898 | WILLIAMS, Una | Chorlton | 8c/ |  

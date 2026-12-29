@@ -1,0 +1,135 @@
+FreeBMD, lead 4: marriage of George Edward Emerson and Mary Hannah Pickles, 1893-1897
+
+=== L4_mar_emerson_george_1893_1897 {'qtype': 'Marriages', 'surname': 'Emerson', 'given': 'George', 'start': '1893', 'end': '1897'} (8) ===
+  Dec 1894 | Emerson, George William | Goole | 9c/1353 | spouse: 0
+  Jun 1895 | , George Alfred | Holborn | 1b/1205 |  
+  Jun 1895 | , George Edward | Halifax | 9a/877 |  
+  Dec 1895 | , George Henry | Spilsby | 7a/1153 |  
+  Jun 1896 | , George | Weardale | 10a/452 |  
+  Jun 1896 | , George | Sheffield | 9c/708 |  
+  Sep 1896 | EMERSON,  | Louth | 7a/1194 |  
+  Sep 1896 | EMERSON, George Edward | Hexham | 10b/519 |  
+=== L4_mar_pickles_mary_1893_1897 {'qtype': 'Marriages', 'surname': 'Pickles', 'given': 'Mary', 'start': '1893', 'end': '1897'} (34) ===
+  Jun 1893 | Pickles, Mary | Leeds | 9b/761 | spouse: 0
+  Jun 1893 | Pickles, Mary | Wakefield | 9c/125 |  
+  Dec 1893 | ,  | Todmorden | 9a/415 |  
+  Dec 1893 | , Mary Annie | Halifax | 9a/729 |  
+  Mar 1894 | , Mary | Burnley | 8e/289 |  
+  Mar 1894 | , Mary Ellen | Burnley | 8e/328 |  
+  Jun 1894 | , Mary Alice | Rochdale | /130 |  
+  Sep 1894 | , Mary | Todmorden | 9a/403 |  
+  Sep 1894 | , Mary | Bramley | 9b/564 |   | spouse: 1
+  Sep 1894 | , Mary Ann | Bury | 8c/862 |   | spouse: 0
+  Mar 1895 | , Mary Hannah | Rochdale | 8e/67 |  
+  Jun 1895 | , Mary Elizabeth | Keighley | 9a/351 |  
+  Jun 1895 | , Mary Ellen | Oldham | 8d/1118 |  
+  Jun 1895 | , Mary Hannah | Halifax | 9a/877 |  
+  Dec 1895 | , Mary Alice |  | /857 |  
+  Dec 1895 | , Mary Ann | Hunslet | 9b/458 |  
+  Mar 1896 | PICKLES,  | Pontefract | 9c/123 |  
+  Jun 1896 | Pickles, Mary | Dewsbury | 9b/1066 |  
+  Jun 1896 | Pickles, Mary | Todmorden | 9a/430 |  
+  Jun 1896 | Pickles, Mary Elizabeth | Todmorden | 9a/429 |  
+  Sep 1896 | , Mary Alice |  | /449 |  
+  Dec 1896 | PICKLES, Mary | Rochdale | 8e/54 |  
+  Dec 1896 | PICKLES, Mary | Burnley | 8e/501 |  
+  Dec 1896 | PICKLES, Mary Ellen | N. Bierley | 9b/321 |   | spouse: 1
+  Jun 1897 | Pickles, Mary | Halifax | 9a/923 |   | spouse: 0
+  Jun 1897 | Pickles, Mary Ann | Bradford, Y. | 9b/121 |   | spouse: 1
+  Jun 1897 | Pickles, Mary Elizabeth | Wharfedale | 9a/312 |   | spouse: 0
+  Sep 1897 | , Mary Ann | Todmorden | /445 |  
+  Sep 1897 | , Mary Ann | Oldham | 8d/1042 |  
+  Dec 1897 | , Mary | Halifax | 9a/909 |  
+  Dec 1897 | , Mary Alice | Skipton | 9a/82 |  
+  Dec 1897 | , Mary Elizabeth | Stockport | 8a/59 |  
+  Dec 1897 | , Mary Elizabeth | Toxteth Park | 8b/478 |  
+  Dec 1897 | , Mary Jane | Dewsbury | 9b/1163 |  
+=== PAGE L4_page_1895Q2_9a_877: Marriages 1895 Q2 9a/877 (4) ===
+  Jun 1895 | Emerson, George Edward | Halifax | 9a/877 | spouse: 0
+  Jun 1895 | Laister, Annie | Halifax | 9a/ |  
+  Jun 1895 | Pickles, Mary Hannah | Halifax | 9a/ |  
+  Jun 1895 | Robson, Joseph | Halifax | 9a/ |  
+
+FreeBMD, lead 4 continued: the Pickles family of Halifax (William b. c.1845 Heptonstall, Hannah b. c.1843 Warley; children Fred c.1866, Mary H. c.1870 Warley, Frank c.1872, Schofield c.1878)
+
+=== L4_birth_pickles_Mary_Hannah_1868_1872 {'qtype': 'Births', 'surname': 'Pickles', 'given': 'Mary Hannah', 'start': '1868', 'end': '1872'} (7) ===
+  Jun 1868 | PICKLES, Mary Hannah | Todmorden | 9a/225 | spouse: 0
+  Dec 1869 | ,  | Halifax | 9a/467 |  
+  Sep 1872 | ,  | Todmorden | 9a/228 |   | spouse: 0
+  Dec 1872 | ,  |  | /224 |  
+=== L4_birth_pickles_Mary_H_1868_1872 {'qtype': 'Births', 'surname': 'Pickles', 'given': 'Mary H', 'start': '1868', 'end': '1872'} (7) ===
+  Jun 1868 | PICKLES, Mary Hannah | Todmorden | 9a/225 | spouse: 0
+  Dec 1869 | ,  | Halifax | 9a/467 |  
+  Sep 1872 | ,  | Todmorden | 9a/228 |   | spouse: 0
+  Dec 1872 | ,  |  | /224 |  
+=== L4_birth_pickles_Fred_1864_1868 {'qtype': 'Births', 'surname': 'Pickles', 'given': 'Fred', 'start': '1864', 'end': '1868'} (16) ===
+  Mar 1867 | Pickles, Fred Helliwell | Todmorden | /199 |  
+  Mar 1868 | , Fred | Halifax | 9a/461 |  
+  Mar 1868 | , Fred | Todmorden | 9a/199 |  
+  Mar 1868 | , Fred | Halifax | 9a/432 |  
+  Mar 1868 | , Fred | Todmorden | 9a/195 |  
+  Sep 1868 | ,  | Halifax | /518 |  
+=== L4_birth_pickles_Frank_1870_1874 {'qtype': 'Births', 'surname': 'Pickles', 'given': 'Frank', 'start': '1870', 'end': '1874'} (7) ===
+  Sep 1870 | Pickles, Frank | Halifax | 9a/519 | spouse: 0
+  Dec 1871 | PICKLES,  | Halifax | /492 |  
+  Sep 1873 | Pickles,  | Halifax | 9a/521 |  
+=== L4_birth_pickles_Schofield_1876_1880 {'qtype': 'Births', 'surname': 'Pickles', 'given': 'Schofield', 'start': '1876', 'end': '1880'} (1) ===
+  Sep 1877 | PICKLES, Schofield | Halifax | 9A/457 | spouse: 0
+=== L4_mar_pickles_william_1860_1868 {'qtype': 'Marriages', 'surname': 'Pickles', 'given': 'William', 'start': '1860', 'end': '1868'} (40) ===
+  Mar 1864 | ,  |  | /142 |  
+  Sep 1866 | PICKLES,  | Halifax | /624 |  
+  Sep 1867 | ,  | Halifax | 9a/544 |   | spouse: 0
+  Sep 1867 | ,  | Todmorden | 9a/261 |  
+  Dec 1867 | , William Thomas | Halifax | 9a/665 |  
+  Mar 1868 | Pickles, William Henrietta | Todmorden | /279 |  
+  Mar 1868 | PICKLES, William Henry | Todmorden | / |  
+  Jun 1868 | , William | Halifax | /541 |  
+  Jun 1868 | , William | Halifax | /536 |  
+=== L4_death_pickles_William_1891_1930 {'qtype': 'Deaths', 'surname': 'Pickles', 'given': 'William', 'start': '1891', 'end': '1930'} (220) ===
+  Mar 1891 | Pickles, William | Halifax | 9a/351 | 40 | spouse: 0
+  Jun 1891 | PICKLES, William Alfred | Halifax | 9a/507 | 6 | spouse: 0
+  Dec 1891 | Pickles, William | Halifax | 9a/300 | 59 | spouse: 0
+  Sep 1892 | ,  | Halifax | 9a/285 | 76
+  Mar 1893 | ,  | Halifax | 9a/343 | 74
+  Dec 1893 | ,  | Halifax | 9a/302 | 72
+  Mar 1895 | , William | Halifax | 9a/411 | 73
+  Mar 1898 | , William | Halifax | 9a/361 | 63
+  Sep 1899 | ,  | Halifax | 9a/317 | 58
+  Dec 1899 | , William Thompson | Halifax | 9a/350 | 76
+  Jun 1904 | PICKLES, William | Halifax | 9a/316 | 55
+  Jun 1904 | PICKLES, William Henry | Halifax | 9a/259 | 63
+  Jun 1905 | , William | Halifax | 9a/281 | 7
+  Mar 1907 | PICKLES, William | Halifax | 9a/315 | 70
+  Mar 1907 | Pickles, William | Halifax | 9a/ | 78
+  Jun 1908 | PICKLES, William Henry | Halifax | 9a/265 | 73
+  Jun 1909 | Pickles, William Henry | Halifax | 9a/258 | 64
+  Jun 1912 | ,  | Halifax | 9a/550 | 73
+  Mar 1913 | ,  | Halifax | 9a/526 | 59
+  Sep 1913 | ,  | Halifax | /471 | 60
+  Sep 1918 | , William | Halifax | 9a/518 | 65
+  Mar 1920 | , William H | Halifax | 9a/619 | 24
+  Sep 1921 | , William | Halifax | 9a/402 | 68 | spouse: 0
+  Jun 1922 | PICKLES, William M | Halifax | 9a/545 | 42
+  Sep 1923 | ,  | Halifax | /459 | 63
+  Mar 1924 | ,  | Halifax | 9a/638 | 42
+  Dec 1925 | , William T | Halifax | 9a/533 | 56
+  Mar 1926 | , William |  | /498 | 46
+  Jun 1927 | , William | Halifax | 9a/527 | 81
+  Mar 1929 | PICKLES,  |  | /407 | 70
+  Dec 1929 | , William | Halifax | /540 | 51
+=== L4_death_pickles_Hannah_1891_1930 {'qtype': 'Deaths', 'surname': 'Pickles', 'given': 'Hannah', 'start': '1891', 'end': '1930'} (73) ===
+  Sep 1894 | ,  |  | /124
+  Mar 1895 | , Hannah | Halifax | /369 | 52
+  Mar 1895 | , Hannah | Halifax | / | 78
+  Sep 1895 | ,  |  | /255 | 37
+  Jun 1897 | ,  | Halifax | 9a/306 | 75 | spouse: 0
+  Mar 1902 | Pickles,  | Halifax | 9a/311 | 56 | spouse: 0
+  Mar 1902 | Pickles,  | Halifax | 9a/287 | 64
+  Mar 1909 | ,  |  | /162 | 81
+  Jun 1909 | Pickles, Hannah Maria | Halifax | 9a/267 | 55 | spouse: 0
+  Dec 1910 | , Hannah E | Halifax | 9a/265 | 64 | spouse: 0
+  Jun 1917 | ,  | Halifax | 9a/592 | 68
+  Mar 1924 | Pickles, Hannah E |  | /308 | 46
+  Sep 1925 | ,  | Halifax | 9a/436 | 83 | spouse: 0
+  Jun 1928 | ,  | Halifax | 9a/531 | 72
+  Dec 1929 | , Hannah M |  | /541 | 65

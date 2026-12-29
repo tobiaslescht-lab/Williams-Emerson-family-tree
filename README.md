@@ -5,7 +5,8 @@ Public family tree site. The tree, biographies, newspaper files, and records liv
 ## Pages
 
 - `/` — family tree
-- `/bios_deep.pdf` — bios PDF
+- `/bios_deep.md` — bios document
+- `/bios_deep.pdf` — earlier bios PDF, kept if present
 - `/comments` — comments and corrections
 - `/owner` — owner review (Grok Bot sign-in)
 
@@ -13,11 +14,11 @@ Public family tree site. The tree, biographies, newspaper files, and records liv
 
 Replace the files in `content/` and leave the rest of the repo unchanged.
 
-1. Extract the new zips over `content/` so these paths exist:
+1. Extract the new files over `content/` so these paths exist:
    - `content/family_tree.html`
-   - `content/bios_deep.pdf`
+   - `content/bios_deep.md` (and `content/bios_deep.pdf` if the update still includes it)
    - `content/newspapers/`
-   - `content/records/` if the update includes records
+   - `content/records/`
 2. Run `npm run sync-assets`. This copies newspaper page images into the assets folder used for hosting.
 3. Commit the updated `content/` files except the large `.jpg` clippings, which stay out of git. The sync step puts those images in `public/__cursor/assets/`.
 4. Publish again.

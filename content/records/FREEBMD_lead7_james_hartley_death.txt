@@ -1,0 +1,21 @@
+FreeBMD, lead 7: death of James Hartley, Bradford, about 1869
+
+=== L7_death_hartley_james_1867_1871 {'qtype': 'Deaths', 'surname': 'Hartley', 'given': 'James', 'start': '1867', 'end': '1871'} (96) ===
+  Sep 1868 | HARTLEY,  | Bradford, Yk. | 9b/69 | 4 | spouse: 1
+  Jun 1869 | ,  | Bradford, Yk. | 9b/107 | 43 | spouse: 1
+  Sep 1869 | Hartley,  | Bradford, Yk. | 9b/139 | 68 | spouse: 1
+  Dec 1869 | HARTLEY, James | Bradford, Yk. | 9b/59 | 64 | spouse: 1
+  Jun 1870 | , James | Bradford, Yk. | 9b/117 | 66 | spouse: 1
+  Dec 1870 | Hartley, James Thompson | Bradford, Yk. | 9b/ | 20 | spouse: 1
+  (all districts: 96 rows)
+=== PAGE L7_page_death_1869Q2_9b_107: Deaths 1869 Q2 9b/107 (10) ===
+  Jun 1869 | BATEMAN, Ann | Bradford | 9b/107 | 42 | spouse: 0
+  Jun 1869 | Fieldhouse, Hannah | Bradford, Yk. | 9b/ | 1 | spouse: 1
+  Jun 1869 | GIDLEY, Sam | Bradford, Yk. | 9b/ | 6
+  Jun 1869 | HARTLEY, James | Bradford, Yk. | 9b/ | 43
+  Jun 1869 | HOLDING, Joseph | Bradford, Yk. | 9b/ | 75
+  Jun 1869 | NEWELL, Ann Elizabeth | Bradford, Yk. | 9b/ | 1
+  Jun 1869 | Smith, Ann Elizabeth | Bradford, Yk. | 9b/ | 0
+  Jun 1869 | SPEIGHT, Mary | Bradford, Yk. | 9b/ | 34
+  Jun 1869 | Uttley, Mary | Bradford, Yk. | 9b/ | 58
+  Jun 1869 | WREN, Daniel | Bradford,Yk. | 9b/ | 32

@@ -1,0 +1,2956 @@
+FreeBMD searches, lead 1: marriage of Thomas Simpson Emerson and Christiana Millward, 1863-1878
+
+=== L1_mar_emerson_thomas_1863_1878 {'qtype': 'Marriages', 'surname': 'Emerson', 'given': 'Thomas', 'start': '1863', 'end': '1878'} (22) ===
+  Mar 1863 | EMERSON, Thomas Ollen | Ipswich | 4A/715 | spouse: 0
+  Mar 1863 | Emerson, Thomas Olley | Ipswich | 4a/ |  
+  Jun 1863 | , Thomas | Thorne | 9c/684 |  
+  Jun 1863 | , Thomas | Lincoln | 7a/842 |  
+  Dec 1864 | ,  | Weardale | 10a/378 |  
+  Dec 1866 | EMERSON,  | Newcastle T. | 10b/9 |   | spouse: 1
+  Jun 1868 | Emerson,  | Oswestry | 6a/1255 |   | spouse: 0
+  Sep 1868 | , Thomas Edward | Thanet | 2a/1156 |  
+  Dec 1868 | EMERSON, Thomas | Weardale | 10a/336 |  
+  Mar 1870 | , Thomas Simpson | Halifax | 9a/516 |  
+  Jun 1873 | Emerson, Thomas | Weardale | 10a/502 |  
+  Sep 1873 | ,  | Eton | 3a/641 |  
+  Sep 1874 | EMERSON,  | Weardale | 10a/426 |  
+  Mar 1876 | ,  | Auckland | /225 |  
+  Dec 1876 | Emerson,  | Shoreditch | 1c/190 |  
+  Dec 1876 | Emerson,  | Islington | 1b/535 |  
+  Jun 1877 | , Thomas Crowder | Louth | 7a/1295 |  
+  Sep 1877 | EMERSON, Thomas Frederick | St. Saviour | 1d/252 |   | spouse: 1
+  Dec 1877 | Emerson, Thomas | Weardale | 10a/345 |   | spouse: 0
+  Mar 1878 | ,  |  | /285 |  
+  Jun 1878 | EMERSON,  | Gateshead | /921 |  
+  Jun 1878 | EMERSON,  | Newcastle T. | 10b/41 |   | spouse: 1
+=== L1_mar_millward_1863_1878 {'qtype': 'Marriages', 'surname': 'Millward', 'start': '1863', 'end': '1878'} (886) ===
+  Mar 1863 | Millward, Agnes Langman | E Stonehouse | 5b/543 | spouse: 1
+  Mar 1863 | Millward, Jane | Merthyr T | 11a/452 |  
+  Mar 1863 | Millward, Joseph | W Bromwich | 6b/739 |  
+  Mar 1863 | Millward, Mary Ann | Stockport | 8a/111 |   | spouse: 0
+  Mar 1863 | MILLWARD, Mary Ann | Ashbourne | 7b/583 |  
+  Mar 1863 | Millward, Owen William | Aston | 6d/230 |  
+  Mar 1863 | Millward, Richard | Canterbury | 2a/734 |  
+  Mar 1863 | Millward, Samuel | Derby | 7b/479 |  
+  Mar 1863 | Millward, William Albert | Birmingham | 6d/142 |  
+  Jun 1863 | MILLWARD, Anne Eliza | Stourbridge | 6c/265 |  
+  Jun 1863 | MILLWARD, Charles | Sheffield | 9c/442 |  
+  Jun 1863 | MILLWARD, Frances | Guisbro | 9d/668 |   | spouse: 1
+  Jun 1863 | MILLWARD, Harriet | Cleobury M | 6a/1017 |  
+  Jun 1863 | MILLWARD, Jane Smith | Wolstanton | 6b/163 |   | spouse: 0
+  Jun 1863 | MILLWARD, John | Cheadle | 6b/337 |  
+  Jun 1863 | MILLWARD, John | Derby | 7b/612 |  
+  Jun 1863 | MILLWARD, John George | Pancras | 1b/237 |  
+  Jun 1863 | Millward, Lucy | Birmingham | 6d/47 |  
+  Jun 1863 | Millward, Mary Ann | Leominster | 6a/910 |  
+  Jun 1863 | Millward, Mary Ann | Walsall | 6b/768 |  
+  Jun 1863 | Millward, Mary Ann Marshall | Mile End | 1c/1032 |   | spouse: 1
+  Jun 1863 | MILLWARD, Maryann Marshall | Mile End | 1c/ |  
+  Jun 1863 | Millward, Matthew | Ashton | 8d/821 |  
+  Jun 1863 | Millward, Robert | Ashborne | 7b/737 |  
+  Jun 1863 | Millward, Roger Gower | Northampton | 3b/113 |   | spouse: 0
+  Jun 1863 | Millward, Sarah | Dudley | 6c/88 |   | spouse: 1
+  Jun 1863 | Millward, Thomas | Stourbridge | 6c/275 |   | spouse: 0
+  Sep 1863 | , Ann | Presteigne | 11b/227 |  
+  Sep 1863 | , Charles | Mt Drayton | 6a/1227 |   | spouse: 1
+  Sep 1863 | , Elizabeth | Nottingham | 7b/237 |   | spouse: 0
+  Sep 1863 | , Elizabeth | Kidderminster | 6c/275 |  
+  Sep 1863 | , Jemima | W Bromwich | 6b/843 |   | spouse: 1
+  Sep 1863 | , John | Lambeth | 1d/517 |   | spouse: 0
+  Sep 1863 | , John | Dudley | 6c/67 |   | spouse: 1
+  Sep 1863 | , John Grant | Axbridge | 5c/970 |   | spouse: 0
+  Sep 1863 | , Lucy | Shrewsbury | 6a/1132 |  
+  Sep 1863 | MILLWARD, Mary Ann | Stourbridge | 6c/204 |  
+  Sep 1863 | MILLWARD, Mary Ann Phoebe | Islington | 1b/412 |  
+  Sep 1863 | MILLWARD, Phebe | Dudley | 6c/160 |   | spouse: 1
+  Dec 1863 | Millward, Albert | Greenwich | 1d/1027 |   | spouse: 0
+  Dec 1863 | Millward, Alice | Bolton | 8c/263 |  
+  Dec 1863 | Millward, Betsey | Kings N | 6c/836 |   | spouse: 1
+  Dec 1863 | Millward, Emma | Birmingham | 6d/144 |   | spouse: 0
+  Dec 1863 | Millward, George | Wolverhampton | 6b/658 |  
+  Dec 1863 | Millward, James | Kidderminster | 6c/423 |  
+  Dec 1863 | Millward, John | Dudley | 6c/227 |   | spouse: 1
+  Dec 1863 | Millward, Mary Ann | Aston | 6d/448 |   | spouse: 0
+  Dec 1863 | Millward, Richard | Shiffnal | 6a/1197 |   | spouse: 1
+  Dec 1863 | Millward, Thomas | Ashborne | 7b/912 |  
+  Dec 1863 | Millward, Thomas | Dudley | 6c/105 |  
+  Mar 1864 | , Caroline | Kidderminster | /310 |   | spouse: 0
+  Mar 1864 | , Emily | Stourbridge | /257 |  
+  Mar 1864 | , Hannah | Kendal | 10b/805 |   | spouse: 1
+  Mar 1864 | , Harriet | Leek | 6b/319 |   | spouse: 0
+  Mar 1864 | , Harriett | Aston | 6d/272 |  
+  Mar 1864 | , Jacob | Dudley | 6c/26 |   | spouse: 1
+  Mar 1864 | , John | Bromsgrove | 6c/503 |   | spouse: 0
+  Mar 1864 | , John | Derby | 7b/542 |  
+  Mar 1864 | , Joseph | Dudley | 6c/3 |   | spouse: 1
+  Mar 1864 | , Louisa | Leek | 6b/334 |   | spouse: 0
+  Mar 1864 | , Lydia | W London | 1c/72 |   | spouse: 1
+  Mar 1864 | , Mary Ann | Stourbridge | 6c/253 |   | spouse: 0
+  Mar 1864 | , Mary Ann | Dudley | 6c/2 |   | spouse: 1
+  Mar 1864 | , Richard | Birmingham | 6d/112 |   | spouse: 0
+  Mar 1864 | , Sarah | Sheffield | 9c/291 |  
+  Mar 1864 | , Sarah Jane | Stoke D | 5b/541 |   | spouse: 1
+  Mar 1864 | , Thomas | Ashborne | 7b/627 |  
+  Mar 1864 | , Walter | Bromsgrove | 6c/501 |   | spouse: 0
+  Jun 1864 | , Daniel | Kings N | /610 |   | spouse: 1
+  Jun 1864 | , Edwin | Dudley | /72 |  
+  Jun 1864 | , Ellen | Kings N | /652 |  
+  Jun 1864 | , Emma Jane | Kings N | /610 |  
+  Jun 1864 | , Fanny | Liverpool | 8b/142 |  
+  Jun 1864 | , Francis | Birmingham | 6d/158 |   | spouse: 0
+  Jun 1864 | , Harriet | Halifax | 9a/643 |  
+  Jun 1864 | , Harriett | Wolverhampton | 6b/718 |  
+  Jun 1864 | , John | Stourbridge | 6c/250 |  
+  Jun 1864 | , Joseph | Bolton | 8c/289 |  
+  Jun 1864 | , Mary Ann | Manchester | 8d/330 |  
+  Jun 1864 | , Sarah | Birmingham | 6d/171 |  
+  Jun 1864 | , Sarah Ann | Cardiff | 11a/373 |  
+  Sep 1864 | MILLWARD, Booth | Stockport | 8a/78 |  
+  Sep 1864 | MILLWARD, Clara | Gt Boughton | 8a/549 |   | spouse: 1
+  Sep 1864 | MILLWARD, Edward | W. Bromwich | 6b/922 |  
+  Sep 1864 | Millward, Eliza | Kidderminster | 6c/265a |   | spouse: 32
+  Sep 1864 | MILLWARD, Eliza | Kidderminster | 6c/266a |  
+  Sep 1864 | MILLWARD, Elizabeth | Bethnal Gn | 1c/698 |   | spouse: 1
+  Sep 1864 | MILLWARD, Elizabeth | Birmingham | 6d/299 |   | spouse: 0
+  Sep 1864 | MILLWARD, Frederick | Birmingham | 6d/132 |  
+  Sep 1864 | MILLWARD, Frederick William | Birmingham | 6d/67 |  
+  Sep 1864 | MILLWARD, Hannah | Leek | 6b/329 |  
+  Sep 1864 | MILLWARD, Jane | W. Bromwich | 6b/909 |   | spouse: 1
+  Sep 1864 | MILLWARD, Jane | Stockport | 8a/147 |   | spouse: 0
+  Sep 1864 | MILLWARD, Martha Amelia | E London | 1c/55 |   | spouse: 1
+  Sep 1864 | MILLWARD, Sarah Ann | Pancras | 1b/130 |   | spouse: 0
+  Sep 1864 | MILLWARD, Victoria | Kings N. | 6c/620 |   | spouse: 1
+  Dec 1864 | Millward, Ann Elizabeth | Kings N | /709 |  
+  Dec 1864 | Millward, Elizabeth | Aston | 6d/416 |   | spouse: 0
+  Dec 1864 | Millward, Hannah | Dudley | 6c/240 |   | spouse: 1
+  Dec 1864 | Millward, James | W Bromwich | 6b/1037 |  
+  Dec 1864 | Millward, James | Kidderminster | 6c/352 |   | spouse: 0
+  Dec 1864 | Millward, Louisa | Stourbridge | 6c/286 |  
+  Dec 1864 | Millward, Maria | Liverpool | 8b/417 |   | spouse: 1
+  Dec 1864 | Millward, Martha | Lambeth | 1d/459 |   | spouse: 0
+  Dec 1864 | Millward, Mary Ann | Stoke T | 6b/276 |   | spouse: 1
+  Dec 1864 | Millward, Mary Ann | Dudley | 6c/64 |  
+  Mar 1865 | , Ann | Aston | 6d/320 |   | spouse: 0
+  Mar 1865 | , Caroline | Kings N | 6c/464 |   | spouse: 1
+  Mar 1865 | , Eliza | Birmingham | 6d/132 |   | spouse: 0
+  Mar 1865 | , Harriett | Derby | 7b/473 |  
+  Mar 1865 | , Henry | Kings N | 6c/501 |   | spouse: 1
+  Mar 1865 | , Lewis | Stockport | 8a/71 |   | spouse: 0
+  Mar 1865 | , Mary Ann | Sheffield | 9c/293 |  
+  Jun 1865 | , Elizabeth | Macclesfield | 8a/178 |  
+  Jun 1865 | , Elizabeth | Macclesfield | 8a/147 |  
+  Jun 1865 | , Elizabeth | St Asaph | 11b/692 |  
+  Jun 1865 | , Emma | Richmond S | 2a/379 |   | spouse: 1
+  Jun 1865 | , Henry | Walsall | 6B/727 |   | spouse: 0
+  Jun 1865 | , James | Birmingham | 6D/223 |  
+  Jun 1865 | , Jane | Merthyr T. | 11a/511 |   | spouse: 1
+  Jun 1865 | , Joseph Richards | Stourbridge | 6C/228 |   | spouse: 0
+  Jun 1865 | , Lydia | Leek | 6B/328a |  
+  Jun 1865 | , Mary Isabella | Newcastle T. | 10B/48 |   | spouse: 1
+  Jun 1865 | , Patrick | Durham | 10a/406 |   | spouse: 0
+  Jun 1865 | , Richard | Bridgend | 11a/648 |  
+  Jun 1865 | , Thomas | Marylebone | 1a/882 |  
+  Jun 1865 | , Thomas | Dudley | 6C/105 |   | spouse: 1
+  Jun 1865 | , Thomas Frederick | Liverpool | 8B/17 |   | spouse: 33
+  Sep 1865 | , Edward Albert | Bethnal Gn | 1c/724 |   | spouse: 1
+  Sep 1865 | , Elizabeth | Kings N | 6c/565 |  
+  Sep 1865 | , Henry | Mt Drayton | 6a/1245 |  
+  Sep 1865 | , Isaac | Kidderminster | 6c/319 |   | spouse: 0
+  Sep 1865 | , James | Shoreditch | 1c/436 |  
+  Sep 1865 | MILLWARD, JAMES | WELLINGTON SH | 6A/1285 |   | spouse: 1
+  Sep 1865 | Millward, James | Bedford | 3b/505 |   | spouse: 0
+  Sep 1865 | MILLWARD, PHEBE MARIA | BIRMINGHAM | 6D/205 |  
+  Sep 1865 | Millward, Phoebe Maria | Birmingham | 6d/ |  
+  Sep 1865 | Millward, Rebecca | Islington | 1b/475 |  
+  Sep 1865 | Millward, Robert | Bangor | 11b/773 |  
+  Sep 1865 | Millward, Thomas | Mansfield | 7b/58 |  
+  Sep 1865 | Millward, William | Congleton | 8a/362 |  
+  Dec 1865 | , Charles | Cheadle | 6b/487 |  
+  Dec 1865 | , Elizabeth | Sheffield | 9c/447 |  
+  Dec 1865 | , Emma | Burton | 6b/553 |   | spouse: 1
+  Dec 1865 | , James | Stoke T | 6b/297 |  
+  Dec 1865 | , Jane | Pontypridd | 11a/548 |   | spouse: 0
+  Dec 1865 | , Louis | Congleton | 8a/419 |  
+  Dec 1865 | , Mary | Gt. Boughton | 8a/522 |   | spouse: 1
+  Dec 1865 | , Mary Ann | Stourbridge | 6c/398 |   | spouse: 0
+  Dec 1865 | , Rhoda Price | Merthyr T | 11a/597 |   | spouse: 1
+  Dec 1865 | , Sarah | Kidderminster | 6c/413 |   | spouse: 0
+  Dec 1865 | , Thomas | Stoke T | 6b/297 |   | spouse: 1
+  Dec 1865 | , William | Colchester | 4a/486 |   | spouse: 0
+  Mar 1866 | MILLWARD, Edward | Derby | 7b/492 |  
+  Mar 1866 | MILLWARD, Ellen | Bedminster | 5c/1093 |  
+  Mar 1866 | MILLWARD, Evan | Bristol | 6a/63 |  
+  Mar 1866 | MILLWARD, George | Leek | 6b/299 |  
+  Mar 1866 | MILLWARD, Hannah | Stourbridge | 6c/203 |  
+  Mar 1866 | MILLWARD, Henry | Sheffield | 9c/384 |  
+  Mar 1866 | MILLWARD, James | Salford | 8d/56 |  
+  Mar 1866 | MILLWARD, Jane | Pontypridd | 11a/415 |  
+  Mar 1866 | MILLWARD, John | Wolstanton | 6b/127 |  
+  Mar 1866 | MILLWARD, Joseph | Birmingham | 6d/173 |  
+  Mar 1866 | MILLWARD, Lucy | Bedford | 3b/393 |  
+  Mar 1866 | MILLWARD, Mary J | Sheffield | 9c/390 |  
+  Mar 1866 | MILLWARD, Sarah | Birmingham | 6d/112 |  
+  Mar 1866 | MILLWARD, Susanna | Birmingham | 6d/70 |  
+  Mar 1866 | MILLWARD, Thomas | Dudley | 6c/96 |   | spouse: 1
+  Mar 1866 | MILLWARD, William | Wolstanton | 6b/138 |   | spouse: 0
+  Jun 1866 | Millward, Agnes | Portsea | 2b/782 |   | spouse: 1
+  Jun 1866 | Millward, Ann | Wolstanton | 6b/203 |   | spouse: 0
+  Jun 1866 | Millward, Edward J | Mile End | 1c/1109 |   | spouse: 1
+  Jun 1866 | Millward, Edward J | W. Derby | 8b/733 |  
+  Jun 1866 | Millward, Elizabeth | Bethnal Green | 1c/719 |   | spouse: 0
+  Jun 1866 | Millward, Emma | Leicester | 7a/356 |   | spouse: 1
+  Jun 1866 | Millward, Fanny | Mile End | 1c/1121 |  
+  Jun 1866 | Millward, Hannah | Stoke T. | 6b/227 |  
+  Jun 1866 | Millward, James | Wakefield | 9c/71 |   | spouse: 0
+  Jun 1866 | Millward, James | Kidderminster | 6c/363 |  
+  Jun 1866 | Millward, James | Dudley | 6c/80 |   | spouse: 1
+  Jun 1866 | Millward, James | Wharfedale | 9a/209 |   | spouse: 0
+  Jun 1866 | Millward, Jane E M | Mile End | 1c/1143 |   | spouse: 1
+  Jun 1866 | Millward, Maria | Aston | 6d/450 |   | spouse: 0
+  Jun 1866 | Millward, Mary | Dudley | 6c/5 |   | spouse: 1
+  Jun 1866 | Millward, Sarah | Birmingham | 6d/228 |   | spouse: 0
+  Jun 1866 | Millward, William | Ashton | 8d/891 |   | spouse: 1
+  Jun 1866 | Millward, William | Derby | 7b/633 |   | spouse: 0
+  Jun 1866 | Millward, William R | Stourbridge | 6c/261 |  
+  Sep 1866 | MILLWARD, Arthur | Aston | 6d/333 |  
+  Sep 1866 | MILLWARD, Eliza | Birkenhead | 8a/588 |   | spouse: 1
+  Sep 1866 | MILLWARD, Elizabeth M | Wolverhampton | 6b/554 |   | spouse: 0
+  Sep 1866 | MILLWARD, Frederick | Birmingham | 6d/12 |  
+  Sep 1866 | MILLWARD, John | Nantwich | 8a/421 |  
+  Sep 1866 | MILLWARD, John | Birmingham | 6d/248 |  
+  Sep 1866 | MILLWARD, Joseph | Dudley | 6c/67 |   | spouse: 1
+  Sep 1866 | MILLWARD, Martha | Basford | 7b/200 |   | spouse: 0
+  Sep 1866 | MILLWARD, Mary A | Cardiff | 11a/376 |  
+  Sep 1866 | MILLWARD, Mary A | Birmingham | 6d/176 |  
+  Sep 1866 | MILLWARD, Rachel | Aston | 6d/423 |  
+  Sep 1866 | MILLWARD, Robert | Bermondsey | 1d/57 |  
+  Sep 1866 | MILLWARD, Sarah | Aston | 6d/387 |  
+  Sep 1866 | MILLWARD, Sarah | Kidderminster | 6c/306 |  
+  Sep 1866 | MILLWARD, William | Stone | 6b/57 |  
+  Sep 1866 | MILLWARD, William H | Stourbridge | 6c/225 |  
+  Dec 1866 | , Alfred G | S. Stoneham | 2c/142 |   | spouse: 1
+  Dec 1866 | , Ann | Stourbridge | 6c/259 |   | spouse: 0
+  Dec 1866 | , Edward | Mansfield | 7b/133 |  
+  Dec 1866 | , Eliza | Bromsgrove | 6c/701 |  
+  Dec 1866 | , Elizabeth G | N. Witchford | 3b/1315 |   | spouse: 1
+  Dec 1866 | , Ellen | Ashborne | 7b/919 |  
+  Dec 1866 | , Emma | Shoreditch | 1c/449 |   | spouse: 0
+  Dec 1866 | , Isaiah | Birmingham | 6d/83 |  
+  Dec 1866 | , Jane | W. Bromwich | 6b/943 |   | spouse: 1
+  Dec 1866 | , Jane | Birmingham | 6d/22 |   | spouse: 0
+  Dec 1866 | , Sarah | W. Bromwich | 6b/1043 |   | spouse: 1
+  Dec 1866 | , Sarah | Stoke T. | 6b/259 |  
+  Dec 1866 | , Titus | Aston | 6d/405 |   | spouse: 0
+  Mar 1867 | Millward, Alice Mary | Cambridge | 3b/633 |  
+  Mar 1867 | Millward, Alice Sophia | Greenwich | 1d/745 |  
+  Mar 1867 | Millward, Charlotte | W. Bromwich | 6b/755 |   | spouse: 1
+  Mar 1867 | Millward, Edward John | Bristol | 6a/4 |   | spouse: 0
+  Mar 1867 | Millward, Eliza Jane | Clifton | 6a/192 |  
+  Mar 1867 | Millward, Ellen | Birmingham | 6d/157 |  
+  Mar 1867 | Millward, Emma | King's N. | 6c/456 |   | spouse: 1
+  Mar 1867 | Millward, Hannah | Stourbridge | 6c/157 |   | spouse: 0
+  Mar 1867 | Millward, James | Manchester | 8d/596 |  
+  Mar 1867 | Millward, John | Birmingham | 6d/196 |  
+  Mar 1867 | Millward, John | Kidderminster | 6c/195 |  
+  Mar 1867 | Millward, William | Birmingham | 6d/139 |  
+  Mar 1867 | Millward, William | Stoke T. | 6b/204 |   | spouse: 1
+  Mar 1867 | Millward, William Grant | Marylebone | 1a/860 |   | spouse: 0
+  Jun 1867 | MILLWARD, Elizabeth | Stoke T. | 6b/273 |   | spouse: 1
+  Jun 1867 | MILLWARD, James | Dudley | 6c/25 |  
+  Jun 1867 | MILLWARD, James | Holbeck | 9b/385 |   | spouse: 0
+  Jun 1867 | MILLWARD, James | Cleobury M. | 6a/1019 |   | spouse: 1
+  Jun 1867 | MILLWARD, James | King's N. | 6c/586 |  
+  Jun 1867 | MILLWARD, Mark | King's N. | 6c/ |  
+  Jun 1867 | MILLWARD, Mary Jane | Aston | 6d/285 |   | spouse: 0
+  Jun 1867 | MILLWARD, William | Cheadle | 6b/333 |  
+  Jun 1867 | MILLWARD, William | Aston | 6d/291 |  
+  Sep 1867 | , Adam | Greenwich | 1d/1028 |  
+  Sep 1867 | , Alice | Kensington | 1a/224 |  
+  Sep 1867 | , David | Cardiff | 11a/329 |  
+  Sep 1867 | , Edward | Conway | 11b/738 |   | spouse: 1
+  Sep 1867 | , Isaac | Dudley | 6c/11 |  
+  Sep 1867 | , Joseph | Leek | 6b/317 |   | spouse: 0
+  Sep 1867 | , Lucy | Solihull | 6d/551 |  
+  Sep 1867 | , Sarah | Shrewsbury | 6a/1120 |  
+  Sep 1867 | , Thomas | Wolstanton | 6b/141 |  
+  Sep 1867 | , Thomas | Evesham | 6c/433 |  
+  Sep 1867 | , William | Newcastle L. | 6b/91 |   | spouse: 1
+  Dec 1867 | , Eliza | Kidderminster | 6c/367 |   | spouse: 0
+  Dec 1867 | , Elizabeth | Liverpool | 8b/177 |   | spouse: 1
+  Dec 1867 | , Emma | Kidderminster | 6c/359 |   | spouse: 0
+  Dec 1867 | , George | Leek | 6b/411 |  
+  Dec 1867 | , George | Ashbourne | 7b/919 |  
+  Dec 1867 | , James | Stourbridge | 6c/291 |  
+  Dec 1867 | , James | Hackney | 1b/661 |  
+  Dec 1867 | , Joseph | Chapel le F. | 7b/1085 |   | spouse: 1
+  Dec 1867 | , Sarah | Droitwich | 6c/611 |   | spouse: 0
+  Dec 1867 | , Sushanah Jane | Greenwich | 1d/1052 |  
+  Mar 1868 | , Eliza | Shoreditch | 1c/215 |  
+  Mar 1868 | , Elizabeth | Liverpool | 8b/301 |   | spouse: 1
+  Mar 1868 | , George | Knighton | 11b/218a |   | spouse: 0
+  Mar 1868 | Millward, George | King's Norton | 6c/ |   | spouse: 33
+  Mar 1868 | MILLWARD, Henry John | Mile End | 1c/901 |   | spouse: 1
+  Mar 1868 | MILLWARD, Jane | King's N. | 6c/502 |  
+  Mar 1868 | MILLWARD, John | Hayfield | 7b/802 |   | spouse: 0
+  Mar 1868 | MILLWARD, John | St. Luke | 1b/720 |   | spouse: 1
+  Mar 1868 | MILLWARD, Sarah Ann | Stoke T. | 6b/220 |  
+  Mar 1868 | Millward, Sarah Hannah | West Bromwich | 6b/741 |   | spouse: 0
+  Jun 1868 | MILLWARD, Ann | Aston | 6d/347 |  
+  Jun 1868 | MILLWARD, Catharine | Bridgnorth | 6a/1089 |  
+  Jun 1868 | MILLWARD, Eliza | Lambeth | 1d/595 |  
+  Jun 1868 | MILLWARD, Emily Ellen | Sheffield | 9c/476 |  
+  Jun 1868 | MILLWARD, George | Kidderminster | 6c/271 |  
+  Jun 1868 | MILLWARD, George | Kidderminster | 6c/265 |  
+  Jun 1868 | MILLWARD, George William | York | 9d/91 |  
+  Jun 1868 | Millward, Joseph Pugh | West Bromwich | 6b/820 |  
+  Jun 1868 | MILLWARD, Martha | Dudley | 6c/14 |   | spouse: 1
+  Jun 1868 | MILLWARD, William | Aston | 6d/357 |   | spouse: 0
+  Sep 1868 | Millward, Amelia | Stourbridge | 6c/195 |  
+  Sep 1868 | Millward, Ann Amelia | Birmingham | 6d/102 |  
+  Sep 1868 | Millward, Charles Alfred | St Geo Han Sq | 1a/524 |   | spouse: 1
+  Sep 1868 | Millward, John | Ashton | 8d/778 |  
+  Sep 1868 | Millward, John Henry | Blackburn | 8e/438 |   | spouse: 0
+  Sep 1868 | Millward, Lucy | Ashborne | 7b/725 |   | spouse: 1
+  Sep 1868 | Millward, Mary Elizabeth | Ashborne | 7b/715 |  
+  Sep 1868 | Millward, Peter | Guisborough | 9d/639 |   | spouse: 0
+  Dec 1868 | MILLWARD, Ann | Aston | 6d/369 |  
+  Dec 1868 | MILLWARD, Ann | Uttoxeter | 6b/467 |  
+  Dec 1868 | MILLWARD, Charles | Kidderminster | 6c/337 |  
+  Dec 1868 | MILLWARD, Emily | Dudley | 6c/116 |   | spouse: 1
+  Dec 1868 | MILLWARD, Emma Elizabeth | Pancras | 1b/238 |   | spouse: 0
+  Dec 1868 | Millward, George John | St Luke | 1b/1016 |  
+  Dec 1868 | MILLWARD, Hannah | King's N. | 6c/717 |   | spouse: 1
+  Dec 1868 | MILLWARD, James | Macclesfield | 8a/198 |   | spouse: 0
+  Dec 1868 | MILLWARD, John | Leek | 6b/403 |  
+  Dec 1868 | MILLWARD, Joseph | Bromsgrove | 6c/607 |  
+  Dec 1868 | MILLWARD, Mary Ann | Radford | 7b/298 |  
+  Dec 1868 | MILLWARD, Mary Elizabeth | Manchester | 8d/299 |  
+  Dec 1868 | MILLWARD, Mary Jane | King's N. | 6c/715 |   | spouse: 1
+  Dec 1868 | MILLWARD, Robina Mary | Solihull | 6d/701 |   | spouse: 0
+  Dec 1868 | MILLWARD, Thomas | Kendal | 10b/1080 |   | spouse: 1
+  Dec 1868 | MILLWARD, Thomas | Shrewsbury | 6a/1245 |   | spouse: 0
+  Dec 1868 | MILLWARD, William | Macclesfield | 8a/220 |  
+  Dec 1868 | MILLWARD, William | Shoreditch | 1c/428 |  
+  Mar 1869 | Millward, Abraham | Bolton | 8c/300 |  
+  Mar 1869 | Millward, Edmund | Medway | 2a/525 |  
+  Mar 1869 | Millward, Edward | Birmingham | 6d/168 |  
+  Mar 1869 | Millward, Emma | W Bromwich | 6b/798 |   | spouse: 1
+  Mar 1869 | Millward, Frederick | Altrincham | 8a/237 |   | spouse: 0
+  Mar 1869 | Millward, George | Sheffield | 9c/345 |  
+  Mar 1869 | Millward, Joseph | Dudley | 6c/25 |   | spouse: 1
+  Mar 1869 | Millward, Ottewell Higinbottom | Manchester | 8d/564 |   | spouse: 0
+  Jun 1869 | , Ann | Cardiff | 11a/433 |  
+  Jun 1869 | , Archelaus | Newport Salop | 6a/1419 |   | spouse: 1
+  Jun 1869 | , Gwenllian | Merthyr Tydfil | 11a/589 |   | spouse: 0
+  Jun 1869 | , James | Leeds | 9b/527 |  
+  Jun 1869 | , Joseph | Kidderminster | 6c/292 |  
+  Jun 1869 | , Josiah | Bakewell | 7b/869 |  
+  Jun 1869 | , Lucy | King's Norton | 6c/567 |   | spouse: 1
+  Jun 1869 | , Margaret | Pateley Bridge | 9a/93 |   | spouse: 0
+  Jun 1869 | , Martha | Aston | 6d/335 |  
+  Jun 1869 | , Sarah Ann | Dudley | 6c/156 |   | spouse: 1
+  Jun 1869 | , Sarah Ann | Stourbridge | 6c/238 |   | spouse: 0
+  Sep 1869 | MILLWARD, Abraham | Wolverhampton | 6b/698 |  
+  Sep 1869 | MILLWARD, Alice | Camberwell | 1d/782 |  
+  Sep 1869 | MILLWARD, Ann | Kidderminster | 6c/314 |  
+  Sep 1869 | MILLWARD, Anne | Bromsgrove | 6c/551 |  
+  Sep 1869 | MILLWARD, Charles | Kidderminster | 6c/314 |  
+  Sep 1869 | MILLWARD, Elizabeth | W. Bromwich | 6b/857 |   | spouse: 1
+  Sep 1869 | MILLWARD, Elizabeth Ann | Manchester | 8d/685 |   | spouse: 0
+  Sep 1869 | MILLWARD, George | Ashborne | 7b/720 |   | spouse: 1
+  Sep 1869 | MILLWARD, Joseph | Leek | 6b/337 |   | spouse: 0
+  Sep 1869 | MILLWARD, Martha Elizabeth | Westminster St. J. | 1a/774 |   | spouse: 1
+  Sep 1869 | MILLWARD, Sarah Ann | Aston | 6d/369 |   | spouse: 0
+  Sep 1869 | MILLWARD, Sarah Ann | Ashborne | 7b/726 |   | spouse: 1
+  Sep 1869 | MILLWARD, Sarah Jane | W. Bromwich | 6b/859 |  
+  Sep 1869 | MILLWARD, Thomas | Newcastle T. | 10b/90 |  
+  Sep 1869 | MILLWARD, Thomas | Ashborne | 7b/745 |  
+  Sep 1869 | MILLWARD, William | Bristol | 6a/109 |   | spouse: 0
+  Dec 1869 | Millward, Charles | Manchester | 8d/268 |  
+  Dec 1869 | Millward, Emma | Kings Norton | 6c/782 |  
+  Dec 1869 | Millward, Harriett | Aston | 6d/499 |  
+  Dec 1869 | Millward, Isaac | Leek | 6b/464 |  
+  Dec 1869 | Millward, James | Dudley | 6c/61 |   | spouse: 1
+  Dec 1869 | Millward, Liviner | Belper | 7b/841 |   | spouse: 0
+  Dec 1869 | Millward, Phillis | Stourbridge | 6c/332 |  
+  Dec 1869 | Millward, Robema | Guisborough | 9d/841 |  
+  Dec 1869 | MILLWARD, Robenia | Guisbro' | 9d/ |   | spouse: 1
+  Dec 1869 | Millward, Sarah | Kidderminster | 6c/382 |   | spouse: 0
+  Dec 1869 | Millward, Sarah Charlotte | Bethnal Green | 1c/663 |  
+  Mar 1870 | MILLWARD, Ann | Stourbridge | 6c/197 |  
+  Mar 1870 | MILLWARD, Christiana | Halifax | 9a/516 |  
+  Mar 1870 | MILLWARD, Eliza Holden | Blackburn | 8e/500 |  
+  Mar 1870 | Millward, Emma | West Bromwich | 6b/818 |  
+  Mar 1870 | Millward, Ezra | St Asaph | 11b/489 |  
+  Mar 1870 | MILLWARD, Isaac | Ashton | 8d/682 |   | spouse: 1
+  Mar 1870 | MILLWARD, John | Radford | 7b/200a |   | spouse: 0
+  Mar 1870 | MILLWARD, Mary | Bury | 8c/489 |  
+  Mar 1870 | Millward, Priscilla | West Bromwich | 6b/768 |  
+  Mar 1870 | MILLWARD, Sarah | Stourbridge | 6c/211 |  
+  Mar 1870 | MILLWARD, William | Uttoxeter | 6b/373 |  
+  Jun 1870 | Millward, Adelaide | Stourbridge | 6c/279 |  
+  Jun 1870 | MILLWARD, Adelaide | W. Bromwich | 6b/831 |   | spouse: 1
+  Jun 1870 | Millward, Adelaide | West Bromwich | 6b/881 |   | spouse: 0
+  Jun 1870 | Millward, Benjamin | Stockport | 8a/23 |  
+  Jun 1870 | Millward, Edward | Stourbridge | 6c/234 |  
+  Jun 1870 | Millward, Ellen | Solihull | 6d/633 |  
+  Jun 1870 | Millward, Hannah | Dudley | 6c/95 |   | spouse: 1
+  Jun 1870 | Millward, Hannah | Macclesfield | 8a/221 |   | spouse: 0
+  Jun 1870 | Millward, Henry | Banbury | 3a/999 |  
+  Jun 1870 | Millward, Henry | Derby | 7b/685 |  
+  Jun 1870 | Millward, James | Sheffield | 9c/395 |  
+  Jun 1870 | Millward, Joseph | Uttoxeter | 6b/405 |  
+  Jun 1870 | Millward, Joseph | Dudley | 6c/17 |   | spouse: 1
+  Jun 1870 | Millward, Lydia | Aston | 6d/390a |   | spouse: 0
+  Jun 1870 | Millward, Rosabella | Birmingham | 6d/91 |  
+  Jun 1870 | Millward, Ruth | Sheffield | 9c/551 |  
+  Jun 1870 | Millward, Thomas Ehpraim | Wolverhampton | 6b/705 |  
+  Jun 1870 | MILLWARD, Thomas Ephraim | Wolverhampton | 6b/ |  
+  Jun 1870 | Millward, Thomas Frith | Epsom | 2a/13 |  
+  Jun 1870 | MILLWARD, Walter | Ecclesall B. | 9c/276 |   | spouse: 1
+  Jun 1870 | Millward, Walter | Ecclesall | 9c/278 |  
+  Sep 1870 | MILLWARD, Ann | Stoke T | 6b/286 |  
+  Sep 1870 | MILLWARD, Caroline Anne | Stourbridge | 6c/ |   | spouse: 0
+  Sep 1870 | MILLWARD, Charles | Wolverhampton | 6b/565 |  
+  Sep 1870 | MILLWARD, Elizabeth | Stourbridge | 6c/252 |  
+  Sep 1870 | MILLWARD, Frances | Aston | 6d/397 |  
+  Sep 1870 | MILLWARD, Francis | Hackney | 1b/626 |  
+  Sep 1870 | MILLWARD, Harriet | Birmingham | 6d/33 |  
+  Sep 1870 | MILLWARD, Harriet | Aston | 6d/356 |  
+  Sep 1870 | MILLWARD, James | Wrexham | 11b/423 |  
+  Sep 1870 | MILLWARD, James Martin | Bethnal Green | 1c/702 |  
+  Sep 1870 | MILLWARD, John | Bedwelty | 11a/136 |   | spouse: 1
+  Sep 1870 | MILLWARD, John | Dudley | 6c/27 |  
+  Sep 1870 | MILLWARD, Joseph | Cardiff | 11a/392 |   | spouse: 0
+  Sep 1870 | MILLWARD, Samuel | Walsall | 6b/756 |  
+  Sep 1870 | MILLWARD, Sarah | Leominster | 6a/867 |  
+  Sep 1870 | MILLWARD, Sarah Partridge | Wolverhampton | 6b/559 |  
+  Sep 1870 | MILLWARD, Thomas | Stoke T | 6b/219 |   | spouse: 1
+  Sep 1870 | MILLWARD, William Stevenson | Plymouth | 5b/386 |   | spouse: 0
+  Dec 1870 | , Alfred | Ashton | 8d/879 |   | spouse: 1
+  Dec 1870 | , Ann | Aston | 6d/375 |   | spouse: 0
+  Dec 1870 | , Elizabeth | Ashton | 8d/961 |   | spouse: 1
+  Dec 1870 | , George | Penrith | 10b/697 |   | spouse: 0
+  Dec 1870 | , Harriett | Burton | 6b/600 |   | spouse: 1
+  Dec 1870 | , Humphrey George | Manchester | 8d/312 |   | spouse: 0
+  Dec 1870 | , James | Chesterfield | 7b/1064 |  
+  Dec 1870 | , Jane | Cardiff | 11a/446 |  
+  Dec 1870 | , Jane | St. Asaph | 11b/622 |   | spouse: 1
+  Dec 1870 | , Jane Louisa | King's N. | 6c/783 |  
+  Dec 1870 | , John | Pateley B. | 9a/99 |  
+  Dec 1870 | , Margaret | Merthyr T. | 11a/693 |  
+  Dec 1870 | , Mary | Leeds | 9b/523 |   | spouse: 0
+  Dec 1870 | , Mary | Wolverhampton | 6b/879 |  
+  Dec 1870 | , Robert | Manchester | 8d/385 |  
+  Dec 1870 | , Rosetta | Shoreditch | 1c/311 |  
+  Dec 1870 | , Sarah | W. Derby | 8b/730 |   | spouse: 1
+  Dec 1870 | , Sarah Ann | King's N. | 6c/772 |  
+  Dec 1870 | , Thomas | Pateley B. | 9a/112 |  
+  Mar 1871 | , Ann Eliza | Ecclesall B. | 9c/281 |  
+  Mar 1871 | , Charles | Stourbridge | 6c/203 |   | spouse: 0
+  Mar 1871 | , Francis | Macclesfield | 8a/163 |  
+  Mar 1871 | , Henry | Kidderminster | 6c/264 |  
+  Mar 1871 | , Jacob | Kidderminster | 6c/259 |  
+  Mar 1871 | , James | Northampton | 3b/72 |  
+  Mar 1871 | , John Pugh | W. Bromwich | 6b/768 |   | spouse: 1
+  Mar 1871 | , Priscilla Ann | Aston | 6d/289 |   | spouse: 0
+  Mar 1871 | , Thomas | Macclesfield | 8a/178 |  
+  Jun 1871 | Millward, Elizabeth | Stoke T. | 6b/318 |   | spouse: 1
+  Jun 1871 | Millward, Frederick Haggis | Islington | 1b/299 |   | spouse: 0
+  Jun 1871 | Millward, James | Birmingham | 6d/220 |  
+  Jun 1871 | Millward, Jane | Dudley | 6c/3 |   | spouse: 1
+  Jun 1871 | Millward, Joseph | Croydon | 2a/323 |   | spouse: 0
+  Jun 1871 | Millward, Mary | Macclesfield | 8a/225 |  
+  Jun 1871 | Millward, Mary Ann | Madeley | 6a/1225 |  
+  Jun 1871 | Millward, Priscilla | Leek | 6b/376 |  
+  Jun 1871 | Millward, Richard | Dewsbury | 9b/802 |  
+  Jun 1871 | Millward, Robert | Chesterfield | 7b/1046 |  
+  Jun 1871 | Millward, Thomas | Aston | 6d/364 |  
+  Jun 1871 | Millward, William | Ashborne | 7b/945 |   | spouse: 1
+  Jun 1871 | Millward, William Hayward | Kensington | 1a/122 |   | spouse: 0
+  Sep 1871 | MILLWARD, Ann | Cheadle | 6b/405 |  
+  Sep 1871 | MILLWARD, Charles | W. Bromwich | 6b/923 |   | spouse: 1
+  Sep 1871 | MILLWARD, Deborah Simpson | King's N. | 6c/690 |  
+  Sep 1871 | MILLWARD, Eliza | Stourbridge | 6c/265 |   | spouse: 0
+  Sep 1871 | MILLWARD, Frances | Bridgnorth | 6a/1007 |  
+  Sep 1871 | MILLWARD, Greville | Wakefield | 9c/43 |  
+  Sep 1871 | MILLWARD, Jane | Lambeth | 1d/468 |  
+  Sep 1871 | MILLWARD, John | Dudley | 6c/2 |   | spouse: 1
+  Sep 1871 | MILLWARD, Joseph | Cleobury M. | 6a/1005 |  
+  Sep 1871 | MILLWARD, Margaret | Birmingham | 6d/279 |   | spouse: 0
+  Sep 1871 | MILLWARD, Sarah | Bedminster | 5c/1087 |  
+  Dec 1871 | Millward, Ann | Merthyr T | 11a/749 |   | spouse: 1
+  Dec 1871 | Millward, Eliza | Kidderminster | 6c/427 |   | spouse: 0
+  Dec 1871 | Millward, Ellen | Tetbury | 6a/739 |  
+  Dec 1871 | Millward, Frances Lawson | Preston | 8e/820 |  
+  Dec 1871 | Millward, Harriet | Bromsgrove | 6c/799 |  
+  Dec 1871 | Millward, John | St Asaph | 11b/631 |  
+  Dec 1871 | Millward, Lucinda | Bromsgrove | 6c/807 |  
+  Dec 1871 | Millward, Richard | Stourbridge | 6c/366 |  
+  Dec 1871 | Millward, Robert | Ashton | 8d/1008 |   | spouse: 1
+  Dec 1871 | Millward, Sarah | Dudley | 6c/143 |  
+  Dec 1871 | Millward, Thomas William | Aston | 6d/438 |   | spouse: 0
+  Mar 1872 | , Alfred | Worcester | 6c/332 |  
+  Mar 1872 | , Charlotte | Lambeth | 1d/569 |  
+  Mar 1872 | , Edward | Aston | 6d/375 |  
+  Mar 1872 | , Eli | Dudley | 6c/93 |   | spouse: 1
+  Mar 1872 | , Elizabeth | Birmingham | 6d/191 |   | spouse: 0
+  Mar 1872 | , Emma | Stoke T. | 6b/315 |   | spouse: 1
+  Mar 1872 | , Henry | Aston | 6d/333 |   | spouse: 0
+  Mar 1872 | , John | Cleobury M. | 6a/863 |   | spouse: 1
+  Mar 1872 | , Mary Ann | Wolverhampton | 6b/620 |   | spouse: 0
+  Mar 1872 | , Sarah | Walsall | 6b/797 |  
+  Mar 1872 | , Sarah Ann | Pontefract | 9c/103 |  
+  Mar 1872 | , Thomas | Walsall | 6b/795 |  
+  Jun 1872 | MILLWARD, Aquila | Wolverhampton | /759 |  
+  Jun 1872 | MILLWARD, Ellen | St. Olave | 1d/311 |   | spouse: 1
+  Jun 1872 | MILLWARD, Emma Elizabeth | Stourbridge | 6c/314 |   | spouse: 0
+  Jun 1872 | MILLWARD, Fanny | Ashborne | 7b/870 |   | spouse: 1
+  Jun 1872 | MILLWARD, Henry | Kensington | 1a/183 |   | spouse: 0
+  Jun 1872 | MILLWARD, John | Ecclesall B. | 9c/291 |   | spouse: 1
+  Jun 1872 | MILLWARD, John | Birmingham | 6d/149 |   | spouse: 0
+  Jun 1872 | MILLWARD, Lucy | Dudley | 6c/144 |   | spouse: 1
+  Jun 1872 | MILLWARD, Margaret | Dudley | 6c/131 |  
+  Jun 1872 | MILLWARD, Thomas | Manchester | 8d/666 |   | spouse: 0
+  Jun 1872 | MILLWARD, Thomas Edwin | Aston | 6d/350 |  
+  Jun 1872 | MILLWARD, Thomas Lutwyche | King's N. | 6c/687 |   | spouse: 1
+  Sep 1872 | Millward, Charles | Derby | 7b/682 |   | spouse: 0
+  Sep 1872 | Millward, Edith | Birmingham | 6d/148 |  
+  Sep 1872 | MILLWARD, Emily | Pontypridd | 11a/521 |  
+  Sep 1872 | MILLWARD, Hector | Marylebone | 1a/953 |  
+  Sep 1872 | MILLWARD, Henry | Hackney | 1b/665 |  
+  Sep 1872 | MILLWARD, John | Cheadle | 6b/441 |  
+  Sep 1872 | MILLWARD, Joseph | Ashborne | 7b/819 |   | spouse: 1
+  Sep 1872 | MILLWARD, Joshua | Bakewell | 7b/982 |   | spouse: 0
+  Sep 1872 | MILLWARD, Margaret | Kington | 6a/927 |  
+  Sep 1872 | MILLWARD, Mary Ellen | Preston | 8e/770 |  
+  Sep 1872 | MILLWARD, Mary Jane | Bristol | 6a/42 |  
+  Sep 1872 | MILLWARD, Moses | Birkenhead | 8a/730 |   | spouse: 1
+  Sep 1872 | MILLWARD, Samuel | Stockport | 8a/148 |   | spouse: 0
+  Sep 1872 | MILLWARD, Sarah | Stourbridge | 6c/248 |  
+  Sep 1872 | MILLWARD, William | Manchester | 8d/352 |  
+  Dec 1872 | , Ann | Ashby Z. | 7a/268 |   | spouse: 1
+  Dec 1872 | , Edward | Chester le S. | 10a/819 |  
+  Dec 1872 | , Elizabeth | Kidderminster | 6c/417 |   | spouse: 0
+  Dec 1872 | , Emma | King's N. | 6c/820 |   | spouse: 1
+  Dec 1872 | , Jane Sophia | Marylebone | 1a/947 |   | spouse: 0
+  Dec 1872 | , John | Sheffield | 9c/707 |  
+  Dec 1872 | , Maria | Pontypridd | 11a/623 |  
+  Dec 1872 | , Martha | Burton | 6b/574 |   | spouse: 1
+  Dec 1872 | , Sarah | Cardiff | 11a/514 |   | spouse: 0
+  Dec 1872 | , Thomas | Ludlow | 6a/1126a |  
+  Dec 1872 | , Thomas | Dudley | 6c/137 |   | spouse: 1
+  Dec 1872 | , William | Ashborne | 7b/1117 |  
+  Dec 1872 | , William | W. Bromwich | 6b/1255 |  
+  Mar 1873 | , Ann | Leek | /371 |   | spouse: 0
+  Mar 1873 | , Elizabeth | St. Asaph | 11b/472 |   | spouse: 1
+  Mar 1873 | , George | Birmingham | 6d/187 |   | spouse: 0
+  Mar 1873 | , James | Cheadle | 6b/417 |  
+  Mar 1873 | , Mark | Leek | 6b/359 |  
+  Mar 1873 | , Martha Ann | Dudley | 6c/189 |   | spouse: 1
+  Mar 1873 | , Martha Melissa | Wolverhampton | 6b/777 |   | spouse: 0
+  Mar 1873 | , Philip | Macclesfield | 8a/179 |  
+  Mar 1873 | , Richard | Dudley | 6c/19 |   | spouse: 1
+  Mar 1873 | , Sarah | St. Asaph | 11b/471 |  
+  Mar 1873 | , Sarah | Birmingham | 6d/248 |   | spouse: 0
+  Mar 1873 | , Sarah Anne | Macclesfield | 8a/165 |  
+  Mar 1873 | , Thomas | Merthyr T. | 11a/574 |   | spouse: 1
+  Jun 1873 | , Ann | Macclesfield | 8a/208 |   | spouse: 0
+  Jun 1873 | , Ann Maria | Birmingham | 6d/12 |  
+  Jun 1873 | , David | Stourbridge | 6c/317 |  
+  Jun 1873 | , Edward | Kensington | 1a/200 |  
+  Jun 1873 | , Eliza | Dudley | 6c/22 |   | spouse: 1
+  Jun 1873 | , Elizabeth Ann | Manchester | 8d/786 |   | spouse: 0
+  Jun 1873 | , Ellen Gertrude | Marylebone | 1a/931 |  
+  Jun 1873 | , Emma | Belper | 7b/891 |  
+  Jun 1873 | , Emma | Ashborne | 7b/992 |   | spouse: 1
+  Jun 1873 | , Harriett | Lambeth | 1d/604 |   | spouse: 0
+  Jun 1873 | , Henry | Dudley | 6c/23 |   | spouse: 1
+  Jun 1873 | , James | Leek | 6b/433 |   | spouse: 0
+  Jun 1873 | , James | Islington | 1b/324 |  
+  Jun 1873 | , John | Romford | 4a/175 |  
+  Jun 1873 | , Joseph | Manchester | 8d/380 |  
+  Jun 1873 | , Martha | Pontypridd | 11a/526 |  
+  Jun 1873 | , Mary | Stoke T. | 6b/397 |   | spouse: 1
+  Jun 1873 | , Mary Ann | Bethnal Green | 1c/485 |   | spouse: 0
+  Jun 1873 | , Mary Jane | Birmingham | 6d/265 |  
+  Jun 1873 | , Sarah | Kidderminster | 6c/395 |  
+  Jun 1873 | , Thomas | Holywell | 11b/407 |  
+  Jun 1873 | Millward, Walter Talbot | Birmingham | 6d/100 |  
+  Jun 1873 | MILLWARD, William Talbot | Birmingham | 6d/ |  
+  Sep 1873 | , Alice | Wolverhampton | 6b/706 |  
+  Sep 1873 | , Charles | Aston | 6d/393 |  
+  Sep 1873 | , Christan Elizabeth | Sheffield | 9c/583 |  
+  Sep 1873 | , David | Leeds | 9b/605 |  
+  Sep 1873 | , Emily | W.Bromwich | 6b/1007 |   | spouse: 1
+  Sep 1873 | , Emma | Holborn | 1b/1115 |   | spouse: 0
+  Sep 1873 | , Freeman | Belper | 7b/745 |  
+  Sep 1873 | , George | Weobley | 6a/971 |  
+  Sep 1873 | , Hannah | Chesterfield | 7b/876 |  
+  Sep 1873 | , Henrietta | Wolstanton | 6b/168 |  
+  Sep 1873 | , Henry | Cardiff | 11a/383 |  
+  Sep 1873 | , James | Uttoxeter | 6b/465 |  
+  Sep 1873 | , James | Prescot | 8b/1011 |  
+  Sep 1873 | , John William | Manchester | 8d/770 |  
+  Sep 1873 | , Joseph | Wolverhampton | 6b/688 |  
+  Sep 1873 | , Louise | Marylebone | 1a/974 |  
+  Sep 1873 | , Martha | Stockport | 8a/117 |  
+  Sep 1873 | , Mary | Ashbourne | 7b/831 |  
+  Sep 1873 | , Sarah Ann | Dudley | 6c/211 |   | spouse: 1
+  Sep 1873 | , Thomas Edward | Shoreditch | 1c/381 |   | spouse: 0
+  Dec 1873 | , Arthur | Knaresborough | 9a/177 |  
+  Dec 1873 | , Augusta | South Shields | 10a/1215 |  
+  Dec 1873 | , Eliza | Leek | 6b/515 |  
+  Dec 1873 | , Elizabeth | Aston | 6d/483 |  
+  Dec 1873 | , George | Chesterfield | 7b/1312 |  
+  Dec 1873 | , George Thomas | Birmingham | 6d/101 |  
+  Dec 1873 | , Hannah | Belper | 7b/1082 |  
+  Dec 1873 | , Henry | Wortley | 9c/381 |   | spouse: 1
+  Dec 1873 | , Jemima | Bromsgrove | 6c/775 |   | spouse: 0
+  Dec 1873 | , John | Dudley | 6c/95 |   | spouse: 1
+  Dec 1873 | , John | Carnarvon | 11b/884 |   | spouse: 0
+  Dec 1873 | , John Bradbury | Macclesfield | 8a/195 |  
+  Dec 1873 | , Martha Amy | Leek | 6b/489 |  
+  Dec 1873 | , Mary Ann | Macclesfield | 8a/201 |  
+  Dec 1873 | , Mary Ann | Coventry | 6d/812 |  
+  Dec 1873 | , Rhoda | Merthyr Tydfil | 11a/818 |  
+  Dec 1873 | , Sarah Ann | Birmingham | 6d/179 |  
+  Dec 1873 | , Susannah | Birmingham | 6d/298 |  
+  Dec 1873 | , Timothy | Dudley | 6c/94 |   | spouse: 1
+  Dec 1873 | , William | Dudley | 6c/178 |  
+  Dec 1873 | , William Redfern | Leek | 6b/489 |   | spouse: 0
+  Mar 1874 | , Ann | Durham | 10a/527 |  
+  Mar 1874 | , Annie | Aston | 6d/325 |  
+  Mar 1874 | , Edwin | Hunslet | 9b/343 |  
+  Mar 1874 | , Elizabeth | King's N. | 6c/520 |   | spouse: 1
+  Mar 1874 | Millward, George | Barrow | 7a/228 |  
+  Mar 1874 | MILLWARD, John | Dudley | 6c/91 |  
+  Mar 1874 | MILLWARD, Maria | Rochdale | 8e/56 |   | spouse: 0
+  Mar 1874 | MILLWARD, Mary Alice | Manchester | 8d/499 |  
+  Mar 1874 | MILLWARD, Mary Ann | Rochdale | 8e/24 |  
+  Mar 1874 | MILLWARD, Mary Jane | Birmingham | 6d/38 |  
+  Mar 1874 | MILLWARD, Robert | Stoke T. | 6b/313 |   | spouse: 1
+  Jun 1874 | , Catherine | Newport P. | 3a/777 |  
+  Jun 1874 | , Cecilia | Chepstow | 11a/14 |   | spouse: 0
+  Jun 1874 | , Frederick | Wolstanton | 6b/182 |  
+  Jun 1874 | , Hannah | Dudley | 6c/46 |   | spouse: 1
+  Jun 1874 | , Hannah Elizabeth | Ashborne | 7b/997 |  
+  Jun 1874 | , Henry | King's N. | 6c/704 |  
+  Jun 1874 | , Herbert | Derby | 7b/847 |   | spouse: 0
+  Jun 1874 | , Jane | Wolverhampton | 6b/788 |  
+  Jun 1874 | , Mary | Manchester | 8d/519 |  
+  Jun 1874 | , Ruth | Woolwich | 1d/1336 |  
+  Jun 1874 | , Susannah | Dudley | 6c/35 |   | spouse: 1
+  Jun 1874 | , Walter | Alcester | 6d/914 |   | spouse: 0
+  Jun 1874 | , William Eugene | Rotherham | 9c/794a |  
+  Sep 1874 | Millward, Amelia Matilda | St. Geo. H. Sq. | 1a/638 |   | spouse: 1
+  Sep 1874 | Millward, Annie Elizabeth E | Ecclesall B. | 9c/295 |  
+  Sep 1874 | Millward, Charlotte | Dudley | 6c/71 |  
+  Sep 1874 | Millward, Elizabeth | W. Derby | 8b/872 |  
+  Sep 1874 | Millward, Jesse | Bromsgrove | 6c/549 |   | spouse: 0
+  Sep 1874 | Millward, John | Macclesfield | 8a/261 |  
+  Sep 1874 | Millward, Joseph | Bethnal Green | 1c/411 |  
+  Sep 1874 | Millward, Mary Ann | Manchester | 8d/257 |  
+  Sep 1874 | Millward, Rhoda | Birmingham | 6d/215 |  
+  Sep 1874 | Millward, Sarah Ann D | Stoke T. | 6b/260 |   | spouse: 1
+  Sep 1874 | Millward, William John | Westminster | 1a/871 |   | spouse: 0
+  Sep 1874 | Millward, Zilpha | Macclesfield | 8a/185 |  
+  Dec 1874 | , Ann Maria | W. Bromwich | 6b/1214 |   | spouse: 1
+  Dec 1874 | , Charlotte | Cardiff | 11a/507 |   | spouse: 0
+  Dec 1874 | , Emily Jane | Dudley | 6c/240 |   | spouse: 1
+  Dec 1874 | , George | Banbury | 3a/1346 |   | spouse: 0
+  Dec 1874 | , George James | Stone | 6b/58 |  
+  Dec 1874 | , James | Stockport | 8a/25 |  
+  Dec 1874 | , James | Radford | 7b/378 |  
+  Dec 1874 | , James Henry | Dudley | 6c/23 |   | spouse: 1
+  Dec 1874 | , John Henry | Dudley | 6c/ |  
+  Dec 1874 | , Joseph | Dudley | 6c/112 |  
+  Dec 1874 | , Joseph Smith | Dewsbury | 9b/1070 |   | spouse: 0
+  Dec 1874 | , Lydia | N. Witchford | 3b/1263 |   | spouse: 1
+  Dec 1874 | , Martha | W. Bromwich | 6b/1210 |  
+  Dec 1874 | , Ralph | Stoke T. | 6b/400 |  
+  Dec 1874 | , Richard | Builth | 11b/152 |   | spouse: 32
+  Dec 1874 | , Richard | Builth | 11b/192 |   | spouse: 0
+  Dec 1874 | , Thomas | Manchester | 8d/520 |  
+  Dec 1874 | , William | Macclesfield | 8a/190 |  
+  Mar 1875 | MILLWARD, Benjamin | Bradford,Y. | 9b/197 |   | spouse: 1
+  Mar 1875 | MILLWARD, Charles | Shoreditch | 1c/ |   | spouse: 0
+  Mar 1875 | MILLWARD, Charles | Shoreditch | 1c/269 |  
+  Mar 1875 | MILLWARD, Edwin Hayward | King's N. | 6c/564 |   | spouse: 1
+  Mar 1875 | MILLWARD, Eliza | Mansfield | 7b/116 |   | spouse: 0
+  Mar 1875 | MILLWARD, Elizabeth | Rotherham | 9c/744 |  
+  Mar 1875 | MILLWARD, Elizabeth | Madeley | 6a/915 |  
+  Mar 1875 | MILLWARD, Elizabeth | Stourbridge | 6c/186 |  
+  Mar 1875 | MILLWARD, Emily Elizabeth | Kidderminster | 6c/259 |  
+  Mar 1875 | MILLWARD, George | Leek | 6b/325 |  
+  Mar 1875 | MILLWARD, Harriet | Macclesfield | 8a/225 |  
+  Mar 1875 | MILLWARD, Harriet Hannah | Salford | 8d/94 |  
+  Mar 1875 | MILLWARD, James | Manchester | 8d/299 |  
+  Mar 1875 | MILLWARD, John | Aston | 6d/402 |  
+  Mar 1875 | MILLWARD, John | Aston | 6d/462 |   | spouse: 32
+  Mar 1875 | MILLWARD, Lavinia | Wycombe | 3a/581 |   | spouse: 0
+  Mar 1875 | MILLWARD, Mary | Bakewell | 7b/931 |  
+  Mar 1875 | MILLWARD, Mary Eliza | Aston | 6d/435 |  
+  Mar 1875 | MILLWARD, Robert | Bramley | 9b/469 |   | spouse: 1
+  Mar 1875 | MILLWARD, Sarah | Leek | 6b/315 |   | spouse: 0
+  Mar 1875 | MILLWARD, William | Bangor | 11b/699 |  
+  Mar 1875 | MILLWARD, William Daniel | Dewsbury | 9b/945 |  
+  Jun 1875 | Millward, Anne | Aston | 6d/324 |  
+  Jun 1875 | Millward, Elizabeth | Stoke T. | 6b/223 |   | spouse: 1
+  Jun 1875 | Millward, Elizabeth | Sheffield | 9c/613 |   | spouse: 0
+  Jun 1875 | Millward, Elizabeth | Dudley | 6c/80 |   | spouse: 1
+  Jun 1875 | Millward, George William | Hunslet | 9b/411 |   | spouse: 0
+  Jun 1875 | Millward, James | Leek | 6b/383 |  
+  Jun 1875 | Millward, Mercy | Dudley | 6c/77 |   | spouse: 1
+  Jun 1875 | Millward, Robert Henry | Sheffield | 9c/586 |   | spouse: 0
+  Jun 1875 | Millward, Rosena Priscilla | W. Bromwich | 6b/971 |   | spouse: 1
+  Jun 1875 | Millward, Selina | King's N. | 6c/658 |  
+  Jun 1875 | Millward, Thomas | W. Bromwich | 6b/1033 |  
+  Jun 1875 | Millward, Thomas | Burton | 6b/517 |  
+  Jun 1875 | Millward, Thomas | Marylebone | 1a/873 |   | spouse: 0
+  Jun 1875 | Millward, William | Conway | 11b/863 |   | spouse: 1
+  Sep 1875 | , Adelaide | Cardiff | 11a/319 |   | spouse: 0
+  Sep 1875 | , Elizabeth | Aston | 6d/364 |  
+  Sep 1875 | , Elizabeth | Kidderminster | 6c/316 |  
+  Sep 1875 | , Emily Martha | Cardiff | 11a/320 |  
+  Sep 1875 | , George | Belper | 7b/864 |  
+  Sep 1875 | , Hannah | Dudley | 6c/2 |   | spouse: 1
+  Sep 1875 | , Isaiah | Stourbridge | 6c/272 |   | spouse: 0
+  Sep 1875 | , John | Chorlton | 8c/768 |  
+  Sep 1875 | , John | Dudley | 6c/27 |   | spouse: 1
+  Sep 1875 | , John | Oldham | 8d/1214 |   | spouse: 0
+  Sep 1875 | , Joseph | Stourbridge | 6c/259 |  
+  Sep 1875 | , Mary | Guisbro' | 9d/729 |   | spouse: 1
+  Sep 1875 | , Sarah Ann | Stourbridge | 6c/296 |   | spouse: 0
+  Sep 1875 | , Simon Stewart | Tynemouth | 10b/310 |  
+  Dec 1875 | MILLWARD, Alfred | Northampton | 3b/145 |  
+  Dec 1875 | MILLWARD, Ann Elizabeth | Birmingham | 6d/252 |  
+  Dec 1875 | MILLWARD, Ann Maria | Dudley | 6c/83 |   | spouse: 1
+  Dec 1875 | MILLWARD, Charles | St. Saviour | 1d/223 |  
+  Dec 1875 | MILLWARD, Elias | Carnarvon | 11b/889 |   | spouse: 0
+  Dec 1875 | MILLWARD, Eliza | Carnarvon | 11b/ |  
+  Dec 1875 | MILLWARD, Elizabeth | Bury | 8c/643 |  
+  Dec 1875 | MILLWARD, Elizabeth | Bury | 8c/649 |  
+  Dec 1875 | MILLWARD, John | St. Saviour | 1d/224 |   | spouse: 1
+  Dec 1875 | MILLWARD, Joseph | Pontypridd | 11a/607 |   | spouse: 0
+  Dec 1875 | MILLWARD, Julia | Macclesfield | 8a/241 |  
+  Dec 1875 | MILLWARD, Mary Jane | Dudley | 6c/212 |   | spouse: 1
+  Dec 1875 | MILLWARD, Matilda Ann | Southampton | 2c/86 |   | spouse: 0
+  Dec 1875 | MILLWARD, Miriam | St Asaph | 11b/639 |  
+  Dec 1875 | MILLWARD, Samuel | Bromsgrove | 6c/753 |  
+  Dec 1875 | MILLWARD, Samuel | Bromsgrove | 6c/763 |   | spouse: 32
+  Dec 1875 | MILLWARD, Thomas | Wolverhampton | 6b/835 |   | spouse: 0
+  Dec 1875 | MILLWARD, Zachriah | Walsall | 6b/1045 |  
+  Mar 1876 | , Alice | Pontypridd | 11a/411 |  
+  Mar 1876 | , Benjamin | Kidderminster | 6c/277 |  
+  Mar 1876 | , Eliza | Stourbridge | 6c/173 |  
+  Mar 1876 | Millward, Ellen | Guisborough | 9d/755 |  
+  Mar 1876 | MILLWARD, James | Oldham | 8d/826 |  
+  Mar 1876 | MILLWARD, Jesse William | Newport P. | 3a/633 |   | spouse: 1
+  Mar 1876 | MILLWARD, Joannah | Cardiff | 11a/351 |   | spouse: 0
+  Mar 1876 | MILLWARD, John | Chester | 8a/490 |  
+  Mar 1876 | MILLWARD, Louisa | Chorlton | 8c/879 |  
+  Mar 1876 | MILLWARD, Mary | Pontypridd | 11a/386 |  
+  Mar 1876 | MILLWARD, Robert | Chorlton | 8c/978 |  
+  Mar 1876 | MILLWARD, Stephen | Wolstanton | 6b/178 |  
+  Mar 1876 | MILLWARD, Trazen Barter | Poplar | 1c/789 |   | spouse: 1
+  Mar 1876 | MILLWARD, William | Dudley | 6c/113 |  
+  Mar 1876 | MILLWARD, William | Salford | 8d/12 |   | spouse: 0
+  Jun 1876 | Millward, Alfred | Stourbridge | 6c/276 |  
+  Jun 1876 | Millward, Charles | Birmingham | 6d/303 |  
+  Jun 1876 | Millward, Edward | Rotherham | 9c/710 |  
+  Jun 1876 | Millward, Elizabeth | Chorlton | 8c/952 |  
+  Jun 1876 | Millward, George | Walsall | 6b/867 |  
+  Jun 1876 | Millward, Henry | Aston | 6d/478 |  
+  Jun 1876 | Millward, James | Bakewell | 7b/1121 |  
+  Jun 1876 | Millward, Kate Amy | Huddersfield | 9a/541 |  
+  Jun 1876 | Millward, Martha | W. Bromwich | 6b/1002 |   | spouse: 1
+  Jun 1876 | Millward, Stephen | Wolstanton | 6b/170 |   | spouse: 0
+  Jun 1876 | Millward, Thomas | Bakewell | 7b/1099 |  
+  Jun 1876 | Millward, William | Newport P. | 3a/836 |   | spouse: 1
+  Sep 1876 | , Charles | Macclesfield | 8a/219 |   | spouse: 0
+  Sep 1876 | , Clara | Birmingham | 6d/202 |  
+  Sep 1876 | , Daniel | Ashborne | 7b/845 |   | spouse: 1
+  Sep 1876 | , Edward | King's N. | 6c/670 |  
+  Sep 1876 | , Elizabeth Kate | Potterspury | 3b/49 |   | spouse: 0
+  Sep 1876 | , Emma | Stourbridge | 6c/279 |  
+  Sep 1876 | , Henry | Kidderminster | 6c/301 |  
+  Sep 1876 | , John | Mansfield | 7b/94 |  
+  Sep 1876 | , Joseph | Basford | 7b/242 |  
+  Sep 1876 | , William | Kidderminster | 6c/318 |  
+  Sep 1876 | , William | Birmingham | 6d/201 |  
+  Dec 1876 | MILLWARD, Alfred |  | /290 |  
+  Dec 1876 | MILLWARD, Ann | Wolstanton | 6b/153 |  
+  Dec 1876 | MILLWARD, Benjamin Thomas | Kidderminster | 6c/370 |  
+  Dec 1876 | MILLWARD, Daniel Bowen | Bristol | 6a/71 |  
+  Dec 1876 | MILLWARD, Edward | Kidderminster | 6c/365 |  
+  Dec 1876 | MILLWARD, Edwin | Nottingham | 7b/497 |  
+  Dec 1876 | MILLWARD, Edwin | Kidderminster | 6c/381 |  
+  Dec 1876 | MILLWARD, Eliza | Dudley | 6c/27 |   | spouse: 1
+  Dec 1876 | MILLWARD, Emily Elinor J | Newport Sh. | 6a/1568 |  
+  Dec 1876 | MILLWARD, George | Nottingham | 7b/447 |   | spouse: 0
+  Dec 1876 | MILLWARD, Henry | Stoke T. | 6b/286a |   | spouse: 1
+  Dec 1876 | MILLWARD, James | Birkenhead | 8a/826 |  
+  Dec 1876 | MILLWARD, Joel | St.Saviour | 1d/355 |  
+  Dec 1876 | MILLWARD, John | Cardiff | 11a/375 |   | spouse: 0
+  Dec 1876 | MILLWARD, Mary | St.Asaph | 11b/606 |   | spouse: 1
+  Dec 1876 | MILLWARD, Miriam Ann | Bromsgrove | 6c/692 |   | spouse: 0
+  Dec 1876 | MILLWARD, Selina | Derby | 7b/843 |  
+  Dec 1876 | MILLWARD, Susannah | Derby | 7b/900 |  
+  Dec 1876 | MILLWARD, William | Pontypridd | 11a/544 |  
+  Mar 1877 | , Catherine | Cardiff | /256 |  
+  Mar 1877 | , Clara Jane | Birmingham | 6d/95 |  
+  Mar 1877 | , Eliza | Birmingham | 6d/99 |  
+  Mar 1877 | , Ellen | St. Asaph | 11b/410 |   | spouse: 1
+  Mar 1877 | , James | St. Saviour | 1d/131 |  
+  Mar 1877 | , James | Bromsgrove | 6c/439 |   | spouse: 0
+  Mar 1877 | , John | Ashborne | 7b/731 |   | spouse: 1
+  Mar 1877 | , John | W. Bromwich | 6b/840 |  
+  Mar 1877 | , John | Burton | 6b/397 |  
+  Mar 1877 | , Mary Ann | Lambeth | 1d/511 |   | spouse: 0
+  Mar 1877 | , Thomas | W. Bromwich | 6b/852 |   | spouse: 1
+  Jun 1877 | , Amelia | Liverpool | 8b/48 |  
+  Jun 1877 | , Anne Elizabeth | Aston | 6d/426 |   | spouse: 0
+  Jun 1877 | , Annie | St. Asaph | 11b/635 |   | spouse: 1
+  Jun 1877 | , Charles | Leicester | 7a/424 |  
+  Jun 1877 | , Edward Thomas | Stourbridge | 6c/246 |   | spouse: 0
+  Jun 1877 | , Elizabeth | Macclesfield | 8a/215 |  
+  Jun 1877 | , George | W. Bromwich | 6b/899 |   | spouse: 1
+  Jun 1877 | , John | Carmarthen | 11a/928 |   | spouse: 0
+  Jun 1877 | , Lydia | Macclesfield | 8a/217 |  
+  Jun 1877 | , Mary Ann | Birmingham | 6d/146 |  
+  Jun 1877 | , Ruth | Dudley | 6c/17 |   | spouse: 1
+  Jun 1877 | , Sarah | Bury | 8c/577 |   | spouse: 0
+  Jun 1877 | , Sarah Ellen | Wolstanton | 6b/204 |  
+  Jun 1877 | , William | Kidderminster | 6c/294 |  
+  Jun 1877 | , William | Dudley | 6c/157 |   | spouse: 1
+  Jun 1877 | , William Henry | Ashborne | 7b/931 |  
+  Sep 1877 | Millward, Annie | W. Bromwich | 6b/985 |  
+  Sep 1877 | Millward, Arthur | Sheffield | 9c/490 |   | spouse: 0
+  Sep 1877 | Millward, Catherine | Macclesfield | 8a/223 |  
+  Sep 1877 | Millward, Edward | Stourbridge | 6c/260 |  
+  Sep 1877 | Millward, Edward Hugh | St. Asaph | 11b/471 |   | spouse: 1
+  Sep 1877 | Millward, Emma | Ashborne | 7b/815 |  
+  Sep 1877 | Millward, George | Stoke T. | 6b/322 |  
+  Sep 1877 | Millward, George William | Dudley | 6c/68 |  
+  Sep 1877 | Millward, James | Birmingham | 6d/64 |   | spouse: 0
+  Sep 1877 | Millward, Louisa | Birmingham | 6d/171 |  
+  Sep 1877 | Millward, Maria | Aston | 6d/445 |  
+  Sep 1877 | Millward, Matilda | Stourbridge | 6c/249 |  
+  Sep 1877 | Millward, Thomas | Manchester | 8d/242 |  
+  Dec 1877 | , Annie | Stoke T. | 6b/326 |   | spouse: 1
+  Dec 1877 | , Charles | Dudley | 6c/34 |  
+  Dec 1877 | , Ephraim Horatio | Dudley | 6c/142 |  
+  Dec 1877 | , Esther | Bromsgrove | 6c/670 |   | spouse: 0
+  Dec 1877 | MILLWARD, Esther Sophia | Kidderminster | 6c/357 |  
+  Dec 1877 | Millward, Esther Sophia | Kidderminster | 6c/375 |  
+  Dec 1877 | Millward, Frances | Stafford | 6b/27 |  
+  Dec 1877 | Millward, John William | Ecclesall B. | 9c/375 |   | spouse: 1
+  Dec 1877 | Millward, Joseph | Wolverhampton | 6b/766 |   | spouse: 0
+  Dec 1877 | Millward, Martha | W. Bromwich | 6b/1158 |   | spouse: 1
+  Dec 1877 | Millward, Olive Georgina | Dudley | 6c/139 |  
+  Dec 1877 | Millward, Samuel | Birmingham | 6d/145 |   | spouse: 0
+  Dec 1877 | Millward, Walter | Solihull | 6d/891 |  
+  Dec 1877 | Millward, William | Oldham | 8d/895 |  
+  Dec 1877 | Millward, William | Oldham | 8d/968 |  
+  Dec 1877 | Millward, William Thomas | Coventry | 6d/823 |  
+  Mar 1878 | MILLWARD, Alfred | Birmingham | /223 |  
+  Mar 1878 | MILLWARD, Edwin | Dudley | 6c/74 |   | spouse: 1
+  Mar 1878 | MILLWARD, Henry | Stoke T. | 6b/186 |  
+  Mar 1878 | MILLWARD, Joseph | Woolwich | 1d/982 |   | spouse: 0
+  Mar 1878 | MILLWARD, Martha Jane | Birmingham | 6d/56 |  
+  Mar 1878 | MILLWARD, Mary Elizabeth | Belper | 7b/655 |  
+  Mar 1878 | MILLWARD, Robert | Bakewell | 7b/818 |  
+  Mar 1878 | MILLWARD, Thomas | Liverpool | 8b/44 |   | spouse: 1
+  Mar 1878 | MILLWARD, Thomas | Birmingham | 6d/219 |   | spouse: 0
+  Mar 1878 | MILLWARD, William | Chorlton | 8c/777 |  
+  Jun 1878 | Millward, Beatrice | Holywell | 11b/443 |  
+  Jun 1878 | MILLWARD, Beatrice | Holywell | 11b/445 |  
+  Jun 1878 | MILLWARD, Catherine | Lambeth | 1d/485 |  
+  Jun 1878 | MILLWARD, Henry | St. Asaph | 11b/559 |   | spouse: 1
+  Jun 1878 | MILLWARD, Isaac | Dudley | 6c/129 |  
+  Jun 1878 | MILLWARD, John Arthur | Middlesbro' | 9d/764 |  
+  Jun 1878 | MILLWARD, Joseph | Holborn | 1b/1072 |   | spouse: 0
+  Jun 1878 | MILLWARD, Joseph | Stourbridge | 6c/203 |  
+  Jun 1878 | MILLWARD, Lucy Jane | Cardiff | 11a/362 |  
+  Jun 1878 | MILLWARD, Lydia | Barrow S. | 7a/275 |   | spouse: 1
+  Jun 1878 | MILLWARD, Myra Jane | Wolverhampton | 6b/614 |   | spouse: 0
+  Jun 1878 | Millward, Richard | Bromsgrove | 6c/533 |   | spouse: 32
+  Jun 1878 | MILLWARD, Richard | Bromsgrove | 6c/593 |   | spouse: 0
+  Jun 1878 | MILLWARD, Sarah Ann | Kidderminster | 6c/306 |  
+  Jun 1878 | MILLWARD, Sarah Ann | Manchester | 8d/373 |  
+  Jun 1878 | MILLWARD, Thomas | Kidderminster | 6c/302 |  
+  Jun 1878 | MILLWARD, Thomas | W. Bromwich | 6b/955 |   | spouse: 1
+  Jun 1878 | Millward, William | Wareham | 5a/369 |   | spouse: 32
+  Jun 1878 | MILLWARD, William | Wareham | 5a/569 |   | spouse: 0
+  Sep 1878 | , Alexander | Pancras | 1b/7 |  
+  Sep 1878 | , Ann | Rochdale | 8e/151 |  
+  Sep 1878 | , Edwen | Birmingham | 6d/13 |  
+  Sep 1878 | , Fanny | Reigate | 2a/258 |  
+  Sep 1878 | , Hector | Marylebone | 1a/1004 |  
+  Sep 1878 | , Henry | Blackburn | 8e/633 |  
+  Sep 1878 | , James | Auckland | 10a/254 |  
+  Sep 1878 | , Martha | Bakewell | 7b/910 |  
+  Sep 1878 | , Mary Eliza | Barton R. | 6a/268 |   | spouse: 1
+  Sep 1878 | , Samuel | Stourbridge | 6c/198 |   | spouse: 0
+  Dec 1878 | , Charles | Poplar | 1c/1263 |   | spouse: 1
+  Dec 1878 | , Charles | Windsor | 2c/934 |   | spouse: 0
+  Dec 1878 | , Eldred | Macclesfield | 8a/206 |  
+  Dec 1878 | , Francis Joseph | Prestwich | 8d/590 |  
+  Dec 1878 | , Frederick Thomas | Stoke T. | 6b/325 |   | spouse: 1
+  Dec 1878 | , John | Aston | 6d/393 |   | spouse: 0
+  Dec 1878 | , Joseph | Aston | 6d/560 |  
+  Dec 1878 | , Joseph | Wolstanton | 6b/152 |  
+  Dec 1878 | , Lydia | Walsall | 6b/938 |  
+  Dec 1878 | , Margaret | Bridgend | 11a/653 |  
+  Dec 1878 | , Mary Elizabeth | Macclesfield | 8a/213 |  
+  Dec 1878 | , Robert | Aston | 6d/417 |  
+  Dec 1878 | , Sarah Jane | Macclesfield | 8a/206 |  
+  Dec 1878 | , Thomas | Leeds | 9b/546 |  
+  Dec 1878 | , Thomas | Kidderminster | 6c/312 |  
+  Dec 1878 | , Thomas Darwell | Preston | 8e/836 |  
+  Dec 1878 | , William Henry | Wellington, Sh. | 6a/1458 |   | spouse: 1
+=== L1_mar_milward_1863_1878 {'qtype': 'Marriages', 'surname': 'Milward', 'start': '1863', 'end': '1878'} (331) ===
+  Mar 1863 | MILWARD, Ellen | Ashbourne | 7b/574 | spouse: 0
+  Mar 1863 | Milward, Fanny | Shardlow | 7b/406a |  
+  Mar 1863 | MILWARD, George | Chesterfield | 7b/643 |  
+  Mar 1863 | MILWARD, Fanny | Shardlow | 7b/406a |  
+  Mar 1863 | MILWARD, Robert Harding | Stourbridge | 6c/229 |  
+  Mar 1863 | MILWARD, William | Ashborne | 7b/591 |   | spouse: 1
+  Jun 1863 | Milward, Bosville | Nottingham | /285 |   | spouse: 0
+  Jun 1863 | Milward, Francis | Ashborne | /719 |   | spouse: 1
+  Jun 1863 | Milward, William | Pancras | 1b/5 |   | spouse: 0
+  Jun 1863 | Milward, William Phillip | Westminster | 1a/611 |   | spouse: 1
+  Sep 1863 | MILWARD, George | Alcester | 6d/689 |   | spouse: 0
+  Sep 1863 | Milward, John Aloyius | Evesham | 6c/417 |  
+  Sep 1863 | MILWARD, John Alozius | Evesham | 6c/ |  
+  Sep 1863 | MILWARD, Maria | Carmarthen | 11a/806 |  
+  Sep 1863 | MILWARD, Richard | Edmonton | 3a/198 |  
+  Sep 1863 | MILWARD, Thomas | Aston | 6d/358 |  
+  Dec 1863 | Milward, Mary | Cardiff | 11a/363 |  
+  Dec 1863 | Milward, Thomas | Burton | 6b/469 |   | spouse: 1
+  Mar 1864 | , George Daniel | Ashborne | 7b/649 |  
+  Mar 1864 | , John | Uttoxeter | 6b/379 |   | spouse: 0
+  Mar 1864 | , John | Bromsgrove | 6c/503 |  
+  Mar 1864 | , John Blockley | Barnet | 3a/123 |  
+  Mar 1864 | , Maria Bushell | St Martin | 1a/539 |   | spouse: 1
+  Mar 1864 | , Thomas | Chapel le F | 7b/791 |  
+  Mar 1864 | , Thomas Whiston | Stoke T | 6b/228 |  
+  Jun 1864 | , Ellen | Bridgnorth | 6a/1082 |   | spouse: 0
+  Jun 1864 | , Thomas | Chesterfield | 7b/829 |  
+  Sep 1864 | MILWARD, George | Droitwich | 6c/506a |  
+  Sep 1864 | MILWARD, George Alfred | St Geo East | 1c/888 |   | spouse: 1
+  Sep 1864 | MILWARD, Jemima | Islington | 1b/419 |   | spouse: 0
+  Sep 1864 | MILWARD, Martha | Belper | 7b/612 |  
+  Sep 1864 | MILWARD, Mary Ann | Kings N. | 6c/596 |   | spouse: 1
+  Sep 1864 | MILWARD, Sarah Ann | Dudley | 6c/21 |  
+  Dec 1864 | Milward, George | Droitwich | /609 |   | spouse: 0
+  Mar 1865 | , Charles Richard | Wolverhampton | 6b/639 |  
+  Mar 1865 | , Christopher Annakin | Doncaster | 9c/651 |  
+  Mar 1865 | , Emma | Cheadle | 6b/333 |  
+  Mar 1865 | , Francis | Bakewell | 7b/723 |  
+  Mar 1865 | , Mary Ann | Pancras | 1b/181 |  
+  Jun 1865 | , Ann | Belper | 7b/694 |  
+  Jun 1865 | , Charlotte Sophia | Exeter | 5b/180 |  
+  Jun 1865 | , Deborah Gould | Belper | 7b/689 |  
+  Jun 1865 | , James | Kensington | 1a/173 |  
+  Jun 1865 | , James | Pontypool | 11a/219 |  
+  Jun 1865 | , John | St Geo Han Sq | 1a/435 |   | spouse: 1
+  Jun 1865 | , Margaret | Hereford | 6a/913 |   | spouse: 0
+  Jun 1865 | , Margret Reynell | Newton A | 5b/293 |   | spouse: 1
+  Jun 1865 | , Mary Ann | Birmingham | 6d/181 |   | spouse: 0
+  Sep 1865 | , Henry | Derby | 7b/517 |  
+  Sep 1865 | MILWARD, HENRY | DERBY | 7B/577 |  
+  Sep 1865 | Milward, John | Liverpool | 8b/86 |   | spouse: 1
+  Sep 1865 | Milward, Margaret Ann | Chesterfield | 7b/729 |   | spouse: 0
+  Sep 1865 | Milward, Marget Ann | Chesterfield | 7b/ |  
+  Sep 1865 | MILWARD, THOMAS | CHEADLE | 6B/367 |  
+  Dec 1865 | Milward, Ann | Southwell | 7b/525 |  
+  Dec 1865 | Milward, Fanny | Newark | 7b/596 |  
+  Dec 1865 | Milward, Frederick John | St Giles | 1b/884 |  
+  Dec 1865 | Milward, James | Pontypool | 11a/243 |  
+  Dec 1865 | Milward, John | Kidderminster | 6c/433 |  
+  Dec 1865 | Milward, Mary Jane | Mt Drayton | 6a/1522 |   | spouse: 1
+  Dec 1865 | Milward, Ruth | Radford | 7b/289 |   | spouse: 0
+  Mar 1866 | MILWARD, Elizabeth | Pancras | 1b/124 |  
+  Mar 1866 | MILWARD, Elizabeth | Cardiff | 11a/352 |  
+  Mar 1866 | MILWARD, Emma | Chesterfield | 7b/691 |  
+  Mar 1866 | MILWARD, George | St James | 1a/656 |   | spouse: 1
+  Mar 1866 | MILWARD, James | Basford | 7b/158 |   | spouse: 0
+  Mar 1866 | MILWARD, Sarah R | Stourbridge | 6c/195 |  
+  Mar 1866 | MILWARD, Susanna S | Camberwell | 1d/683 |  
+  Mar 1866 | MILWARD, Susannah S | Camberwell | 1d/ |  
+  Jun 1866 | Milward, Caroline | Alcester | 6d/794 |  
+  Jun 1866 | Milward, Eliza | Dudley | 6c/19 |   | spouse: 1
+  Jun 1866 | Milward, Fanny | Burton | 6b/458 |  
+  Jun 1866 | Milward, Henry | Basford | 7b/174 |   | spouse: 0
+  Jun 1866 | Milward, John | Northampton | 3b/136a |  
+  Jun 1866 | Milward, John | Clerkenwell | 1b/976 |  
+  Jun 1866 | Milward, Robert | Sheffield | 9c/518 |  
+  Jun 1866 | Milward, Sophia | Alcester | 6d/794 |  
+  Sep 1866 | MILWARD, Elizabeth M | Wolverhampton | 6b/554 |  
+  Sep 1866 | MILWARD, James T | Sheffield | 9c/487 |  
+  Dec 1866 | , Eleanor | Bromley | 2a/536 |  
+  Dec 1866 | , George | Liverpool | 8b/107 |   | spouse: 1
+  Dec 1866 | , George N | Wandsworth | 1d/893 |   | spouse: 0
+  Dec 1866 | , Maria | Hackney | 1b/635 |  
+  Dec 1866 | , Samuel | Wolstanton | 6b/135 |  
+  Dec 1866 | , Samuel | Marylebone | 1a/1016 |  
+  Dec 1866 | , Susannah | Nottingham | 7b/393 |  
+  Mar 1867 | Milward, Edward | W. Bromwich | 6b/812 |   | spouse: 1
+  Mar 1867 | Milward, William | Stoke T. | 6b/299 |  
+  Jun 1867 | MILWARD, Mary | Ashborne | 7b/825 |  
+  Jun 1867 | MILWARD, Mary | Bridgnorth | 6a/1027 |   | spouse: 0
+  Jun 1867 | MILWARD, Thomas Henry | Kingston | 2a/346 |  
+  Jun 1867 | MILWARD, Victor | Bromsgrove | 6c/571 |  
+  Sep 1867 | , Elizabeth | Bridgend | 11a/597 |  
+  Sep 1867 | , John | Otley | 9a/171 |  
+  Sep 1867 | , Thomas Herbert | Martley | 6c/347 |  
+  Sep 1867 | , William | Belper | 7b/592 |  
+  Dec 1867 | , George |  | /826 |  
+  Dec 1867 | , Hannah | Stoke T. | 6b/354 |   | spouse: 1
+  Dec 1867 | , Henry Anderson | St. Giles | 1b/764 |  
+  Dec 1867 | , Mary | Stoke T. | 6b/303 |  
+  Dec 1867 | , Thomas | Belper | 7b/878 |   | spouse: 0
+  Dec 1867 | , William | Cardiff | 11a/411 |  
+  Mar 1868 | Milward, Hannah | West Bromwich | 6b/734 |  
+  Mar 1868 | MILWARD, John | Ashborne | 7b/613 |   | spouse: 1
+  Jun 1868 | Milward, Elizabeth | Belper | /761 |   | spouse: 0
+  Jun 1868 | Milward, Elizabeth | Cleobury Mortimer | 6a/1051 |  
+  Jun 1868 | Milward, John | Birmingham | 6d/80 |  
+  Jun 1868 | Milward, Joseph | Pancras | 1b/244 |  
+  Jun 1868 | Milward, Lavinia | Burton On Trent | 6b/411 |   | spouse: 1
+  Jun 1868 | Milward, Letitia | Alcester | 6d/735 |   | spouse: 0
+  Jun 1868 | Milward, William | Stoke On Trent | 6b/228 |   | spouse: 1
+  Sep 1868 | MILWARD, Elisha | Hackney | 1b/719 |   | spouse: 0
+  Sep 1868 | Milward, Elisho | Hackney | 1b/749 |  
+  Sep 1868 | Milward, Elizabeth Ann | Macclesfield | 8a/161 |  
+  Sep 1868 | Milward, Joseph | Dudley | 6c/9 |   | spouse: 1
+  Sep 1868 | Milward, Mary Ann G | Farringdon | 2c/429 |   | spouse: 3
+  Sep 1868 | MILWARD, Mary Anne G | Faringdon | 2c/ |   | spouse: 0
+  Dec 1868 | , Joseph | Derby | 7b/745 |  
+  Dec 1868 | , Martha Ann | Nottingham | 7b/416 |  
+  Dec 1868 | , Mary | Nottingham | 7b/415 |  
+  Dec 1868 | , Samuel | Salford | 8d/35 |  
+  Dec 1868 | , Susannah Lydia | St. George S. | 1d/137 |   | spouse: 1
+  Dec 1868 | , William | Cheadle | 6b/434 |   | spouse: 0
+  Mar 1869 | , Edmund | Derby | 7b/535 |  
+  Mar 1869 | , Sarah | Bromsgrove | 6c/485 |  
+  Jun 1869 | Milward, George | Lambeth | 1d/556 |  
+  Jun 1869 | Milward, George | Birmingham | 6d/103 |  
+  Jun 1869 | Milward, Harriet | Belper | 7b/705 |  
+  Jun 1869 | Milward, Jane | Cardiff | 11a/373 |  
+  Jun 1869 | Milward, John | Chapel En Le Frith | 7b/909 |  
+  Jun 1869 | Milward, John Davies | Weobly | 6a/899 |   | spouse: 1
+  Jun 1869 | Milward, Joseph | Manchester | 8d/453 |   | spouse: 0
+  Jun 1869 | Milward, Margaret | Tenbury | 6c/303 |  
+  Jun 1869 | Milward, Maria | Stoke On Trent | 6b/248 |   | spouse: 1
+  Jun 1869 | Milward, Samuel | Bakewell | 7b/894 |   | spouse: 0
+  Jun 1869 | Milward, Tabitha | Derby | 7b/585 |  
+  Jun 1869 | Milward, William Hards | Islington | 1b/270 |  
+  Sep 1869 | MILWARD, Hardwick B | Westminster St. M. | 1a/639 |   | spouse: 1
+  Sep 1869 | MILWARD, Israel William | Burton | 6b/459 |  
+  Sep 1869 | MILWARD, Jane | Chesterfield | 7b/817 |   | spouse: 0
+  Sep 1869 | MILWARD, Sarah | Nottingham | 7b/247 |  
+  Sep 1869 | MILWARD, William | Wortley | 9c/218 |   | spouse: 1
+  Sep 1869 | MILWARD, William | Burton | 6b/425 |  
+  Dec 1869 | , Edward | King's N. | 6c/778 |  
+  Dec 1869 | , Henry | Belper | 7b/862 |   | spouse: 0
+  Dec 1869 | , Louisa | H. Hempstead | 3a/569 |   | spouse: 1
+  Dec 1869 | , Sarah | Presteigne | 11b/305 |   | spouse: 0
+  Mar 1870 | , Henry | Stone | 6b/50 |  
+  Mar 1870 | , Samuel | Dudley | 6c/21 |   | spouse: 1
+  Mar 1870 | Milward, Thomas | Merthyr Tydfil | 11a/460 |   | spouse: 0
+  Jun 1870 | , Anna Maria | Bradford Yorks | 9b/7 |   | spouse: 1
+  Jun 1870 | , Elizabeth | King's Norton | 6c/659 |  
+  Jun 1870 | , Elizabeth Theresa | Kensington | 1a/171 |   | spouse: 0
+  Jun 1870 | , James | Worcester | 6c/424 |  
+  Dec 1870 | MILWARD, Caroline | Bromsgrove | /737 |  
+  Dec 1870 | MILWARD, Maria | Stoke T. | 6b/346 |   | spouse: 1
+  Dec 1870 | MILWARD, Mary | Holborn | 1b/982 |   | spouse: 0
+  Dec 1870 | MILWARD, Mary Ann | Leicester | 7a/382 |   | spouse: 1
+  Dec 1870 | MILWARD, Sarah | Chesterfield | 7b/1039 |   | spouse: 0
+  Dec 1870 | MILWARD, Stephen | Belper | 7b/914a |  
+  Dec 1870 | MILWARD, William Henry | Birmingham | 6d/200 |  
+  Mar 1871 | , Alfred | Belper | 7b/612 |  
+  Mar 1871 | , Mary Ann | Bakewell | 7b/838 |  
+  Jun 1871 | Milward, Hannah | Ashborne | /920 |   | spouse: 1
+  Jun 1871 | Milward, Hiram | Shardlow | /675 |   | spouse: 0
+  Jun 1871 | Milward, John | Pershore | 6c/560 |  
+  Jun 1871 | Milward, Mary Ann | Madeley | 6a/1225 |  
+  Jun 1871 | Milward, Mary Ann | Cardiff | 11a/374 |  
+  Jun 1871 | Milward, Mary Jane | W. Bromwich | 6b/913 |   | spouse: 1
+  Jun 1871 | Milward, Thomas | Cardiff | 11a/304 |   | spouse: 0
+  Jun 1871 | Milward, William | Chester le S. | 10a/663 |   | spouse: 1
+  Sep 1871 | MILWARD, Amelia | Nottingham | 7b/398 |   | spouse: 0
+  Sep 1871 | MILWARD, Emma | Belper | 7b/688 |  
+  Sep 1871 | MILWARD, Hannah Louisa | W. Bromwich | 6b/890 |   | spouse: 1
+  Sep 1871 | MILWARD, John | Brighton | 2b/304 |   | spouse: 0
+  Sep 1871 | MILWARD, Joseph | Cleobury M. | 6a/1005 |   | spouse: 1
+  Sep 1871 | MILWARD, Mary | Shardlow | 7b/538 |   | spouse: 0
+  Dec 1871 | Milward, Ann | Uttoxeter | 6b/512 |  
+  Dec 1871 | Milward, Frances Orme | Manchester | 8d/614 |  
+  Dec 1871 | Milward, Frederick | Cheadle | 6b/467 |  
+  Dec 1871 | Milward, John | Manchester | 8d/476 |  
+  Dec 1871 | Milward, Rebecca | Pershore | 6c/707 |  
+  Mar 1872 | , Emma | Bakewell | 7b/855 |  
+  Mar 1872 | , George Coulson | York | 9d/61 |  
+  Mar 1872 | , Mary | Belper | 7b/640 |   | spouse: 32
+  Mar 1872 | , William | Derby | 7b/575 |   | spouse: 0
+  Jun 1872 | MILWARD, Hannah | Rotherham | 9c/808 |  
+  Jun 1872 | MILWARD, John | Stoke T. | 6b/280 |   | spouse: 1
+  Jun 1872 | MILWARD, Richard | Chelsea | 1a/482 |   | spouse: 0
+  Sep 1872 | , Harriet | Lutterworth | 7a/13 |  
+  Sep 1872 | , James | Cheltenham | 6a/733 |  
+  Sep 1872 | , Jane | Oldham | 8d/1046 |  
+  Sep 1872 | , John James | Dorking | 2a/226 |  
+  Sep 1872 | , Margaret | Kington | 6a/927 |  
+  Sep 1872 | , Mary Anne | Alcester | 6d/859 |  
+  Sep 1872 | , Thomas | Crediton | 5b/713 |  
+  Dec 1872 | , Alfred | Kidderminster | 6c/434 |  
+  Dec 1872 | , Annie Bartlett | Newton A. | 5b/256 |   | spouse: 1
+  Dec 1872 | , Emily | Staines | 3a/24 |   | spouse: 0
+  Dec 1872 | , George | Uttoxeter | 6b/519 |  
+  Dec 1872 | , Jane | Aston | 6d/600 |  
+  Dec 1872 | , Mary Ann | Dudley | 6c/43 |   | spouse: 1
+  Dec 1872 | , Mary Elizabeth | Darlington | 10a/41 |   | spouse: 0
+  Mar 1873 | , Agnes | Sheffield | 9c/553 |  
+  Mar 1873 | , George | Nottingham | 7b/316 |  
+  Mar 1873 | , Henry | Kington | 6a/833 |  
+  Mar 1873 | , Mary Jane | Bakewell | 7b/905 |  
+  Jun 1873 | Milward, Catherine | Aston | 6d/453 |  
+  Jun 1873 | Milward, John | Wolverhampton | 6b/831 |  
+  Jun 1873 | Milward, Margaret | Worcester | 6c/465 |  
+  Jun 1873 | MILWARD, Mary | Hackney | 1b/731 |  
+  Jun 1873 | Milward, Mary | Hackney | 1b/734 |  
+  Jun 1873 | Milward, Mary | Manchester | 8d/693 |  
+  Sep 1873 | MILWARD, Dinah | Wolstanton | 6b/123 |  
+  Sep 1873 | MILWARD, Frances Grace | St.Geo.H.Sq. | 1a/634 |   | spouse: 1
+  Sep 1873 | MILWARD, George | Weobley | 6a/971 |   | spouse: 0
+  Sep 1873 | MILWARD, Herbert | Chelsea | 1a/479 |  
+  Dec 1873 | , Abraham | Blackburn | 8e/535 |  
+  Dec 1873 | , Benjamin | Wolverhampton | 6b/943 |  
+  Dec 1873 | , Elizabeth | Shardlow | 7b/826 |  
+  Dec 1873 | , James | Burton upon Trent | 6b/667 |  
+  Dec 1873 | , John | Belper | 7b/1033 |  
+  Dec 1873 | , Sarah | Ludlow | 6a/1181 |  
+  Dec 1873 | , William | Belper | 7b/1117 |  
+  Mar 1874 | , Amelia | Leicester | 7a/336 |   | spouse: 1
+  Mar 1874 | , Henry | Belper | 7b/681 |   | spouse: 0
+  Mar 1874 | , John William | Leeds | 9b/516 |  
+  Mar 1874 | , Samuel | Radford | 7b/237 |  
+  Mar 1874 | , Sarah | Dewsbury | 9b/802 |  
+  Mar 1874 | , Thomas | Kington | 6a/801 |  
+  Mar 1874 | , William | Stoke T. | 6b/289 |   | spouse: 1
+  Mar 1874 | , William | Hailsham | 2b/111 |   | spouse: 0
+  Jun 1874 | , Alfred | Wolstanton | 6b/137 |  
+  Jun 1874 | , Alfred Edward | Corwen | 11b/677 |  
+  Jun 1874 | , Emma | Bethnal Green | 1c/401 |  
+  Jun 1874 | , George | Kington | 6a/1047 |   | spouse: 32
+  Jun 1874 | , Mary Jane | Chester le S. | 10a/797 |   | spouse: 1
+  Sep 1874 | Milward, Anne | Pershore | 6c/485 |   | spouse: 0
+  Sep 1874 | Milward, Charlotte | Dudley | 6c/71 |   | spouse: 1
+  Sep 1874 | Milward, Elizabeth | Martley | 6c/367 |   | spouse: 0
+  Sep 1874 | Milward, Sarah Smith | Dewsbury | 9b/983 |  
+  Sep 1874 | Milward, William | Nottingham | 7b/368 |  
+  Sep 1874 | Milward, William Henry | Pancras | 1b/178 |  
+  Dec 1874 | , Annie | Derby | 7b/860 |  
+  Dec 1874 | , Elizabeth | Derby | 7b/897 |  
+  Dec 1874 | , Emma | Wolstanton | 6b/190 |  
+  Dec 1874 | , George | Derby | 7b/935 |  
+  Dec 1874 | , Hannah | Wortley | 9c/366 |   | spouse: 1
+  Dec 1874 | , John | Stoke T. | 6b/288 |  
+  Dec 1874 | , Richard | Belper | 7b/958 |   | spouse: 0
+  Dec 1874 | , Thomas | Warwick | 6d/948 |   | spouse: 1
+  Mar 1875 | MILWARD, Ann | Ecclesall B. | 9c/297 |  
+  Mar 1875 | MILWARD, Eliza Jane | Cardiff | 11a/275 |   | spouse: 0
+  Mar 1875 | MILWARD, George Henry H | Oldham | 8d/952 |  
+  Jun 1875 | Milward, Ann | Cheadle | 6b/417 |  
+  Jun 1875 | Milward, Annie | King's N. | 6c/617 |   | spouse: 1
+  Jun 1875 | Milward, George | Worcester | 6c/405 |   | spouse: 0
+  Jun 1875 | Milward, Jane | Weobly | 6a/901 |   | spouse: 1
+  Jun 1875 | Milward, Kate | Basford | 7b/160 |   | spouse: 0
+  Jun 1875 | Milward, Ruth | Rochdale | 8e/10 |  
+  Jun 1875 | Milward, Sarah | Thrapston | 3b/327 |  
+  Sep 1875 | , Alfred | Uttoxeter | 6b/391 |  
+  Sep 1875 | , Eliza Anne | Belper | 7b/857 |  
+  Sep 1875 | , Elizabeth | Stoke T. | 6b/328 |   | spouse: 1
+  Sep 1875 | , Isaac | Newton A. | 5b/265 |  
+  Sep 1875 | , Patience | Belper | 7b/803 |   | spouse: 0
+  Sep 1875 | , Thomas | Bridgnorth | 6a/1075 |  
+  Dec 1875 | MILWARD, Ann | Stoke T. | 6b/363 |   | spouse: 1
+  Dec 1875 | MILWARD, Ann Elizabeth | Birmingham | 6d/252 |   | spouse: 0
+  Dec 1875 | MILWARD, George | Aston | 6d/608 |  
+  Dec 1875 | MILWARD, Hannah | Birmingham | 6d/181 |  
+  Dec 1875 | MILWARD, Joseph | Alcester | 6d/1110 |  
+  Dec 1875 | MILWARD, Martha | Bingham | 7b/757 |   | spouse: 32
+  Dec 1875 | MILWARD, Mary | Kidderminster | 6c/445 |   | spouse: 0
+  Dec 1875 | MILWARD, Walter | St. Geo. East | 1c/969 |   | spouse: 1
+  Mar 1876 | , Ellen | Poplar | /781 |  
+  Mar 1876 | , George Thomas | Barnsley | 9c/188 |   | spouse: 0
+  Mar 1876 | , Jesse William | Newport P. | 3a/633 |   | spouse: 1
+  Jun 1876 | Milward, Annie Elizabeth |  | /821 |  
+  Jun 1876 | Milward, Mary Eliza | Pershore | 6c/495 |   | spouse: 0
+  Jun 1876 | Milward, William | Newport P. | 3a/836 |   | spouse: 1
+  Sep 1876 | , Arthur Prendergast | Droitwich | 6c/527 |   | spouse: 0
+  Sep 1876 | , James | Newport P. | 3a/771 |   | spouse: 1
+  Sep 1876 | , James | King's N. | 6c/654 |  
+  Sep 1876 | , Thomas | W. Derby | 8b/ |  
+  Sep 1876 | , Thomas James | Mansfield | 7b/97 |   | spouse: 0
+  Sep 1876 | , William | Wortley | 9c/284 |   | spouse: 1
+  Dec 1876 | MILWARD, Edward | Tynemouth | 10b/320 |   | spouse: 0
+  Dec 1876 | MILWARD, Emma | Birmingham | 6d/234 |  
+  Dec 1876 | MILWARD, Emma | Aston | 6d/573 |  
+  Dec 1876 | MILWARD, James | Chesterfield | 7b/1167 |  
+  Dec 1876 | MILWARD, Martha | Liverpool | 8b/229 |   | spouse: 1
+  Dec 1876 | MILWARD, Robert | Cheltenham | 6a/869 |   | spouse: 0
+  Dec 1876 | MILWARD, Sarah Ann | Belper | 7b/1002 |  
+  Dec 1876 | MILWARD, Susannah | Aston | 6d/573 |  
+  Mar 1877 | , David | Birmingham | /81 |  
+  Mar 1877 | , William Henry | Bromsgrove | 6c/440 |  
+  Jun 1877 | , Emma | Cardiff | 11a/350 |  
+  Jun 1877 | , Robert | Ashborne | 7b/943 |   | spouse: 1
+  Jun 1877 | , Thomas | Aston | 6d/432 |   | spouse: 0
+  Jun 1877 | , Thomas | Leicester | 7a/382 |   | spouse: 1
+  Jun 1877 | , William | Bakewell | 7b/1074 |   | spouse: 0
+  Sep 1877 | Milward, Ann | Tenbury | 6c/335 |  
+  Sep 1877 | Milward, Elizabeth | Belper | 7b/804 |  
+  Sep 1877 | Milward, Hannah | Ashby Z. | 7a/157 |   | spouse: 1
+  Sep 1877 | Milward, Samuel | Uttoxeter | 6b/403 |   | spouse: 0
+  Sep 1877 | Milward, Selina | Ashby Z. | 7a/157 |   | spouse: 1
+  Dec 1877 | , Ann | King's N. | 6c/756 |  
+  Dec 1877 | , Josiah | Chesterfield | 7b/1070 |   | spouse: 0
+  Dec 1877 | , Selina Mary | Wolverhampton | 6b/905 |  
+  Mar 1878 | MILWARD, Harry James | Worcester | 6c/283 |  
+  Mar 1878 | MILWARD, Martha | Ashborne | 7b/694 |   | spouse: 1
+  Jun 1878 | Milward, Ada Warner | Belper | /809 |   | spouse: 0
+  Jun 1878 | MILWARD, Ann Warner | Belper | / |  
+  Jun 1878 | MILWARD, Arabella | Leicester | 7a/328 |   | spouse: 1
+  Jun 1878 | MILWARD, Elizabeth | Oldham | 8d/809 |   | spouse: 0
+  Jun 1878 | MILWARD, Emily | W. Bromwich | 6b/866 |   | spouse: 1
+  Jun 1878 | MILWARD, John | Lambeth | 1d/459 |   | spouse: 0
+  Jun 1878 | MILWARD, Selina | Halifax | 9a/695 |  
+  Sep 1878 | , John Charles | Leicester | 7a/379 |   | spouse: 1
+  Dec 1878 | , Charles | Burton | 6b/590 |  
+  Dec 1878 | , Clara | Leicester | 7a/501 |  
+  Dec 1878 | , Edwin | Bromsgrove | 6c/652 |   | spouse: 0
+  Dec 1878 | , Eldred | Macclesfield | 8a/206 |  
+  Dec 1878 | , Elizabeth | Pershore | 6c/573 |  
+  Dec 1878 | , Ellen | Stoke T. | 6b/241 |   | spouse: 1
+  Dec 1878 | , Joseph | Cheadle | 6b/424 |   | spouse: 0
+  Dec 1878 | , Matilda | Leicester | 7a/385 |   | spouse: 1
+  Dec 1878 | , Sarah Jane | Macclesfield | 8a/206 |   | spouse: 0
+  Dec 1878 | , Sarah Jane | Wolverhampton | 6b/837 |  
+  Dec 1878 | , Thomas | Kidderminster | 6c/312 |  
+=== PAGE Marriages Mar 1870 Halifax 9a/516 (4) ===
+  Mar 1870 | EMERSON, Thomas Simpson | Halifax | 9a/516 | spouse: 0
+  Mar 1870 | MILLWARD, Christiana | Halifax | 9a/ |  
+  Mar 1870 | ROBOTHAM, Sarah Jane | Halifax | 9a/ |  
+  Mar 1870 | TURNER, Thomas | Halifax | 9a/ |  
+
+FreeBMD searches for Mary Emerson (mother of Thomas Simpson Emerson), Lincolnshire and elsewhere
+
+=== L1_mar_emerson_mary_1857_1880 {'qtype': 'Marriages', 'surname': 'Emerson', 'given': 'Mary', 'start': '1857', 'end': '1880'} (54) ===
+  Jun 1857 | Emerson, Mary | Teesdale | 10a/256 | spouse: 0
+  Jun 1857 | Emerson, Mary | Goole | 9c/627 |  
+  Jun 1857 | Emerson, Mary Ann Pleasents | Yarmouth | 4b/25 |  
+  Dec 1857 | , Mary | Aylsham | /197 |  
+  Mar 1858 | , Mary Vie | Bath | 5c/991 |  
+  Sep 1858 | , Mary Ann | Manchester | 8d/473 |  
+  Mar 1859 | , Mary Rachel | Louth | 7a/781 |  
+  Dec 1859 | , Mary Ann | Gainsbro' | /1285 |   | spouse: 1
+  Jun 1860 | ,  | Bury St. E. | 4a/753 |  
+  Dec 1860 | , Mary Drake | Freebridge L | 4b/951 |  
+  Sep 1861 | EMERSON, Mary | Hexham | 10b/327 |   | spouse: 0
+  Dec 1862 | Emerson,  | Macclesfield | 8a/130 |  
+  Mar 1863 | , Mary Lucy | Cardiff | 11a/263 |  
+  Jun 1864 | , Mary Ann | Louth | 7a/1110 |  
+  Dec 1865 | , Mary | Cockermouth | 10b/835 |  
+  Mar 1866 | EMERSON, Mary A | Brentford | 3a/48 |  
+  Sep 1866 | , Mary | Newcastle T. | 10b/3 |   | spouse: 1
+  Dec 1866 | , Mary A | Easington | 10a/525 |   | spouse: 0
+  Mar 1867 | , Mary Elizabeth | Hull | 9d/279 |  
+  Sep 1868 | Emerson, Mary | Weardale | 10a/270 |  
+  Dec 1868 | EMERSON, Mary Ann | Greenwich | 1d/980 |  
+  Dec 1868 | EMERSON, Mary Ann | Bakewell | 7b/1057 |  
+  Dec 1868 | EMERSON, Mary Hannah | Thorne | 9c/833 |  
+  Mar 1869 | Emerson, Mary | St. Geo. H. Sq. | 1a/441 |   | spouse: 1
+  Jun 1869 | EMERSON, Mary Ann | Gainsbro' | 7a/1405 |  
+  Jun 1869 | EMERSON, Mary Ann | Gt. Boughton | 8a/497 |  
+  Sep 1869 | ,  | Chesterton | 3b/732 |   | spouse: 0
+  Sep 1869 | , Mary Ann G | Chesterton | 3b/ |  
+  Dec 1871 | Emerson, Mary Ann | Forehoe | 4b/437 |  
+  Sep 1872 | EMERSON,  | Smallburgh | /75 |  
+  Dec 1872 | , Mary | Manchester | 8d/778 |  
+  Dec 1872 | , Mary Ann | Marylebone | 1a/934 |  
+  Dec 1872 | , Mary Elizabeth | Holywell | 11b/497 |   | spouse: 32
+  Dec 1873 | , Mary Ann | Blything | 4a/1659 |   | spouse: 0
+  Jun 1875 | , Mary | Sculcoates | 9d/215 |  
+  Sep 1875 | ,  | Auckland | 10a/288 |  
+  Sep 1875 | , Mary Jane | Rotherham | 9c/763 |  
+  Dec 1875 | , Mary | W. Ham | 4a/109 |   | spouse: 1
+  Dec 1875 | , Mary | Doncaster | 9c/1047 |   | spouse: 0
+  Dec 1875 | , Mary Agnes | Wigton | 10b/873 |  
+  Dec 1875 | , Mary Ann | Thanet | 2a/1495 |  
+  Dec 1875 | , Mary Ann | Lincoln | 7a/1029 |  
+  Dec 1875 | , Mary Anne | Barnet | 3a/255 |  
+  Mar 1876 | , Mary Jane | Newcastle T. | 10b/199 |   | spouse: 1
+  Sep 1876 | Emerson, Mary | St Saviour | 1d/134 |  
+  Dec 1876 | , Mary Ann | Bosmere | 4a/1243 |   | spouse: 0
+  Sep 1877 | EMERSON,  |  | /863 |  
+  Dec 1877 | Emerson, Mary | Atherstone | 6d/688 |  
+  Dec 1877 | Emerson, Mary | King's L. | 4b/935 |   | spouse: 1
+  Mar 1878 | ,  | Louth | 7a/758 |   | spouse: 0
+  Jun 1878 | EMERSON, Mary Ann | Caistor | /1307 |  
+  Jun 1879 | Emerson, Mary Anna | Hexham | 10b/337 |  
+  Dec 1879 | , Mary Ann | St Saviour Southwark | 1d/230 |  
+  Dec 1879 | EMERSON, Mary Rebecca | Shoreditch | 1c/314 |  
+=== L1_death_emerson_mary_1851_1890 {'qtype': 'Deaths', 'surname': 'Emerson', 'given': 'Mary', 'start': '1851', 'end': '1890'} (104) ===
+  Jun 1851 | Emerson, Mary Ann | Newington | 4/257 | spouse: 0
+  Dec 1851 | EMERSON, Mary | Romford | 12/149 |  
+  Jun 1852 | Emerson,  | Chesterton | 3b/281 |  
+  Jun 1852 | EMERSON,  | Chesterton | 3b/3_1 |   | spouse: 64
+  Sep 1852 | ,  | Weardale | 10a/83 |   | spouse: 0
+  Dec 1852 | Emerson,  | Freebridge Lynn | 4b/225 |  
+  Dec 1852 | EMERSON,  | Freebridge | 4B/285 |   | spouse: 33
+  Jun 1853 | Emerson,  | Weardale | 10a/91 |   | spouse: 0
+  Dec 1853 | , Mary Ann |  | /24 |   | spouse: 32
+  Dec 1853 | , Mary Jane | Westminster | 1a/15_ |   | spouse: 65
+  Dec 1853 | , Mary Jane | Westminster | 1a/183 |   | spouse: 1
+  Mar 1854 | , Mary | Barrow | 7a/99 |  
+  Mar 1854 | , Mary Ann | Weardale | 10a/92 |   | spouse: 0
+  Sep 1854 | , Mary | Gainsbro' | 7a/411 |   | spouse: 1
+  Sep 1854 | , Mary | Newport P. | 3a/342 |  
+  Sep 1854 | , Mary | Cockermouth | 10b/276 |   | spouse: 0
+  Jun 1855 | ,  | Stockton | 10a/46 |  
+  Sep 1855 | , Mary Louisa | Cheltenham | 6a/207 |  
+  Sep 1856 | , Mary | Weardale | 10a/87 |  
+  Dec 1856 | , Mary Porter | Walsingham | 4b/1[58]0 |   | spouse: 64
+  Dec 1856 | EMERSON, Mary Porter | Walsingham | 4b/188 |   | spouse: 0
+  Sep 1857 | Emerson, Mary Ann | Kensington | 1a/49 |  
+  Mar 1858 | EMERSON,  | Thirsk | 9d/269 |  
+  Dec 1860 | Emerson, Mary | Weardale | 10a/110 |  
+  Dec 1860 | Emerson, Mary Ann | Rotherham | 9c/283 |  
+  Dec 1860 | Emerson, Mary Elizabeth | Leyburn | 9d/320 |  
+  Jun 1861 | EMERSON, Mary Ann | Lincoln | 7a/299 |  
+  Dec 1861 | Emerson,  | Morpeth | 10b/175 |  
+  Jun 1862 | , Mary | Caistor | 7a/352 |  
+  Sep 1862 | ,  | Oldham | 8d/341 |  
+  Dec 1862 | EMERSON,  | Preston | 8e/356 |  
+  Dec 1862 | EMERSON, Mary Hannah | Weardale | 10a/127 |  
+  Sep 1863 | Emerson, Mary Anne | Newark | 7b/196 |  
+  Sep 1863 | Emerson, Mary Ellen | Bury | 8C/234 |  
+  Sep 1863 | Emerson, Mary Ellen | Huddersfield | 9a/243 |  
+  Jun 1864 | , Mary Ann | Bury St E. | 4a/328 |   | spouse: 1
+  Sep 1865 | , Mary | Barrow | 7a/87 |  
+  Sep 1865 | , Mary | Louth | 7a/357 |   | spouse: 0
+  Mar 1866 | ,  | Weardale | 10a/144 | 65
+  Jun 1866 | EMERSON,  | Walsingham | 4b/224 | 73
+  Jun 1866 | EMERSON,  | Westminster | 1a/275 | 31 | spouse: 1
+  Mar 1867 | , Mary Jane | Preston | 8e/382 | 0 | spouse: 0
+  Sep 1867 | Emerson, Mary Ann | Dewsbury | 9b/373
+  Mar 1868 | , Mary | Cockermouth | 10b/360 | 73
+  Jun 1868 | EMERSON,  | Thorne | 9c/ | 30
+  Jun 1868 | EMERSON, Mary Ann | Docking | 4b/193 | 66
+  Dec 1868 | , Mary | Gateshead | 10a/459 | 84
+  Mar 1869 | ,  | Bath | 5c/539 | 40
+  Dec 1869 | Emerson,  | Whitehaven | 10b/369 | 1
+  Dec 1869 | Emerson, Mary Ann | King's L. | 4b/223 | 67 | spouse: 1
+  Jun 1870 | ,  | Reeth | 9d/365 | 14 | spouse: 0
+  Mar 1871 | EMERSON, Mary | Taunton | 5c/298 | 28
+  Dec 1871 | Emerson,  | Whitehaven | 10b/427 | 9
+  Mar 1872 | , Mary Ellen | Bury | 8c/375 | 2
+  Sep 1872 | EMERSON, Mary | Smallburgh | 4b/42 | 88
+  Sep 1872 | EMERSON, Mary | Weardale | 10a/195 | 39
+  Dec 1872 | Emerson,  | Bury | 8c/299 | 0
+  Mar 1873 | ,  | Caistor | 7a/420 | 32
+  Mar 1873 | , Mary Ann | Caistor | 7a/422 | 46
+  Jun 1873 | EMERSON,  | Bury | 8c/282 | 0
+  Mar 1874 | , Mary Hannah | Weardale | 10a/223 | 2
+  Jun 1874 | , Mary | Pancras | 1b/13 | 20
+  Dec 1874 | ,  | Weardale | 10a/239 | 79
+  Dec 1874 | , Mary Ann | St. Geo. H. Sq. | 1a/238 | 70 | spouse: 1
+  Mar 1875 | , Mary | Weardale | 10a/237 | 72 | spouse: 0
+  Jun 1875 | Emerson,  | Aston | 6d/224 | 45
+  Dec 1875 | EMERSON, Mary Ann | London C. | 1c/14 | 65 | spouse: 1
+  Mar 1876 | Emerson, Mary | Louth | 7a/386 | 71 | spouse: 0
+  Jun 1876 | , Mary Jane | St. Asaph | 11b/276 | 1 | spouse: 1
+  Sep 1876 | , Mary | Weardale | 10a/145 | 87 | spouse: 0
+  Dec 1876 | EMERSON, Mary Ann | Lanchester | /175 | 0
+  Mar 1877 | , Mary | Preston | 8e/370 | 29
+  Mar 1877 | , Mary | Weardale | 10a/148 | 79
+  Jun 1877 | , Mary Anne H | Marylebone | 1a/402 | 61
+  Mar 1878 | , Mary | Newport P. | 3a/387 | 78 | spouse: 1
+  Sep 1878 | Emerson,  | Worcester | 6c/192 | 72 | spouse: 0
+  Dec 1878 | EMERSON, Mary Lillie | Weardale | 10a/138 | 0
+  Sep 1879 | Emerson, Mary Ann | Cockermouth | 10b/308 | 54
+  Sep 1879 | Emerson, Mary Ann | Cockermouth | 10b/309
+  Sep 1879 | Emerson, Mary Jane | Auckland | 10a/104 | 22
+  Mar 1880 | EMERSON, Mary | Cheltenham | 6a/328 | 81
+  Jun 1880 | , Mary Jane | Loddon | 4b/138 | 29
+  Dec 1880 | , Mary | Louth | 7a/404 | 56
+  Sep 1881 | ,  | Westhampnett | 2b/203 | 81
+  Sep 1881 | , Mary Ann | Liverpool | 8b/91 | 0 | spouse: 1
+  Jun 1882 | , Mary | Weardale | 10a/147 | 64 | spouse: 0
+  Mar 1883 | ,  | Sunderland | /345 | 69
+  Dec 1883 | , Mary Ann | Mile End | 1c/382 | 10 | spouse: 1
+  Dec 1883 | , Mary Ellen | Barton R. | 6a/43 | 47
+  Mar 1884 | Emerson, Mary | Whitehaven | 10b/377 | 69 | spouse: 0
+  Jun 1885 | ,  | Bury | 8c/349 | 63
+  Dec 1885 | ,  | Caistor | 7a/359 | 78
+  Dec 1885 | , Mary Ann | Poplar | 1c/411 | 45 | spouse: 1
+  Jun 1886 | , Mary | Bury | 8c/345 | 57 | spouse: 0
+  Dec 1886 | EMERSON, Mary Ann | Sudbury | 4a/355 | 80
+  Mar 1887 | Emerson,  | Yarmouth | 4b/6
+  Sep 1887 | , Mary | Mitford | /177 | 56
+  Jun 1888 | , Mary Ann | Driffield | 9d/198 | 88
+  Dec 1888 | , Mary | Chester | 8a/245 | 70
+  Jun 1889 | EMERSON,  | Weardale | 10a/143 | 65
+  Sep 1889 | , Mary Bennett | Louth | 7a/354 | 67
+  Sep 1889 | , Mary Elizabeth | Chesterton | 3b/251 | 17
+  Jun 1890 | , Mary Isabella | Wandsworth | 1d/386 | 70
+  Dec 1890 | , Mary | Gainsbro' | 7a/447 | 73 | spouse: 1
+=== L1_death_emerson_1841_1865 {'qtype': 'Deaths', 'surname': 'Emerson', 'start': '1841', 'end': '1865'} (837) ===
+  Mar 1841 | EMERSON, Ann | Weardale | 24/243 | spouse: 0
+  Mar 1841 | EMERSON, Mary Ann | St Saviour Southwark | 4/405 |  
+  Mar 1841 | EMERSON, Mary Ann | Tynemouth | 25/315 |  
+  Mar 1841 | EMERSON, Sarah | Bury | 21/249 |  
+  Jun 1841 | Emerson, Eleanor | Lambeth | 4/154 |  
+  Jun 1841 | Emerson, Jane | Whitechapel | 2/336 |  
+  Jun 1841 | Emerson, Jane | Chester le Street | 24/32 |  
+  Jun 1841 | Emerson, Martha | Kings Lynn | 13/134 |  
+  Jun 1841 | Emerson, Matthew | Chester le Street | 24/32 |  
+  Jun 1841 | Emerson, Robert | Wandsworth | 4/359 |  
+  Jun 1841 | Emerson, Sarah Ann | Salford | 20/564 |  
+  Jun 1841 | Emerson, William | Mitford &c | 13/169 |   | spouse: 1
+  Jun 1841 | Emerson, William | Mutford &c | 13/ |   | spouse: 33
+  Sep 1841 | , Frances | Hexham | 25/170 |   | spouse: 0
+  Sep 1841 | , Mary | Leicester | 15/54 |   | spouse: 1
+  Sep 1841 | EMERSON, Mary | Leicester | 15/[56]9 |   | spouse: 65
+  Sep 1841 | EMERSON, Ruth | Leyburn | 24/256 |   | spouse: 0
+  Dec 1841 | , Ann | Walsingham | 13/240 |  
+  Dec 1841 | , Arthur | Newington | 4/239 |  
+  Dec 1841 | , Elizabeth | Chester le Street | 24/25 |  
+  Dec 1841 | , Jane | Chester le Street | 24/26 |  
+  Dec 1841 | , Mary Ann | St Pancras | 1/279 |   | spouse: 1
+  Dec 1841 | , Phoebe | Weardale | 24/221 |   | spouse: 32
+  Dec 1841 | , Phoebe | Weardale | 24/226 |   | spouse: 0
+  Dec 1841 | , Rachel | St Pancras | 1/245 |   | spouse: 1
+  Dec 1841 | , Thomas | Winslow | 6/281 |   | spouse: 0
+  Dec 1841 | , William | Louth | 14/309 |  
+  Mar 1842 | , Eleanor | Durham &c. | 24/56 |   | spouse: 1
+  Mar 1842 | , Jane | Heyham | 25/203 |   | spouse: 3
+  Mar 1842 | , John | Horncastle | 14/277 |   | spouse: 0
+  Mar 1842 | , Joseph | Horncastle | 14/ |  
+  Mar 1842 | , Mary | St.Luke | 2/212 |   | spouse: 1
+  Mar 1842 | , Mary Ellen | Cardiff | 26/278 |   | spouse: 0
+  Mar 1842 | , Ruth | Cockermouth | 25/78 |  
+  Mar 1842 | , Sarah | St.Pancras | 1/271 |   | spouse: 1
+  Mar 1842 | , Emily | Exeter | 10/68 |   | spouse: 0
+  Jun 1842 | , Clara | St. Pancras | 1/243 |   | spouse: 1
+  Jun 1842 | , Esther | Bury | 21/183 |   | spouse: 0
+  Jun 1842 | , Jane | Weardale | 24/217 |  
+  Jun 1842 | , John | Louth | 14/316 |  
+  Jun 1842 | , Mary | Cockermouth | 25/71 |  
+  Jun 1842 | , William | Whitechapel | 2/334 |  
+  Jun 1842 | , William | Whitechapel | 2/354 |  
+  Sep 1842 | , Anthony | Bosmere &c. | 12/214 |   | spouse: 1
+  Sep 1842 | , Catherine Agness | Bury St. Eds. | 13/271 |  
+  Sep 1842 | , Elizabeth | Kensington | 3/215 |   | spouse: 0
+  Sep 1842 | , Joseph | Tynemouth | 25/257 |  
+  Sep 1842 | , Male | Horncastle | 14/271 |  
+  Dec 1842 | , Mark Robert | Strand | 1/298 |   | spouse: 1
+  Dec 1842 | , Mary Ann | Bosmere | 12/213 |   | spouse: 0
+  Mar 1843 | , Albert | St. Geo. Han. Sqr. | 1/1 |   | spouse: 1
+  Mar 1843 | , Alice | Bury | 21/237 |   | spouse: 0
+  Mar 1843 | , Ann | Louth | 14/341 |  
+  Mar 1843 | , Charles | Sunderland | 24/171 |  
+  Mar 1843 | , Hester | Clifton | 11/249 |  
+  Mar 1843 | , Jane | Louth | 14/336 |  
+  Mar 1843 | , Mary | Gateshead | 24/104 |  
+  Mar 1843 | , Ralph | Weardale | 24/223 |  
+  Mar 1843 | , Female | Marylebone | 1/130 |  
+  Jun 1843 | , Edward | Kendal | 25/333 |   | spouse: 1
+  Jun 1843 | , Elizabeth | Weardale | 24/229 |   | spouse: 0
+  Jun 1843 | , Elizabeth | Bosmere | 12/205 |  
+  Jun 1843 | , Hannah | Sheffield | 22/443 |  
+  Jun 1843 | , James | Stokesley | 24/348 |  
+  Jun 1843 | , Matthew | Weardale | 24/228 |  
+  Sep 1843 | , David | Newport M. | 26/68 |   | spouse: 1
+  Sep 1843 | , Ellen | Lambeth | 4/192 |   | spouse: 0
+  Sep 1843 | , Etty | Gt. Boughton | 19/36 |   | spouse: 1
+  Sep 1843 | , John | Bloomsbury | 1/57 |  
+  Sep 1843 | , John | Tynemouth | 25/236 |   | spouse: 0
+  Sep 1843 | , Joshua | Gateshead | 24/75 |  
+  Sep 1843 | , Mary | York | 23/405 |  
+  Sep 1843 | , Robert | Bosmere &c. | 12/190 |   | spouse: 1
+  Sep 1843 | , Thomas | Whitehaven | 25/94 |   | spouse: 0
+  Dec 1843 | , John | St. Pancras | 1/280 |   | spouse: 1
+  Dec 1843 | , John Towler | Spilsby | 14/369 |   | spouse: 0
+  Dec 1843 | , Sarah | Bedminster | 11/66 |  
+  Mar 1844 | Emerson, Alice Eliza | Stepney | 2/392 |  
+  Mar 1844 | Emerson, John | Stokesley | 24/330 |  
+  Mar 1844 | Emerson, Jonathan | Weardale | 24/211 |  
+  Mar 1844 | Emerson, Rachael | Cosford | 12/268 |  
+  Mar 1844 | Emerson, Sarah | Weardale | 24/212 |  
+  Jun 1844 | EMERSON, Ann | Thorne | 23/447 |  
+  Jun 1844 | EMERSON, Isabella | St. Pancras | 1/263 |   | spouse: 1
+  Jun 1844 | EMERSON, Sarah | Cosford | 12/219 |   | spouse: 0
+  Jun 1844 | EMERSON, William | Kings Lynn | 13/141 |  
+  Sep 1844 | , George | Thorne | 23/416 |  
+  Sep 1844 | , Mary Ann | Weardale | 24/184 |  
+  Dec 1844 | , Elizabeth | Shoreditch | 2/299 |  
+  Dec 1844 | , Elizabeth | Salford | 20/648 |  
+  Dec 1844 | , Ellen | Newington | 4/267 |  
+  Dec 1844 | , John | Bury | 21/217 |  
+  Dec 1844 | , Thomas | Weardale | 24/193 |  
+  Mar 1845 | , Elizabeth | Walsingham | 13/328 |  
+  Mar 1845 | , Frances | Louth | 14/357 |  
+  Mar 1845 | , Mary | Plomesgate | 12/295 |  
+  Mar 1845 | , Mary Ann | Newport Pagnel | 6/282 |   | spouse: 1
+  Mar 1845 | , Robert | Tetbury | 11/393 |   | spouse: 0
+  Mar 1845 | , Samuel William | Marylebone | 1/134 |  
+  Jun 1845 | , Elizabeth | St Geo East | 2/45 |   | spouse: 1
+  Jun 1845 | , Elizabeth | Teesdale | 24/200 |   | spouse: 0
+  Jun 1845 | , Francis | Bury L | 21/220 |   | spouse: 1
+  Jun 1845 | , James | Bury St Eds | 13/326 |  
+  Jun 1845 | , Martha | Louth | 14/325 |   | spouse: 0
+  Jun 1845 | , Mary Rosamond | St Austell | 9/19 |  
+  Jun 1845 | , Samuel | Towcester | 15/300 |  
+  Jun 1845 | , William | Shoreditch | 2/266 |  
+  Sep 1845 | , Ann | Pontefract | 22/264 |  
+  Sep 1845 | , Ann Maria | St Pancras | 1/243 |   | spouse: 1
+  Sep 1845 | , Hannah Ann | Plomesgate | 12/244 |   | spouse: 0
+  Sep 1845 | , Maria | Blything | 13/241 |  
+  Sep 1845 | , Mary | Durham &c | 24/38 |   | spouse: 1
+  Dec 1845 | , Ambrose | Bath | 11/9 |   | spouse: 0
+  Dec 1845 | , Ann | Lincoln | 14/273 |  
+  Dec 1845 | , Jonathan | Weardale | 24/191 |  
+  Dec 1845 | , Mary | Weardale | 24/ |  
+  Dec 1845 | , Rachel | St Pancras | 1/243 |   | spouse: 1
+  Dec 1845 | , Thomas Calvert | Gateshead | 24/87 |   | spouse: 0
+  Mar 1846 | , Angelina | Bethnal Green | 2/4 |  
+  Mar 1846 | , Ann | Marylebone | 1/139 |  
+  Mar 1846 | Emerson, Eliza | Bury St Edmunds | 13/267 |  
+  Mar 1846 | EMERSON, Francis | Bury L | 21/258 |   | spouse: 1
+  Mar 1846 | EMERSON, Hannah | Newcastle T | 25/226 |  
+  Mar 1846 | Emerson, John | St Saviour Southwark | 4/381 |   | spouse: 0
+  Mar 1846 | EMERSON, Ralph | Weardale | 24/247 |  
+  Mar 1846 | EMERSON, William | Weardale | 24/248 |  
+  Jun 1846 | , Charles | St Olave | 4/320 |   | spouse: 1
+  Jun 1846 | , Elizabeth | Gateshead | 24/102 |   | spouse: 0
+  Jun 1846 | , Jane | Stockton &c | 24/158 |   | spouse: 1
+  Jun 1846 | , William | Blackburn | 21/32 |   | spouse: 0
+  Jun 1846 | , William | Pontypool | 26/98 |  
+  Sep 1846 | Emerson, Ellen | Gainsbro | 14/268 |   | spouse: 1
+  Sep 1846 | Emerson, Francis | Bury L | 21/256 |  
+  Sep 1846 | Emerson, Joseph | Weardale | 24/312 |   | spouse: 0
+  Sep 1846 | EMERSON, Julia Bosville | Bath | 11/11 |  
+  Sep 1846 | Emerson, Julie Bosville | Bath | 11/ |  
+  Sep 1846 | Emerson, Sabina | Horncastle | 14/361 |  
+  Sep 1846 | Emerson, William | Louth | 14/398 |  
+  Sep 1846 | Emerson, William | Barrow on S | 15/23 |   | spouse: 1
+  Dec 1846 | , Eliza | Horncastle | 14/327 |   | spouse: 0
+  Dec 1846 | , Elizabeth | Louth | 14/368 |  
+  Dec 1846 | , Francis | Weardale | 24/296 |  
+  Dec 1846 | , Frederick Henry | Liverpool | 20/544 |   | spouse: 1
+  Dec 1846 | , George | Stockton &c | 24/209 |  
+  Dec 1846 | , Jane | Weardale | 24/295 |   | spouse: 0
+  Dec 1846 | , Jesse | St Pancras | 1/260 |   | spouse: 1
+  Dec 1846 | , John | Bridgwater | 10/274 |   | spouse: 0
+  Dec 1846 | , Mary | Freebridge Ln | 13/107 |   | spouse: 1
+  Dec 1846 | , Mary | Bury St Eds | 13/313 |  
+  Dec 1846 | , Nicholas | Weardale | 24/299 |   | spouse: 0
+  Mar 1847 | , Barbara |  | /281 |  
+  Mar 1847 | , Charles | Hoxne | 13/371 |  
+  Mar 1847 | , Eliza | Bury St Eds | 13/346 |   | spouse: 1
+  Mar 1847 | , George | St Geo Southk | 4/394 |  
+  Mar 1847 | , Mary | Gainsbro' | 14/299 |  
+  Mar 1847 | , Thomas | Teesdale | 24/266 |   | spouse: 0
+  Mar 1847 | , William | Newent | 11/352 |  
+  Jun 1847 | EMERSON, George | Gateshead | 24/124 |  
+  Jun 1847 | EMERSON, Hannah | Weardale | 24/247 |  
+  Jun 1847 | EMERSON, Hugh | Bury | 21/255 |  
+  Jun 1847 | EMERSON, Mary | Bath | 11/12 |  
+  Jun 1847 | EMERSON, Mary Ann | Sunderland | 24/189 |  
+  Jun 1847 | EMERSON, Peart | Weardale | 24/241 |  
+  Jun 1847 | EMERSON, Samuel | Dewsbury | 22/45 |  
+  Jun 1847 | EMERSON, William Henry | Sunderland | 24/189 |  
+  Sep 1847 | , Ann | Walsingham | 13/213 |  
+  Sep 1847 | , George | Brentford | 3/7 |  
+  Sep 1847 | , George | Weardale | 24/228 |  
+  Sep 1847 | , James | Bury St Ed | 13/251 |   | spouse: 1
+  Dec 1847 | , Alfred | Blything | / |   | spouse: 0
+  Dec 1847 | , Alvina | Worcester | 18/413 |  
+  Dec 1847 | , Amelia | Tetbury | 11/332 |  
+  Dec 1847 | , Arthur William | Bermondsey | 4/7 |  
+  Dec 1847 | , Betty | Gt Boughton | 19/33 |   | spouse: 1
+  Dec 1847 | , Catherine | Chesterton | 14/37 |   | spouse: 0
+  Dec 1847 | , Charles John | Stockton &c | 24/162 |   | spouse: 1
+  Dec 1847 | , John Graves | Chesterton | 14/36 |   | spouse: 0
+  Dec 1847 | , Julia | Tetbury | 11/331 |  
+  Dec 1847 | , Robert | Swaffham | 13/178 |  
+  Dec 1847 | , Sarah | Gt Boughton | 19/28 |   | spouse: 1
+  Dec 1847 | , William Henry | Marylebone | 1/166 |   | spouse: 0
+  Mar 1848 | Emerson, Ann | Leek | 17/39 |  
+  Mar 1848 | Emerson, Edward | Greenwich | 5/193 |  
+  Mar 1848 | Emerson, Henry | Glanford Bg | 14/313 |   | spouse: 1
+  Mar 1848 | Emerson, Jane | Weardale | 24/261 |   | spouse: 0
+  Mar 1848 | Emerson, Mary Ann | Rugby | 16/465 |  
+  Mar 1848 | Emerson, Rosa | Westminster | 1/402 |   | spouse: 1
+  Mar 1848 | Emerson, Thomas | Stepney | 2/458 |   | spouse: 0
+  Jun 1848 | EMERSON, John | Weardale | 24/251 |  
+  Jun 1848 | EMERSON, Mary Ann | Blything | 13/291 |  
+  Jun 1848 | EMERSON, Samuel | Marylebone | 1/127 |  
+  Jun 1848 | EMERSON, William | Edmonton | 3/101 |  
+  Jun 1848 | EMERSON, Mercy Harriet | Staines | 3/257 |  
+  Jun 1848 | EMERSON, Susan | Marylebone | 1/184 |  
+  Jun 1848 | EMERSON, Thomas | Smpthill | 6/13 |   | spouse: 3
+  Jun 1848 | EMERSON, William | Brixworth | 15/168 |   | spouse: 0
+  Jun 1848 | EMERSON, Alfred | Stoke on T | 17/162 |   | spouse: 1
+  Sep 1848 | , Edward | Walsingham | 13/215 |   | spouse: 0
+  Sep 1848 | , George | Leyburn | 24/253 |  
+  Sep 1848 | , Jane | Weardale | 24/215 |  
+  Sep 1848 | , Jane | Weardale | 24/219 |  
+  Sep 1848 | , John | Greenwich | 5/196 |  
+  Sep 1848 | , Joseph | Weardale | 24/217 |  
+  Sep 1848 | , Mary Ann | Swaffham | 13/182 |  
+  Sep 1848 | , Phoebe | Weardale | 24/216 |  
+  Sep 1848 | , William | Chorlton | 20/116 |  
+  Dec 1848 | , Amelia | Marylebone | 1/136 |  
+  Dec 1848 | , Emma | Worcester | 18/366 |  
+  Dec 1848 | , Eve | Newport Pag | 6/276 |   | spouse: 1
+  Dec 1848 | , Thirza | Swaffham | 13/200 |   | spouse: 0
+  Dec 1848 | , William | Geo St Han Sq | 1/32 |   | spouse: 1
+  Mar 1849 | Emerson, Edward | Gateshead | 24/133 |   | spouse: 0
+  Mar 1849 | Emerson, Hannah | Chesterton | 14/38 |  
+  Mar 1849 | Emerson, Isabella | Weardale | 24/274 |  
+  Mar 1849 | Emerson, John | Spilsby | 14/409 |  
+  Mar 1849 | Emerson, John | Plomesgate | 12/293 |  
+  Mar 1849 | Emerson, Mary | Whitehaven | 25/131 |  
+  Mar 1849 | Emerson, Samuel William | S Pancras | 1/298 |   | spouse: 1
+  Mar 1849 | Emerson, Sarah | Chesterton | 14/40 |   | spouse: 0
+  Mar 1849 | Emerson, Ann Martha | Winslow | 6/317 |  
+  Mar 1849 | Emerson, Mary Ann | Kensington | 3/285 |  
+  Jun 1849 | , Elizabeth | Bury St Edmunds | 13/312 |  
+  Jun 1849 | , James | Thorne | 23/521 |  
+  Jun 1849 | , John | Weardale | 24/266 |  
+  Jun 1849 | , Mary | Weardale | 24/269 |  
+  Sep 1849 | EMERSON, Elizabeth | Brampton | 25/33 |  
+  Sep 1849 | EMERSON, Ellen | Leeds | 23/586 |  
+  Sep 1849 | EMERSON, Isaac | Manchester | 20/1060 |  
+  Sep 1849 | EMERSON, James Armstrong | Alnwick | 25/189 |  
+  Sep 1849 | EMERSON, Joseph | Rotherham | 22/481 |  
+  Sep 1849 | EMERSON, Joseph | Berwick | 25/6 |  
+  Sep 1849 | EMERSON, Maria | Blything | 13/287 |  
+  Sep 1849 | EMERSON, Mary | Newcastle Tyne | 25/327 |   | spouse: 1
+  Sep 1849 | EMERSON, Mary Ann | W Derby | 20/1332 |  
+  Sep 1849 | EMERSON, Ralph | Alnwick | 25/189 |   | spouse: 0
+  Sep 1849 | EMERSON, Sarah | Devizes | 8/265 |  
+  Sep 1849 | EMERSON, Thomas | Weardale | 24/320 |  
+  Dec 1849 | Emerson, Ann | St Leonard | 2/275 |   | spouse: 1
+  Dec 1849 | Emerson, Dorothy | Newcastle upon Tyne | 25/300 |   | spouse: 0
+  Dec 1849 | Emerson, Henry George | St Leonard | 2/331 |   | spouse: 1
+  Dec 1849 | Emerson, Joseph | Bethnal Green | 2/19 |   | spouse: 0
+  Dec 1849 | Emerson, Mary | Louth | 14/313 |  
+  Mar 1850 | EMERSON, Caroline | Shoreditch | 2/307 |  
+  Mar 1850 | EMERSON, Elizabeth | Sheffield | 22/405 |  
+  Mar 1850 | EMERSON, Francis | Leighton Buzd | 6/53 |   | spouse: 1
+  Mar 1850 | EMERSON, George | Bethnal Gn | 2/22 |  
+  Mar 1850 | EMERSON, Harriet | Depwade | 13/35 |   | spouse: 0
+  Mar 1850 | EMERSON, James | Cosford | 12/249 |  
+  Mar 1850 | EMERSON, James | Whitehaven | 25/105 |  
+  Mar 1850 | EMERSON, John | Whitehaven | 25/104 |  
+  Mar 1850 | EMERSON, John | Hexham | 25/205 |  
+  Mar 1850 | EMERSON, John | Hexham | 25/206 |  
+  Mar 1850 | EMERSON, Maria | Docking | 13/45 |  
+  Mar 1850 | EMERSON, Mary Ann | Gainsboro | 14/239 |   | spouse: 1
+  Mar 1850 | EMERSON, Samuel | Bury | 21/260 |   | spouse: 0
+  Mar 1850 | EMERSON, William | Greenwich | 5/174 |  
+  Mar 1850 | EMERSON, William Sampson | Pontypool | 26/119 |  
+  Jun 1850 | , Amelia | Worcester | 18/385 |  
+  Jun 1850 | , Edward | Ipswich | 12/243 |  
+  Jun 1850 | , Eliza | Newport P | 6/275 |   | spouse: 1
+  Jun 1850 | , Elizabeth | Bury St Eds | 13/341 |  
+  Jun 1850 | , Elizabeth | Tynemouth | 25/317 |   | spouse: 0
+  Jun 1850 | , Henry John | W Ham | 12/194 |   | spouse: 1
+  Jun 1850 | , James Armstrong | Alnwick | 25/171 |   | spouse: 0
+  Jun 1850 | , Jane | Whitehaven | 25/123 |  
+  Jun 1850 | , John | Weardale | 24/233 |  
+  Jun 1850 | , Mary Ann | Plomesgate | 12/267 |  
+  Jun 1850 | , Ralph | Alnwick | 25/171 |  
+  Jun 1850 | , Robert | Stokesley | 24/256 |   | spouse: 32
+  Jun 1850 | , Robert | Stokesley | 24/356 |   | spouse: 0
+  Jun 1850 | , Sarah | Weardale | 24/235 |  
+  Jun 1850 | , Thomas | Brentford | 3/19 |  
+  Sep 1850 | , Fanny | Gainsbro | 14/224 |   | spouse: 1
+  Sep 1850 | , Fanny | Gainsbro | 14/234 |  
+  Sep 1850 | , Henry Harcourt | Chelsea | 3/56 |   | spouse: 0
+  Sep 1850 | , Henry Harcourt | Chelsea | 3/66 |   | spouse: 32
+  Sep 1850 | , Magnus | Stockton | 24/148 |   | spouse: 0
+  Sep 1850 | , Mary Jane | Gateshead | 24/94 |  
+  Sep 1850 | , Sarah | Horncastle | 14/281 |  
+  Dec 1850 | , Ann | St Pancras | 1/242 |   | spouse: 1
+  Dec 1850 | , Elias | Ipswich | 12/244 |   | spouse: 0
+  Dec 1850 | , Elizabeth | Gainsbro' | 14/227 |   | spouse: 1
+  Dec 1850 | , Elizabeth | Newark | 15/371 |   | spouse: 0
+  Dec 1850 | , George | Leighton Bd | 6/60 |   | spouse: 1
+  Dec 1850 | , Hannah | Bury | 21/226 |   | spouse: 0
+  Dec 1850 | , Mary | Weardale | 24/219 |  
+  Dec 1850 | , Mary Ann | Holborn | 2/95 |  
+  Dec 1850 | , Sarah | London | 2/142 |   | spouse: 1
+  Mar 1851 | , Amelia Julia | Tetbury | 11/382 |   | spouse: 0
+  Mar 1851 | , Andrew | Tynemouth | 25/352 |  
+  Mar 1851 | , Andrew | Huddersfield | 22/250 |  
+  Mar 1851 | , Andrew | Huddersfield | 22/251 |  
+  Mar 1851 | , Elizabeth | Thorne | 23/541 |  
+  Mar 1851 | , Emma | Huddersfield | 22/251 |  
+  Mar 1851 | , Thomas William | Weardale | 24/252 |  
+  Jun 1851 | Emerson, Ellen | Plomesgate | 12/273 |  
+  Jun 1851 | Emerson, Jane | Bethnal Green | 2/9 |  
+  Jun 1851 | Emerson, Mary Ann | Newington | 4/257 |  
+  Jun 1851 | Emerson, Mundy Septimus | Nottingham | 15/410 |  
+  Jun 1851 | Emerson, Sarah | Bury | 21/245 |  
+  Jun 1851 | Emerson, Sindnia | Marylebone | 1/207 |  
+  Jun 1851 | Emerson, William | Blything | 13/332 |  
+  Jun 1851 | Emerson, Male | Camberwell | 4/58 |  
+  Sep 1851 | EMERSON, Ann | Weardale | 24/258 |  
+  Sep 1851 | EMERSON, Edward | Freebridge L. | 13/99 |   | spouse: 1
+  Sep 1851 | EMERSON, Edward James | Tunstead &c. | 13/224 |  
+  Sep 1851 | EMERSON, Elizabeth Jane | Bury | 21/228 |   | spouse: 0
+  Sep 1851 | EMERSON, Emma Louisa | S Pancras | 1/298 |   | spouse: 1
+  Sep 1851 | EMERSON, Harriet | Louth | 14/302 |   | spouse: 0
+  Sep 1851 | EMERSON, William Bell | W Ham | 12/183 |   | spouse: 33
+  Sep 1851 | Emerson, William Bell | W Ham | 12/186 |   | spouse: 1
+  Dec 1851 | EMERSON, Elizabeth | Flegg | 13/86 |   | spouse: 0
+  Dec 1851 | EMERSON, Emma Jane | St Pancras | 1/253 |   | spouse: 1
+  Dec 1851 | EMERSON, George | Tetbury | 11/350 |   | spouse: 0
+  Dec 1851 | EMERSON, George | Depwade | 13/30 |  
+  Dec 1851 | EMERSON, James | Shoreditch | 2/330 |  
+  Dec 1851 | EMERSON, John | Louth | 14/308 |  
+  Dec 1851 | EMERSON, Mary | Romford | 12/149 |  
+  Dec 1851 | EMERSON, Sarah | Liverpool | 20/382 |   | spouse: 1
+  Dec 1851 | Emerson, John | Newport P | 6/261 |   | spouse: 33
+  Mar 1852 | EMERSON, Charles | Cardiff | 11a/154 |   | spouse: 0
+  Mar 1852 | EMERSON, Charles | Strand | 1b/262 |   | spouse: 1
+  Mar 1852 | EMERSON, Jemima | Bethnal Gn | 1c/204 |  
+  Mar 1852 | Emerson, John | Barrow on S | 7a/99 |  
+  Mar 1852 | Emerson, Thomas William | Bury S Eds | 4a/296 |  
+  Jun 1852 | EMERSON, Alfred | Blything | /406 |   | spouse: 0
+  Jun 1852 | Emerson, David | Clerkenwell | 1b/301 |  
+  Jun 1852 | Emerson, Ebenezer | Louth | 7a/355 |  
+  Jun 1852 | Emerson, Edgar | Ipswich | 4a/ |  
+  Jun 1852 | Emerson, Elizabeth | St Olave Southwark | 1d/33 |   | spouse: 1
+  Jun 1852 | EMERSON, Elizabeth | St Olave | 1d/35 |  
+  Jun 1852 | Emerson, Henry | Cosford | 4a/260 |   | spouse: 0
+  Jun 1852 | EMERSON, Isabella | Strand | 1b/233 |   | spouse: 1
+  Jun 1852 | Emerson, John | Freebridge Lynn | 4b/244 |   | spouse: 0
+  Jun 1852 | EMERSON, John | Freebridge L | 4b/2_9 |   | spouse: 65
+  Jun 1852 | Emerson, John | Teesdale | 10a/75 |   | spouse: 0
+  Jun 1852 | EMERSON, John | Cheltenham | 6a/260 |  
+  Jun 1852 | Emerson, John | Cheltenham | 6a/265 |  
+  Jun 1852 | EMERSON, Joshua | Weardale | 10a/10 |   | spouse: 32
+  Jun 1852 | Emerson, Joshua | Weardale | 10a/80 |   | spouse: 0
+  Jun 1852 | Emerson, Margaret | Camberwell | 1d/280 |  
+  Jun 1852 | EMERSON, Maria | Blything | 4a/406 |  
+  Jun 1852 | Emerson, Mary | Chesterton | 3b/281 |  
+  Jun 1852 | EMERSON, Mary | Chesterton | 3b/3_1 |   | spouse: 64
+  Jun 1852 | Emerson, Priscilla | Bethnal Green | 1c/173 |   | spouse: 0
+  Jun 1852 | EMERSON, Priscilla | Bethnal Gn | 1c/175 |   | spouse: 1
+  Jun 1852 | EMERSON, William | Bury | 8c/262 |   | spouse: 0
+  Sep 1852 | , Edward | Wortley | 9c/102 |   | spouse: 1
+  Sep 1852 | , Elizabeth | Keynsham | 5c/466 |   | spouse: 0
+  Sep 1852 | , Ellen Sarah | Strand | 1b/218 |   | spouse: 1
+  Sep 1852 | , Mary | Weardale | 10a/83 |   | spouse: 0
+  Sep 1852 | , Sarah | Weardale | 10a/ |  
+  Sep 1852 | , Watson | Weardale | 10a/ |  
+  Sep 1852 | , Female | Aston | 6d/139 |  
+  Dec 1852 | , Eliza | St Pancras | 1B/61 |   | spouse: 1
+  Dec 1852 | Emerson, Frederick | Wandsworth | 1d/245 |   | spouse: 0
+  Dec 1852 | EMERSON, Harriet | Keynsham | 5c/481 |  
+  Dec 1852 | Emerson, James | Newport Pagnell | 3a/272 |  
+  Dec 1852 | EMERSON, Joseph | Bath | 5c/475 |  
+  Dec 1852 | Emerson, Louisa | Gainsborough | 7a/401 |  
+  Dec 1852 | EMERSON, Magnus | Stockton | 10a/41 |  
+  Dec 1852 | Emerson, Mary | Freebridge Lynn | 4b/225 |  
+  Dec 1852 | EMERSON, Mary | Freebridge | 4B/285 |   | spouse: 33
+  Mar 1853 | Emerson, Caroline | Chesterton | 3b/327 |   | spouse: 0
+  Mar 1853 | Emerson, Christopher | Stockton | 10a/41 |  
+  Mar 1853 | Emerson, Esther | Weardale | 10a/80 |  
+  Mar 1853 | Emerson, Frank | Chesterton | 3b/326 |  
+  Mar 1853 | Emerson, George | Louth | 7a/395 |  
+  Mar 1853 | Emerson, Henry | Yarmouth | 4b/22 |  
+  Mar 1853 | Emerson, Jane | Alston | 10b/233 |  
+  Mar 1853 | Emerson, Joseph | St Pancras | 1b/91 |   | spouse: 1
+  Mar 1853 | Emerson, Robert | Newark | 7b/230 |   | spouse: 0
+  Mar 1853 | Emerson, Sarah | Glanford B. | 7a/431 |   | spouse: 1
+  Mar 1853 | Emerson, Sarah Ann | Bury | 8c/319 |   | spouse: 0
+  Jun 1853 | , Arthur Theophilus | Shoreditch | 1c/137 |  
+  Jun 1853 | , Elizabeth | St Geo H. S | 1a/112 |   | spouse: 1
+  Jun 1853 | , Elizabeth | St. Geo. East | 1c/ |   | spouse: 33
+  Jun 1853 | , Elizabeth | Sudbury | 4a/285 |   | spouse: 0
+  Jun 1853 | , Elvina | Plomesgate | 4a/434 |  
+  Jun 1853 | , George Munday | Shoreditch | 1c/137 |  
+  Jun 1853 | , John | Leighton B | 3b/261 |   | spouse: 1
+  Jun 1853 | , John | Cockermouth | 10b/306 |   | spouse: 0
+  Jun 1853 | , Margaret | Weardale | 10a/90 |  
+  Jun 1853 | , Mary | Weardale | 10a/91 |  
+  Jun 1853 | , Richard | York | 9d/14 |  
+  Jun 1853 | , Thomas | Weardale | 10a/91 |  
+  Jun 1853 | , William | Louth | 7a/347 |  
+  Sep 1853 | , Annie Alberta | W Ham | 4a/15 |   | spouse: 1
+  Sep 1853 | , Elizabeth | Bethnal G | 1c/184 |  
+  Sep 1853 | , Elizabeth | Bury | 8c/261 |   | spouse: 0
+  Sep 1853 | , Frederic | Louth | 7a/302 |  
+  Sep 1853 | , Jonathan | Weardale | 10a/77 |  
+  Sep 1853 | , Robert Henry | Birmingham | 6d/41 |  
+  Sep 1853 | , William | Berwick | 10b/336 |  
+  Dec 1853 | , Ann | Tetbury | 6a/200 |  
+  Dec 1853 | , Edward | Caistor | 7a/353 |  
+  Dec 1853 | , Edward | Caistor | 7a/355 |  
+  Dec 1853 | , George | Tunstead | 4b/20 |  
+  Dec 1853 | , John | Thorne | 9c/306 |  
+  Dec 1853 | , Martha | Cosford | 4a/272 |  
+  Dec 1853 | , Mary Ann | Weardale | 10a/24 |   | spouse: 32
+  Dec 1853 | , Mary Jane | Westminster | 1a/15_ |   | spouse: 65
+  Dec 1853 | , Mary Jane | Westminster | 1a/183 |   | spouse: 1
+  Dec 1853 | , Robert | Louth | 7a/341 |   | spouse: 0
+  Dec 1853 | , Thomas | Thorne | 9c/306 |  
+  Mar 1854 | , Charles James | Berwick | 10b/181 |  
+  Mar 1854 | , Elizabeth | Westminster | 1a/183 |   | spouse: 1
+  Mar 1854 | , Frances | Weardale | 10a/92 |   | spouse: 0
+  Mar 1854 | , James Edward | Bury St E | 4a/329 |   | spouse: 1
+  Mar 1854 | , Mary | Barrow | 7a/99 |  
+  Mar 1854 | , Mary Ann | Weardale | 10a/92 |   | spouse: 0
+  Mar 1854 | , Rebecca | Marylebone | 1a/375 |  
+  Mar 1854 | , Sarah | Southwell | 7b/199 |  
+  Jun 1854 | , Ann | Mutford | 4a/428 |  
+  Jun 1854 | , Barbara | Hoxne | 4a/327 |  
+  Jun 1854 | , Henry | Bath | 5c/463 |  
+  Jun 1854 | , John | Weardale | 10a/18 |   | spouse: 32
+  Jun 1854 | , John | Weardale | 10a/88 |   | spouse: 0
+  Jun 1854 | , John | Weardale | 10a/91 |  
+  Jun 1854 | , Sarah | Stokesley | 9d/281 |  
+  Jun 1854 | , Thomas | Manchester | 8d/168 |  
+  Jun 1854 | , Thomas | Weardale | 10a/88 |  
+  Jun 1854 | , William | Blything | 4a/404 |  
+  Jun 1854 | , William | Bethnal Gn | 1c/183 |   | spouse: 1
+  Jun 1854 | , Male | Plomesgate | 4a/385 |   | spouse: 0
+  Jun 1854 | , Male | Louth | 7a/364 |  
+  Sep 1854 | , Clare | Leighton B. | 3b/223 |   | spouse: 1
+  Sep 1854 | , Edward | Louth | 7a/352 |   | spouse: 0
+  Sep 1854 | , Elizabeth | Derby | 7b/240 |  
+  Sep 1854 | , Isabella | Leyburn | 9d/318 |  
+  Sep 1854 | , Jonathan | Weardale | 10a/127 |  
+  Sep 1854 | , Mary | Gainsbro' | 7a/411 |   | spouse: 1
+  Sep 1854 | , Mary | Newport P. | 3a/342 |  
+  Sep 1854 | , Mary | Cockermouth | 10b/276 |   | spouse: 0
+  Sep 1854 | , Samuel | Marylebone | 1a/521 |  
+  Sep 1854 | , William Charles | Mitford | 4b/202 |  
+  Sep 1854 | , Male | Gt. Boughton | 8a/216 |   | spouse: 1
+  Dec 1854 | EMERSON, Anna Maria | Freebridge L | 4b/251 |  
+  Dec 1854 | EMERSON, Beatrice | Worcester | 6c/204 |   | spouse: 0
+  Dec 1854 | Emerson, Edward | Teesdale | 10a/113 |  
+  Dec 1854 | Emerson, Ellen | Brighton | 2b/114 |  
+  Dec 1854 | Emerson, Margaret | Cardiff | 11a/158 |  
+  Dec 1854 | Emerson, Susan | Depwade | 4b/164 |  
+  Dec 1854 | Emerson, William | Bath | 5c/453 |  
+  Mar 1855 | , Archibald | Blything | 4a/517 |  
+  Mar 1855 | , Caroline | Blything | 4a/522 |  
+  Mar 1855 | , Charlotte | Blything | 4a/518 |  
+  Mar 1855 | , Charlotte Jane | Chesterton | 3b/372 |  
+  Mar 1855 | , George | Cockermouth | 10b/343 |  
+  Mar 1855 | , Harriet | Blything | 4a/523 |  
+  Mar 1855 | , Henry | St Martin | 1a/294 |   | spouse: 1
+  Mar 1855 | , Jacob | Tunstead | 4b/33 |   | spouse: 0
+  Mar 1855 | , James | Stepney | 1c/459 |  
+  Mar 1855 | , John | Weardale | 10a/117 |  
+  Mar 1855 | , John | Winslow | 3a/350 |  
+  Mar 1855 | , John Joshua | Weardale | 10a/118 |  
+  Mar 1855 | , Joseph | Gateshead | 10a/307 |  
+  Mar 1855 | , Obadiah | Depwade | 4b/204 |  
+  Mar 1855 | , Sarah | Bury S.E. | 4a/7 |   | spouse: 33
+  Mar 1855 | , Sarah | Bury | 8c/307 |   | spouse: 0
+  Mar 1855 | , William | Norwich | 4b/130 |  
+  Jun 1855 | , Eliza | Chesterton | 3b/311 |  
+  Jun 1855 | , James | St Pancras | 1b/5 |   | spouse: 1
+  Jun 1855 | , Jane | Stokesley | 9d/280 |   | spouse: 0
+  Jun 1855 | , Lucy | Bermondsey | 1d/71 |  
+  Jun 1855 | , Mary | Stockton | 10a/46 |  
+  Jun 1855 | , Philip | Blything | 4a/437 |  
+  Jun 1855 | , Sarah Jane | Bury | 8c/273 |  
+  Jun 1855 | , Female | Chesterton | 3b/311 |  
+  Sep 1855 | , Ann | Lambeth | 1d/17_ |   | spouse: 64
+  Sep 1855 | , Anne | Lambeth | 1d/178 |   | spouse: 0
+  Sep 1855 | , George | York | 9d/33 |  
+  Sep 1855 | , Mary Louisa | Cheltenham | 6a/207 |  
+  Sep 1855 | , Robert | York | 9d/9 |  
+  Sep 1855 | , Stephen | Alston | 10b/189 |  
+  Sep 1855 | , William | Stockton | 10a/42 |  
+  Sep 1855 | , William Alfred | Bury S E | 4a/277 |   | spouse: 1
+  Sep 1855 | , Male | Gt Boughton | 8a/193 |  
+  Sep 1855 | , Female | Mutford | 4a/410 |   | spouse: 0
+  Sep 1855 | , Female | Mutford | 4a/415 |  
+  Dec 1855 | , Bessy | Glanford B | 7a/359 |   | spouse: 1
+  Dec 1855 | , Elizabeth | W Ham | 4a/16 |  
+  Dec 1855 | , George | Louth | 7a/312 |   | spouse: 0
+  Dec 1855 | , Theodore Albert | W Ham | 4a/20 |   | spouse: 1
+  Dec 1855 | , Theodore Alh__t | W Ham | 4a/ |  
+  Mar 1856 | , Cuthbert | Sunderland | 10a/2_1 |   | spouse: 64
+  Mar 1856 | , Cuthbert | Sunderland | 10a/216 |   | spouse: 0
+  Mar 1856 | , Elizabeth | Hexham | 10b/1 |   | spouse: 32
+  Mar 1856 | , Elizabeth | Hexham | 10b/122 |   | spouse: 0
+  Mar 1856 | , Elizabeth | Alston | 10b/197 |  
+  Mar 1856 | , Elizabeth | Alston | 10b/199 |  
+  Mar 1856 | , Ellen | Weardale | 10a/96 |  
+  Mar 1856 | , George | Blything | 4a/4_ |   | spouse: 64
+  Mar 1856 | , George | Blything | 4a/426 |   | spouse: 0
+  Mar 1856 | , George | Stockton | 10a/38 |  
+  Mar 1856 | , Hannah | Keynsham | 5c/477 |  
+  Mar 1856 | , John | Stockton | 10a/42 |  
+  Jun 1856 | , Caroline | Newark | 7b/202 |  
+  Jun 1856 | , Chapman | Farnham | 2a/37 |  
+  Jun 1856 | , Elizabeth Bower | Bath | 5c/464 |  
+  Jun 1856 | , Hannah | Thorne | 9c/275 |  
+  Jun 1856 | , Hannah | Thorne | 9c/273 |  
+  Jun 1856 | , Jane | Weardale | 10a/93 |  
+  Jun 1856 | , William | Barrow on S. | 7a/87 |   | spouse: 1
+  Jun 1856 | , William Henry | Chichester | 2b/200 |   | spouse: 0
+  Jun 1856 | , Male | Rotherham | 9c/239 |  
+  Sep 1856 | , Ann | Newark | 7b/184 |  
+  Sep 1856 | , George | Freebridge Lynn | 4b/195 |  
+  Sep 1856 | , Mary | Weardale | 10a/87 |  
+  Sep 1856 | , William John | Depwade | 4b/132 |  
+  Dec 1856 | EMERSON, Alfred | Bury | 8c/248 |  
+  Dec 1856 | Emerson, Betty | Bury | 8c/251 |  
+  Dec 1856 | Emerson, Charlotte | Louth | 7a/313 |  
+  Dec 1856 | Emerson, Edward | Caistor | 7a/333 |  
+  Dec 1856 | Emerson, Eliza | Stockport | 8a/13 |  
+  Dec 1856 | Emerson, Joseph George | Louth | 7a/315 |  
+  Dec 1856 | Emerson, Mary Porter | Walsingham | 4b/1[58]0 |   | spouse: 64
+  Dec 1856 | EMERSON, Mary Porter | Walsingham | 4b/188 |   | spouse: 0
+  Dec 1856 | EMERSON, Richard | Bury | 8c/248 |  
+  Dec 1856 | Emerson, Sarah | Gainsbro | 7a/363 |   | spouse: 1
+  Dec 1856 | EMERSON, Sarah | Gainsbro' | 7a/365 |  
+  Dec 1856 | Emerson, William John | Depwade | 4b/133 |   | spouse: 0
+  Dec 1856 | Emerson, Male | Bath | 5c/456 |  
+  Dec 1856 | Emerson, Female | Bath | 5c/ |  
+  Mar 1857 | EMERSON, Ann | Spilsby | 7a/344 |  
+  Mar 1857 | EMERSON, Elizabeth | Brampton | 10b/221 |  
+  Mar 1857 | EMERSON, Ellen | Spilsby | 7a/337 |  
+  Mar 1857 | EMERSON, Francis | Hemel Hempstead | 3a/201 |  
+  Mar 1857 | EMERSON, Hannah | Lincoln | 7a/304 |  
+  Mar 1857 | EMERSON, Joseph | Bedminster | 5c/538 |  
+  Mar 1857 | EMERSON, Louisa Eunice | Gainsbro | 7a/414 |   | spouse: 1
+  Mar 1857 | EMERSON, William Fiddument | Stow | 4a/311 |   | spouse: 0
+  Mar 1857 | Emerson, William Fiddyment | Stow | 4a/ |  
+  Jun 1857 | , Alfred | Lewisham | 1d/356 |  
+  Jun 1857 | , Alfred | Medway | 2a/184 |  
+  Jun 1857 | , John | Walsingham | 4b/187 |  
+  Jun 1857 | , Robert | Plomesgate | 4a/391 |  
+  Jun 1857 | , Theophilus | Greenwich | 1d/321 |  
+  Jun 1857 | , William | Marylebone | 1a/311 |  
+  Jun 1857 | , William | Thorne | 9c/278 |  
+  Sep 1857 | , Edwin | London City | 1c/78 |  
+  Sep 1857 | , Elizabeth | Stockton | 10a/56 |  
+  Sep 1857 | , Elizabeth | Weardale | 10a/112 |  
+  Sep 1857 | , Henry Herbert | Stepney | 1c/377 |  
+  Sep 1857 | , John | Teesdale | 10a/95 |  
+  Sep 1857 | , Mary Ann | Kensington | 1a/49 |  
+  Sep 1857 | , William | Sunderland | 10a/216 |  
+  Sep 1857 | , William | Wirral | 8a/251 |   | spouse: 1
+  Dec 1857 | , Alice | Blackburn | 8e/169 |   | spouse: 0
+  Dec 1857 | , Ann | Rotherham | 9c/294 |  
+  Dec 1857 | , Ann | Chesterton | 3b/299 |  
+  Dec 1857 | , Henry | Rotherham | 9c/285 |  
+  Mar 1858 | EMERSON, Alexander Wharton | East Retford | 7b/2 |  
+  Mar 1858 | EMERSON, Charles Edward | Rotherham | 9c/291 |  
+  Mar 1858 | EMERSON, Charlotte | Bedford | 3b/224 |  
+  Mar 1858 | EMERSON, Edward | Weardale | 10a/118 |  
+  Mar 1858 | EMERSON, Jane | Chesterton | 3b/321 |  
+  Mar 1858 | EMERSON, John | Chesterton | 3b/323 |  
+  Mar 1858 | EMERSON, Mary Ann | Thirsk | 9d/269 |  
+  Mar 1858 | EMERSON, Sarah Ann | Ashbourne | 7b/338 |  
+  Mar 1858 | EMERSON, Susanna | Blything | 4a/505 |  
+  Mar 1858 | EMERSON, Walton | Tynemouth | 10b/86 |  
+  Mar 1858 | EMERSON, William | Teesdale | 10a/99 |  
+  Jun 1858 | Emerson, Alice | Bury | 8c/254 |  
+  Jun 1858 | Emerson, George | Leyburn | 9d/327 |  
+  Jun 1858 | EMERSON, Jane | Weardale | 10a/107 |  
+  Jun 1858 | Emerson, Janet | Weardale | 10a/ |  
+  Jun 1858 | Emerson, John | Weardale | 10a/106 |  
+  Jun 1858 | Emerson, John James | Oldham | 8d/423 |  
+  Jun 1858 | Emerson, Minnie | Stow | 4a/323 |  
+  Jun 1858 | Emerson, Phoebe | Weardale | 10a/105 |  
+  Jun 1858 | Emerson, Sindenia | Spilsby | 7a/339 |  
+  Jun 1858 | Emerson, Susannah | Walsingham | 4b/237 |  
+  Jun 1858 | Emerson, Thomas | Hampstead | 1a/356 |  
+  Jun 1858 | Emerson, Walter | Bethnal Gn | 1c/187 |   | spouse: 1
+  Jun 1858 | Emerson, William Fisher | Bath | 5c/491 |   | spouse: 0
+  Sep 1858 | , Editha | St George S | 1d/101 |   | spouse: 1
+  Sep 1858 | , Elizabeth | Tunstead | 4b/38 |   | spouse: 0
+  Sep 1858 | , George | Freebridge L | 4b/223 |   | spouse: 1
+  Sep 1858 | , Peter | Bury | 8c/237 |   | spouse: 0
+  Sep 1858 | , Robert | Chelsea | 1a/112 |  
+  Sep 1858 | , Russell | Totnes | 5b/115 |  
+  Sep 1858 | , Thomas | Spilsby | 7a/323 |  
+  Dec 1858 | , Alice Louisa | W. Ward | 10b/27 |   | spouse: 33
+  Dec 1858 | , Alice Louisa | W Ham | 4a/ |   | spouse: 1
+  Dec 1858 | , Charles | Hunslet | 9b/210 |   | spouse: 0
+  Dec 1858 | , Elizabeth | Thingoe | 4a/286 |  
+  Dec 1858 | , Elizabeth | Leyburn | 9d/316 |  
+  Dec 1858 | , Keziah | Kings L. | 4b/279 |   | spouse: 1
+  Dec 1858 | , Robert | Alnwick | 10b/163 |   | spouse: 0
+  Dec 1858 | , Robert | Nantwich | 8a/204 |  
+  Mar 1859 | EMERSON, Ann | Weardale | 10a/122 |  
+  Mar 1859 | EMERSON, Eliza | Blything | 4a/448 |  
+  Mar 1859 | EMERSON, George | Cardiff | 11a/172 |  
+  Mar 1859 | EMERSON, Gideon | Chesterton | 3b/313 |  
+  Mar 1859 | EMERSON, Job | Weardale | 10a/124 |  
+  Mar 1859 | EMERSON, Sarah Ann | Weardale | 10a/121 |  
+  Mar 1859 | Emerson, Sophia Elizabeth | Pancras | 1b/35 |  
+  Mar 1859 | EMERSON, Sophia Elizabeth | Pancras | 1b/35* |   | spouse: 64
+  Mar 1859 | EMERSON, Thomas | Melton M. | 7a/185 |   | spouse: 1
+  Mar 1859 | EMERSON, Thomas | Greenwich | 1d/409 |   | spouse: 0
+  Jun 1859 | , Charles | Malmesbury | 5a/26 |  
+  Jun 1859 | , Charles | Freebridge L | 4b/217 |   | spouse: 1
+  Jun 1859 | , Charles Edwin | Stockton | 10a/51 |   | spouse: 0
+  Jun 1859 | Emerson, James Fuller | Bath | 5c/479 |  
+  Jun 1859 | EMERSON, James Miller | *h | */ |   | spouse: 7
+  Jun 1859 | Emerson, John | Whitechapel | 1c/229 |   | spouse: 0
+  Jun 1859 | EMERSON, Samuel | Farnham | 2a/41 |  
+  Jun 1859 | EMERSON, Thomas | Weardale | 10a/117 |  
+  Jun 1859 | Emerson, Thomas | Weardale | 10a/17 |   | spouse: 32
+  Jun 1859 | EMERSON, Thomas | Weardale | 10a/115 |   | spouse: 0
+  Jun 1859 | EMERSON, William | Lambeth | 1d/167 |  
+  Sep 1859 | Emerson, Clara | Newport P | 3a/317 |   | spouse: 1
+  Sep 1859 | Emerson, Eliza | St Martin | 1a/244 |  
+  Sep 1859 | Emerson, Elizabeth | Louth | 7a/345 |   | spouse: 0
+  Sep 1859 | Emerson, Elizabeth Susannah | E London | 1c/13 |   | spouse: 1
+  Sep 1859 | Emerson, Hannah | Weardale | 10a/104 |   | spouse: 0
+  Sep 1859 | Emerson, Harriet | St Martin | 1a/247 |   | spouse: 1
+  Sep 1859 | Emerson, Harry Cook | Bath | 5c/431 |   | spouse: 0
+  Sep 1859 | Emerson, James | Alnwick | 10b/178 |  
+  Sep 1859 | Emerson, Jane | Weardale | 10a/107 |  
+  Sep 1859 | Emerson, Joseph | Gateshead | 10a/308 |  
+  Sep 1859 | Emerson, Margaret | Newport M | 11a/111 |  
+  Sep 1859 | Emerson, Richard | Pancras | 1b/61 |  
+  Sep 1859 | Emerson, Thomas | Weardale | 10a/104 |  
+  Sep 1859 | Emerson, Walter Bircham | Aylsham | 4b/68 |  
+  Dec 1859 | , Ann | Thorne | 9c/307 |  
+  Dec 1859 | , Caroline | Bath | 5c/478 |  
+  Dec 1859 | , Edward Albert | Salford | 8d/36 |  
+  Dec 1859 | , Edward Trafford | Louth | 7a/372 |  
+  Dec 1859 | , Frances | Weardale | 10a/100 |  
+  Dec 1859 | , Henry | Greenwich | 1d/383 |  
+  Dec 1859 | , Thomas | Hexham | 10b/141 |  
+  Dec 1859 | , Male | Weardale | 10a/103 |  
+  Mar 1860 | , Elinor Isabel | Morpeth | 10b/163 |  
+  Mar 1860 | , Emma | Pancras | 1b/98 |  
+  Mar 1860 | , Esther | Bury | 8c/298 |  
+  Mar 1860 | , Hannah | Alston | 10b/222 |  
+  Mar 1860 | , Hannah | Bury | 8c/2* |   | spouse: 64
+  Jun 1860 | EMERSON, Amelia Annie | Mile End | 1c/340 |   | spouse: 1
+  Jun 1860 | Emerson, George | Depwade | 4b/165 |   | spouse: 0
+  Jun 1860 | EMERSON, Hugh Alexander | Kensington | 1a/35 |  
+  Jun 1860 | EMERSON, James Thomas | Nottingham | 7b/153 |  
+  Jun 1860 | EMERSON, John | Keynsham | 5c/537 |  
+  Jun 1860 | EMERSON, Mark | Louth | 7a/353 |  
+  Jun 1860 | EMERSON, Sarah | Weardale | 10a/108 |  
+  Jun 1860 | EMERSON, Susanna | Louth | 7a/356 |  
+  Sep 1860 | Emerson, George | Chippenham | 5a/30 |  
+  Sep 1860 | Emerson, Henry | Liverpool | 8B/147 |   | spouse: 1
+  Sep 1860 | Emerson, John | Louth | 7a/285 |   | spouse: 0
+  Sep 1860 | Emerson, Joseph | Bury | 8c/225 |  
+  Sep 1860 | Emerson, Maria | Louth | 7a/282 |  
+  Sep 1860 | Emerson, Penelope | Newcastle T | 10b/12 |   | spouse: 1
+  Sep 1860 | Emerson, Sarah | Hartlepool | 10a/46 |   | spouse: 0
+  Dec 1860 | , Elizabeth | Depwade | 4b/157 |  
+  Dec 1860 | , Elizabeth Ann | Hartlepool | 10a/59 |  
+  Dec 1860 | , Francis | Loughbro | 7a/61 |   | spouse: 1
+  Dec 1860 | , Mary | Weardale | 10a/110 |   | spouse: 0
+  Dec 1860 | , Mary Ann | Rotherham | 9c/283 |  
+  Dec 1860 | , Mary Elizabeth | Leyburn | 9d/320 |  
+  Dec 1860 | , Sarah | Weardale | 10a/109 |  
+  Dec 1860 | , Sarah Ann | Derby | 7b/223 |  
+  Dec 1860 | , Stephen | Alston | 10b/242 |  
+  Dec 1860 | , William | Bury | 8c/299 |  
+  Mar 1861 | EMERSON, Ann | Farnham | 2a/50 |  
+  Mar 1861 | Emerson, Ann | Bury | 8c/346 |  
+  Mar 1861 | Emerson, Charlotte | Pancras | 1b/48 |  
+  Mar 1861 | Emerson, Hannah | Weardale | 10a/142 |  
+  Mar 1861 | Emerson, James | Freebridge L. | 4b/249 |   | spouse: 1
+  Mar 1861 | Emerson, John | Hexham | 10b/182 |   | spouse: 0
+  Mar 1861 | Emerson, Joseph | Newport M | 11a/133 |  
+  Mar 1861 | Emerson, Matthew | Newark | 7b/223 |  
+  Mar 1861 | Emerson, Robert | Tynemouth | 10b/101 |  
+  Mar 1861 | Emerson, Thomas Handsley | Spilsby | 7a/332 |  
+  Mar 1861 | Emerson, William | Rotherham | 9c/304 |  
+  Jun 1861 | EMERSON, Ann | Teesdale | 10a/113 |  
+  Jun 1861 | EMERSON, Ann | Weardale | 10a/133 |  
+  Jun 1861 | EMERSON, Charlotte Ann | Tunstead | 4b/30 |  
+  Jun 1861 | Emerson, David | Newport Pagnell | 3a/304 |  
+  Jun 1861 | Emerson, Emma | Bury St Edmunds | 4a/295 |  
+  Jun 1861 | EMERSON, George | Plomesgate | 4a/411 |  
+  Jun 1861 | EMERSON, Maria | Plomesgate | 4a/412 |  
+  Jun 1861 | EMERSON, Mary Ann | Lincoln | 7a/299 |  
+  Jun 1861 | Emerson, Sarah Harriet | Glanford Brigg | 7a/410 |  
+  Sep 1861 | , Charlotte | Kensington | 1a/45 |  
+  Sep 1861 | , Emma | W Ham | 4a/1 |   | spouse: 1
+  Sep 1861 | , Margaret | Weardale | 10a/114 |   | spouse: 0
+  Sep 1861 | , Robert | Rochdale | 8e/29 |  
+  Sep 1861 | , Thomas | Weardale | 10a/114 |  
+  Dec 1861 | , Alice Mary | Norwich | 4b/115 |  
+  Dec 1861 | , Ann | Newport P. | 3a/298 |   | spouse: 1
+  Dec 1861 | , John | Hexham | 10b/160 |   | spouse: 0
+  Dec 1861 | , John Graham | Weardale | 10a/117 |  
+  Dec 1861 | , Mary Ann | Morpeth | 10b/175 |  
+  Mar 1862 | EMERSON, Edward | Kings L | 4b/272 |   | spouse: 1
+  Mar 1862 | EMERSON, George | Bethnal Gn | 1c/224 |  
+  Mar 1862 | EMERSON, George Isaac | Spilsby | 7a/337 |   | spouse: 0
+  Mar 1862 | EMERSON, Sarah Elizabeth | Kensington | 1a/116 |  
+  Jun 1862 | Emerson, George | Whitechapel | 1c/266 |  
+  Jun 1862 | Emerson, Isabel | Tetbury | 6a/185 |  
+  Jun 1862 | Emerson, James | Wigan | 8c/22 |  
+  Jun 1862 | Emerson, Joseph | Hexham | 10b/172 |  
+  Jun 1862 | Emerson, Mary | Caistor | 7a/352 |  
+  Jun 1862 | Emerson, Miles | Helmsley | 9d/261 |  
+  Jun 1862 | Emerson, Susanna Hall | Honiton | 5b/23 |  
+  Jun 1862 | Emerson, Susannah Hall | Honiton | 5b/ |  
+  Jun 1862 | Emerson, Walter Andrews | Tetbury | 6a/186 |  
+  Sep 1862 | , Hannah | Gainsbro | 7a/345 |   | spouse: 1
+  Sep 1862 | , Mary | Oldham | 8d/341 |   | spouse: 0
+  Sep 1862 | , Sarah | Greenwich | 1d/372 |  
+  Sep 1862 | , Stephen | Alston | 10b/201 |  
+  Sep 1862 | , Thomas | Hexham | 10b/133 |  
+  Dec 1862 | EMERSON, George | Caistor | 7a/347 |  
+  Dec 1862 | EMERSON, Joseph | Weardale | 10a/125 |  
+  Dec 1862 | EMERSON, Mary | Preston | 8e/356 |  
+  Dec 1862 | EMERSON, Mary Hannah | Weardale | 10a/127 |  
+  Dec 1862 | EMERSON, Sarah | Lincoln | 7a/257 |   | spouse: 32
+  Dec 1862 | EMERSON, Sarah | Lincoln | 7a/287 |   | spouse: 0
+  Dec 1862 | EMERSON, Sarah Ann | Bury St E | 4a/301 |   | spouse: 1
+  Dec 1862 | EMERSON, William | Bury | 8c/ |   | spouse: 0
+  Mar 1863 | Emerson, Barbara Ann | Bury St E | 4a/341 |   | spouse: 1
+  Mar 1863 | Emerson, Charles | Greenwich | 1d/481 |   | spouse: 0
+  Mar 1863 | Emerson, Dinah | Clifton | 6a/69 |  
+  Mar 1863 | Emerson, Henry Charles | Mile End | 1c/449 |   | spouse: 1
+  Mar 1863 | Emerson, James | Bury St E | 4a/336 |  
+  Mar 1863 | Emerson, Jane | Weardale | 10a/135 |   | spouse: 0
+  Mar 1863 | Emerson, Ralph | Weardale | 10a/ |  
+  Mar 1863 | Emerson, Rillatt | Spilsby | 7a/361 |  
+  Jun 1863 | , Agnes | Bury St.E. | 4a/340 |   | spouse: 1
+  Jun 1863 | , Ann | Spilsby | 7a/367 |   | spouse: 0
+  Jun 1863 | , Charlotte | Pancras | 1b/57 |  
+  Jun 1863 | , Charlotte Elizabeth | Freebridge L. | 4b/248 |   | spouse: 1
+  Jun 1863 | , Daniel | Horncastle | 7a/342 |   | spouse: 0
+  Jun 1863 | , Frederick | Worcester | 6c/169 |  
+  Jun 1863 | , Harriet | Islington | 1b/211 |  
+  Jun 1863 | , Lavinia | Shoreditch | 1c/110 |  
+  Jun 1863 | , Louisa | Gloucester | 6a/174 |  
+  Jun 1863 | , Samuel | Newark | 7b/204 |  
+  Jun 1863 | , Susanna | Hexham | 10b/155 |  
+  Sep 1863 | , Charles Walter | Liverpool | 8b/51 |   | spouse: 1
+  Sep 1863 | , Eliza | Islington | 1b/194 |   | spouse: 0
+  Sep 1863 | , James Isaac | Pancras | 1b/10 |  
+  Sep 1863 | , Louisa Ann | Barrow | 7a/96 |   | spouse: 1
+  Sep 1863 | , Mary Anne | Newark | 7b/196 |   | spouse: 0
+  Sep 1863 | , Mary Ellen | Bury | 8C/234 |  
+  Sep 1863 | , Mary Ellen | Huddersfield | 9a/243 |  
+  Sep 1863 | , Nicholas | Weardale | 10a/126 |  
+  Sep 1863 | , Rebecca | Freebridge L | 4b/233 |   | spouse: 1
+  Sep 1863 | , Thomas | Durham | 10a/158 |   | spouse: 0
+  Sep 1863 | , Thomas William | Barrow | 7a/96 |   | spouse: 1
+  Dec 1863 | EMERSON, Frederick | Worcester | 6c/197 |   | spouse: 0
+  Dec 1863 | EMERSON, George | Lincoln | 7a/314 |  
+  Dec 1863 | EMERSON, Hannah | Dartford | 2a/187 |  
+  Dec 1863 | EMERSON, Jane | Weardale | 10a/120 |  
+  Dec 1863 | EMERSON, Ralph | Weardale | 10a/ |  
+  Dec 1863 | EMERSON, Richard | Barnet | 3a/82 |  
+  Dec 1863 | Emerson, Samson | Bedwelty | 11a/44 |   | spouse: 1
+  Dec 1863 | EMERSON, William | Loughbro | 7a/93 |  
+  Mar 1864 | , Albert Turner | Hartlepool | 10a/79 |   | spouse: 0
+  Mar 1864 | , Alfred | Bury | 8c/367 |  
+  Mar 1864 | , Alfred | Bury | 8c/369 |  
+  Mar 1864 | , Clement Leman | Keynsham | 5c/615 |  
+  Mar 1864 | , Edwin Nunn | E.London | 1c/19 |   | spouse: 1
+  Mar 1864 | , Esther | Leeds | 9b/360 |   | spouse: 0
+  Mar 1864 | , Hannah | Warrington | 8c/117 |  
+  Mar 1864 | , Joseph | Lincoln | 7a/353 |  
+  Mar 1864 | , Ritson Taggart | Birkenhead | 8a/366 |   | spouse: 1
+  Jun 1864 | Emerson, Alfred Ernest | St Geo Han Sq | 1a/181 |  
+  Jun 1864 | Emerson, Ellen | Bath | 5c/481 |   | spouse: 0
+  Jun 1864 | Emerson, John | Weardale | 10a/127 |  
+  Jun 1864 | Emerson, Joseph Robert | Cosford | 4a/301 |  
+  Jun 1864 | Emerson, Mary Ann | Bury St E. | 4a/328 |   | spouse: 1
+  Jun 1864 | Emerson, Samuel Todd | Worcester | 6c/209 |   | spouse: 0
+  Sep 1864 | EMERSON, Ann | Carlisle | 10b/275 |  
+  Sep 1864 | EMERSON, Edwina Amelia | E London | 1c/23 |   | spouse: 1
+  Sep 1864 | Emerson, George Thompson | Alston | 10b/235 |   | spouse: 0
+  Sep 1864 | EMERSON, Maria Louisa | Stockton | 10a/42 |  
+  Sep 1864 | EMERSON, Thomas | London City | 1c/67 |  
+  Sep 1864 | EMERSON, William | Gainsbro | 7a/393 |   | spouse: 1
+  Sep 1864 | EMERSON, Female | Midhurst | 2b/223 |  
+  Dec 1864 | Emerson, Anne | Weardale | 10a/135 |   | spouse: 0
+  Dec 1864 | Emerson, Elizabeth | Croydon | 2a/102 |  
+  Dec 1864 | Emerson, Ellen | Bury | 8c/293 |  
+  Dec 1864 | Emerson, Hannah | Weardale | 10a/135 |  
+  Dec 1864 | Emerson, Hannah | Newcastle T. | 10b/8 |   | spouse: 1
+  Dec 1864 | Emerson, Harriet | Pancras | 1b/32 |   | spouse: 0
+  Dec 1864 | Emerson, Henry | Spilsby | 7a/326 |  
+  Dec 1864 | Emerson, Robert | Bury | 8c/293 |  
+  Dec 1864 | Emerson, Sarah Ann | Spilsby | 7a/326 |  
+  Mar 1865 | EMERSON, Elizabeth | Gainsborough | /492 |  
+  Mar 1865 | EMERSON, Elizabeth | Aston | 6d/211 |  
+  Mar 1865 | EMERSON, Jane | Great Boughton | 8a/267 |  
+  Mar 1865 | EMERSON, Joseph | Durham | 10a/166 |  
+  Mar 1865 | EMERSON, Joseph | Weardale | 10a/153 |  
+  Mar 1865 | EMERSON, Joseph | Lambeth | 1d/231 |  
+  Mar 1865 | EMERSON, Robert | Bury | 8c/286 |  
+  Mar 1865 | EMERSON, Sarah Ann | Gainsborough | 7a/482 |   | spouse: 32
+  Mar 1865 | Emerson, Sarah Ann | Gainsbro | 7a/492 |   | spouse: 1
+  Mar 1865 | EMERSON, William | Bury | 8c/286 |   | spouse: 0
+  Mar 1865 | Emerson, William | Bury | 8c/344 |  
+  Mar 1865 | EMERSON, Wright | Bury | 8c/346 |  
+  Jun 1865 | , Frederick | Worcester | 6c/160 |  
+  Jun 1865 | , George | Caistor | 7a/361 |  
+  Jun 1865 | , George | Alston | 10b/225 |  
+  Jun 1865 | , George Henry | Gainsbro | 7a/411 |   | spouse: 1
+  Jun 1865 | , James | Bosmere | 4a/357 |   | spouse: 0
+  Jun 1865 | , James | Bedford | 3b/203 |  
+  Jun 1865 | , John | Weardale | 10a/142 |  
+  Jun 1865 | , Marianne | Leyburn | 9d/341 |  
+  Jun 1865 | , Richard | Bury | 8c/304 |  
+  Jun 1865 | , Richard | Bury | 8c/300 |  
+  Jun 1865 | , Selina Jane | Louth | 7a/342 |  
+  Jun 1865 | , Temperance | Hungerford | 2c/167 |  
+  Jun 1865 | , Thomas | Weardale | 10a/137 |  
+  Jun 1865 | , William | W Ham | 4a/21 |   | spouse: 1
+  Jun 1865 | , William Joseph | Liverpool | 8b/129 |  
+  Sep 1865 | Emerson, Emma | St. Geo. Han. Sq | 1a/194 |  
+  Sep 1865 | Emerson, Harriet | Wayland | 4b/191 |   | spouse: 0
+  Sep 1865 | Emerson, Isabella | Weardale | 10a/151 |  
+  Sep 1865 | Emerson, James | Bury. St. E | 4a/302 |   | spouse: 1
+  Sep 1865 | Emerson, Lizzy | Pancras | 1b/6 |   | spouse: 0
+  Sep 1865 | Emerson, Lizzy | Pancras | 1b/3 |  
+  Sep 1865 | Emerson, Mary | Barrow | 7a/87 |   | spouse: 1
+  Sep 1865 | Emerson, Mary | Louth | 7a/357 |   | spouse: 0
+  Sep 1865 | Emerson, Robert | Thorne | 9c/371 |   | spouse: 32
+  Sep 1865 | Emerson, Robert | Thorne | 9c/378 |   | spouse: 0
+  Sep 1865 | Emerson, Thomas | Weardale | 10a/149 |  
+  Sep 1865 | Emerson, Walter Charles | Wayland | 4b/191 |  
+  Dec 1865 | , Ann | Durham | 10a/169 |  
+  Dec 1865 | EMERSON, Charles | Depwade | 4b/17_ |   | spouse: 64
+  Dec 1865 | EMERSON, Edward Goodale | Freebridge L | 4b/232 |   | spouse: 33
+  Dec 1865 | Emerson, Edward Goodaly | Freebridge L | 4b/_5_ |   | spouse: 65
+  Dec 1865 | Emerson, Joseph Daniel | Eton | 3a/__ |   | spouse: 64
+  Dec 1865 | EMERSON, Joseph Daniel | Eton | 3a/260 |   | spouse: 0
+  Dec 1865 | EMERSON, Matilda | Liverpool | 8b/200 |   | spouse: 1
+  Dec 1865 | EMERSON, Matthew | Weardale | 10a/141 |   | spouse: 0
+  Dec 1865 | EMERSON, Thomas | Weardale | 10a/ |  
+=== L1_mar_emerson_1841_1865 {'qtype': 'Marriages', 'surname': 'Emerson', 'start': '1841', 'end': '1865'} (705) ===
+  Mar 1841 | Emerson, Elizabeth Nelson | Swaffham | 13/407 | spouse: 0
+  Mar 1841 | Emerson, George | Weardale | 24/260 |  
+  Mar 1841 | Emerson, Robert | Bosmere &c | 12/383 |   | spouse: 1
+  Mar 1841 | Emerson, Thomas | Houghton le Spring | 24/107 |   | spouse: 0
+  Mar 1841 | Emerson, William | Chesterton | 14/41 |  
+  Jun 1841 | EMERSON, Ann | Ashton &c | 20/65 |   | spouse: 1
+  Jun 1841 | EMERSON, Edward | W Derby | 20/687 |  
+  Jun 1841 | EMERSON, Thomas | Louth | 14/874 |   | spouse: 0
+  Jun 1841 | EMERSON, Maria | Docking | 13/107 |  
+  Jun 1841 | EMERSON, Mary Ann | Walsingham | 13/489 |  
+  Jun 1841 | EMERSON, Susanna | Brigg | 14/577 |   | spouse: 1
+  Jun 1841 | EMERSON, Thomas | Louth | 14/874 |   | spouse: 0
+  Sep 1841 | , Ann | Rotherham | 22/335 |  
+  Sep 1841 | , Fillis | Ripon | 23/423 |  
+  Sep 1841 | , Jane | Newcastle upon Tyne | 25/278 |  
+  Sep 1841 | , John | Teesdale | 24/220 |  
+  Sep 1841 | , Robert | Blything | 13/523 |  
+  Sep 1841 | , William | Docking | 13/81? |   | spouse: 64
+  Sep 1841 | , William | Docking | 13/81 |   | spouse: 0
+  Dec 1841 | , Amelia | Sheffield | 22/495 |  
+  Dec 1841 | , Jonathan | Weardale | 24/295 |  
+  Dec 1841 | , Sarah | S Shields | 24/155 |   | spouse: 1
+  Mar 1842 | , Ann | Weardale | /255 |   | spouse: 0
+  Mar 1842 | , Ann | Chesterton | 14/49 |  
+  Mar 1842 | , Elizabeth | Goole | 23/205 |  
+  Mar 1842 | , Elizabeth | Leicester | 15/97 |   | spouse: 1
+  Mar 1842 | , James | Medway | 5/346 |   | spouse: 0
+  Mar 1842 | , Mary | London | 2/79 |   | spouse: 1
+  Jun 1842 | , Charles | Ashton &c | 20/20 |  
+  Jun 1842 | , Charles James | Berwick | 25/7 |   | spouse: 0
+  Jun 1842 | , Charles Wood | Freebridge Lynn | 13/269 |  
+  Jun 1842 | , Elizabeth | Bosmere &c | 12/453 |   | spouse: 1
+  Jun 1842 | , Robert Nelson | Docking | 13/115 |   | spouse: 0
+  Sep 1842 | , Archer | Newport Pagnell | 6/513 |  
+  Sep 1842 | , Jane | Hackney | 3/117 |  
+  Sep 1842 | , John James | Hackney | 3/ |  
+  Sep 1842 | , Thomas | Weardale | 24/249 |  
+  Dec 1842 | , Elizabeth | Chesterton | 14/65 |  
+  Dec 1842 | , Isabella | Cockermouth | 25/71 |  
+  Dec 1842 | , John | Docking | 13/179 |  
+  Dec 1842 | , John | E Ward | 25/478 |   | spouse: 1
+  Dec 1842 | , John | Cockermouth | 25/71 |   | spouse: 0
+  Dec 1842 | , Joseph | Gateshead | 24/113 |  
+  Dec 1842 | , Robert | Plomesgate | 12/703 |  
+  Dec 1842 | , Sarah | Newport Pagnell | 6/711 |  
+  Dec 1842 | , Thomas | Weardale | 24/277 |  
+  Dec 1842 | , Thomas | Durham &c | 24/67 |   | spouse: 1
+  Dec 1842 | , Thomasine | Mitford &c | 13/553 |  
+  Mar 1843 | , Ann | Louth | 14/600 |   | spouse: 0
+  Mar 1843 | Emerson, Charles | Islington | 3/127 |  
+  Mar 1843 | EMERSON, Nicholas | Weardale | 24/263 |  
+  Jun 1843 | Emerson, Ann |  | /312 |  
+  Jun 1843 | Emerson, Cuthbert | Stockton etc | /197 |   | spouse: 1
+  Jun 1843 | Emerson, Hannah | Bury St Edmunds | 13/653 |   | spouse: 0
+  Jun 1843 | Emerson, Henry Cross | Yarmouth | 13/607 |  
+  Jun 1843 | Emerson, Jane Graves | Louth | 14/927 |  
+  Sep 1843 | EMERSON, Ann |  | /657 |  
+  Sep 1843 | EMERSON, Elizabeth | Grantham | /511 |  
+  Sep 1843 | EMERSON, Mary | Marylebone | 1/252 |  
+  Sep 1843 | EMERSON, Sarah | Kensington | 3/284 |  
+  Sep 1843 | EMERSON, Susanna | Thorne | 23/493 |  
+  Sep 1843 | EMERSON, William | Blything | 13/551 |  
+  Dec 1843 | Emerson, Anna | Mitford | /587 |  
+  Dec 1843 | EMERSON, Harriet | York | 23/735 |  
+  Dec 1843 | EMERSON, Harriett | Plomesgate | 12/779 |  
+  Dec 1843 | EMERSON, Isabella Rebecca | Edmonton | 3/86 |  
+  Dec 1843 | EMERSON, Rosina | Bloomsbury | 1/64 |   | spouse: 1
+  Dec 1843 | EMERSON, Thomas | Weardale | 24/293 |   | spouse: 0
+  Mar 1844 | , Charles | Tunstead &c | 13/513 |   | spouse: 1
+  Mar 1844 | , Hannah | Ashton &c | 20/24 |  
+  Mar 1844 | , James | Bury | 21/183 |   | spouse: 0
+  Mar 1844 | , Jane | Thorne | 23/543 |  
+  Mar 1844 | , John | Chelsea | 3/34 |  
+  Mar 1844 | , Maria | Louth | 14/600 |  
+  Mar 1844 | , William | King's Lynn | 13/315 |   | spouse: 1
+  Mar 1844 | , William | Hoxne | 13/719 |   | spouse: 0
+  Jun 1844 | , Henry John | St Geo Han Sqr | 1/6 |   | spouse: 1
+  Jun 1844 | , John | Gt Boughton | 19/38 |  
+  Jun 1844 | , Joseph | Tynemouth | 25/439 |   | spouse: 0
+  Jun 1844 | , Louisa Rebecca | Shoreditch | 2/332 |  
+  Jun 1844 | , Mary | Ashton &c | 20/56 |   | spouse: 1
+  Jun 1844 | , Sarah | Manchester | 20/383 |   | spouse: 0
+  Sep 1844 | , James Brodrib | Bath | 11/20 |  
+  Sep 1844 | , Mary | Rotherham | 22/389 |  
+  Sep 1844 | , Mary | G Boughton | 19/52 |   | spouse: 1
+  Sep 1844 | , Mary Ann | Docking | 13/119 |   | spouse: 0
+  Sep 1844 | , Susanna | Marylebone | 1/197 |  
+  Dec 1844 | , John | Chesterton | 14/60 |  
+  Dec 1844 | , Mary Hannah | London | 2/159 |   | spouse: 1
+  Dec 1844 | , Wm Arnold | Walsingham | 13/871 |   | spouse: 0
+  Mar 1845 | , Arthur William | London | 2/107 |   | spouse: 1
+  Mar 1845 | , Benjamin | Freebridge Lynn | 13/249 |   | spouse: 0
+  Mar 1845 | , John | Sunderland | 24/252 |  
+  Jun 1845 | Emerson, George | Louth | 14/892 |  
+  Jun 1845 | Emerson, Jane Ann | Greenwich | 5/327 |  
+  Jun 1845 | Emerson, Margaret | St Martin | 1/150 |   | spouse: 1
+  Jun 1845 | Emerson, Mary | Strand | 1/380 |  
+  Jun 1845 | Emerson, Nancy | Ashton &c | 20/33 |  
+  Jun 1845 | Emerson, Samson | Pontypool | 26/189 |   | spouse: 0
+  Sep 1845 | EMERSON, Agnes | Liverpool | 20/290 |   | spouse: 1
+  Sep 1845 | Emerson, Anna | Malmesbury | 8/551 |   | spouse: 0
+  Sep 1845 | EMERSON, Francis | Chesterton | 14/55 |  
+  Sep 1845 | Emerson, George | East Retford | 15/705 |  
+  Sep 1845 | EMERSON, James | Newcastle Tyne | 25/306 |   | spouse: 1
+  Sep 1845 | EMERSON, Sarah | Weardale | 24/305 |   | spouse: 0
+  Sep 1845 | EMERSON, William | Ashton &c | 20/12 |   | spouse: 1
+  Dec 1845 | , Ann | Louth | 14/873 |   | spouse: 0
+  Dec 1845 | , Betsey | Cosford | 12/688 |  
+  Dec 1845 | , Caroline | Bethnal Gn | 2/42 |   | spouse: 1
+  Dec 1845 | , Caroline Cross | Yarmouth | 13/963 |   | spouse: 0
+  Dec 1845 | , Charles | Rotherham | 22/455 |  
+  Dec 1845 | , Eliza | Thorne | 23/737 |  
+  Dec 1845 | , Emily | Spilsby | 14/959 |  
+  Dec 1845 | , James Cross | Yarmouth | 13/963 |  
+  Dec 1845 | , Martha | Longtown | 25/125 |  
+  Dec 1845 | , Mary Ann | Plomesgate | 12/793 |  
+  Dec 1845 | , Mary Ann | Norwich | 13/628 |  
+  Dec 1845 | , Susan | Louth | 14/897 |  
+  Dec 1845 | , William | Freebridge Lynn | 13/387 |  
+  Dec 1845 | , William | Norwich | 13/643 |  
+  Mar 1846 | Emerson, George | Louth | 14/651 |  
+  Mar 1846 | Emerson, Joseph | Reeth | 24/476 |  
+  Mar 1846 | Emerson, Mary Ann | Weardale | 24/295 |  
+  Mar 1846 | Emerson, Mary Ann | Ashton & C | 20/23 |   | spouse: 1
+  Mar 1846 | Emerson, Mary Ann | Ashton &c | 20/28 |  
+  Mar 1846 | Emerson, Mary Ann | Tynemouth | 25/442 |   | spouse: 0
+  Mar 1846 | Emerson, Sarah | Weardale | 24/295 |  
+  Jun 1846 | , Eleanor | Spilsby | 14/1047 |  
+  Jun 1846 | , Elizabeth | Weardale | 24/355 |  
+  Jun 1846 | , George | Leyburn | 24/461 |  
+  Jun 1846 | , Jane | Gt Boughton | 19/48 |   | spouse: 1
+  Jun 1846 | , John | Kensington | 3/289 |   | spouse: 0
+  Jun 1846 | , Lavinia Eliza | Stepney | 2/523 |  
+  Jun 1846 | , James | Staines | 3/337 |  
+  Sep 1846 | , Caroline Judith | Islington | /195 |  
+  Sep 1846 | , Halle Neal Willis | Weardale | 24/319 |  
+  Sep 1846 | , James | Stockton &c | 24/199 |   | spouse: 1
+  Sep 1846 | , John | Weardale | 24/320 |   | spouse: 0
+  Dec 1846 | , Ann | Greenwich | 5/353 |  
+  Dec 1846 | , Edward | Woodbridge | 12/1011 |  
+  Dec 1846 | , Elizabeth | Lambeth | 4/341 |  
+  Dec 1846 | , Isabella | Wirral | 19/311 |   | spouse: 1
+  Dec 1846 | , James | Bury St Eds | 13/1047 |  
+  Dec 1846 | , John | Ashton &c | 20/39 |  
+  Dec 1846 | , Joseph | Buckingham | 6/655 |   | spouse: 0
+  Dec 1846 | , Mary | Weardale | 24/355 |  
+  Dec 1846 | , Mary Ann | St Saviour | 4/535 |   | spouse: 1
+  Dec 1846 | , Robert | Kensington | 3/285 |   | spouse: 0
+  Dec 1846 | , Sarah | Newcastle T | 25/434 |   | spouse: 1
+  Dec 1846 | , Sarah | Newport Mon | 26/161 |  
+  Dec 1846 | , Sarah | Newport Mon | 26/166 |  
+  Dec 1846 | , Thomas | Stepney | 2/505 |   | spouse: 0
+  Mar 1847 | EMERSON,  | Weardale | 24/311 |  
+  Jun 1847 | Emerson, Ann | Newcastle T. | 25/425 |   | spouse: 1
+  Jun 1847 | Emerson, Stephen Sallitt | Norwich | 13/387 |   | spouse: 0
+  Jun 1847 | Emerson, William | Warwick | 16/625 |   | spouse: 1
+  Sep 1847 | EMERSON, Catherine | Newcastle upon Tyne | 25/340 |   | spouse: 0
+  Sep 1847 | EMERSON, Eliza | Gainsborough | 14/489 |  
+  Sep 1847 | EMERSON, Elizabeth | Caistor | 14/423 |  
+  Sep 1847 | EMERSON, Esther | Weardale | 24/321 |  
+  Sep 1847 | EMERSON, Robert | Weardale | 24/317 |  
+  Sep 1847 | EMERSON, William | Shoreditch | 2/421 |  
+  Dec 1847 | , Ann | Newcastle T | 25/404 |   | spouse: 1
+  Dec 1847 | , Isabella | Weardale | 24/363 |   | spouse: 0
+  Dec 1847 | , Thomas | Dover | 5/216 |  
+  Dec 1847 | , Thomas | Walsingham | 13/925 |  
+  Dec 1847 | , William | Ashborne | 19/355 |   | spouse: 1
+  Dec 1847 | , William | Cosford | 12/663 |   | spouse: 0
+  Mar 1848 | Emerson, Charles Thomas | Mitford | 13/325 |  
+  Mar 1848 | Emerson, Elizabeth | Stockton | 24/189 |  
+  Mar 1848 | Emerson, Elizabeth | Hackney | 3/105 |  
+  Mar 1848 | Emerson, Frances Elizabeth | Stepney | 2/383 |  
+  Mar 1848 | Emerson, James | Yarmouth | 13/557 |  
+  Mar 1848 | Emerson, Robert | Kings Lynn | 13/275 |  
+  Jun 1848 | , George | Louth | 14/945 |  
+  Jun 1848 | , George | Hoxne | 13/723 |  
+  Jun 1848 | , Mary | Weardale | 24/354 |  
+  Jun 1848 | , Mary Ellen | Kensington | 3/319 |  
+  Jun 1848 | , Thomas | Darlington | 24/57 |  
+  Sep 1848 | EMERSON, Charlotte | Hull | 22/310 |  
+  Sep 1848 | Emerson, Elizabeth | Great Boughton | 19/34 |  
+  Sep 1848 | EMERSON, Francis | Nottingham | 15/798 |  
+  Sep 1848 | EMERSON, Frederick | Marylebone | 1/238 |  
+  Sep 1848 | EMERSON, James | Gainsbro' | 14/469 |   | spouse: 1
+  Sep 1848 | EMERSON, John | St James | 1/128 |  
+  Sep 1848 | EMERSON, John William | Leeds | 23/365 |   | spouse: 0
+  Sep 1848 | EMERSON, Maria | Bury St Eds | 13/623 |   | spouse: 1
+  Sep 1848 | Emerson, Mary | Newport Pagnell | 6/569 |   | spouse: 0
+  Sep 1848 | Emerson, Robert | Great Boughton | 19/34 |  
+  Sep 1848 | EMERSON, Sarah | Norwich | 13/363 |  
+  Sep 1848 | EMERSON, Susan | Kings Lynn | 13/275 |  
+  Sep 1848 | EMERSON, William | Hoxne | 13/658a |  
+  Sep 1848 | Emerson, William | Rotherham | 22/384 |  
+  Sep 1848 | EMERSON, William | Rotherham | 22/386 |  
+  Dec 1848 | Emerson, Ann | Sheffield | /578 |  
+  Dec 1848 | Emerson, Ann | Stockton | 24/247 |  
+  Dec 1848 | Emerson, Hannah | Weardale | 24/361 |  
+  Dec 1848 | Emerson, Henry | Blything | 13/1054 |  
+  Dec 1848 | Emerson, James | Marylebone | 1/203 |  
+  Dec 1848 | Emerson, Margery | Weardale | 24/358 |  
+  Dec 1848 | Emerson, Mary | Weardale | 24/353 |  
+  Dec 1848 | Emerson, Rebecca | Louth | 14/911 |  
+  Dec 1848 | Emerson, Richard | Coventry | 16/599 |  
+  Dec 1848 | Emerson, Robert | Plomesgate | 12/762 |  
+  Dec 1848 | Emerson, Sarah | Freebridge L | 13/427 |   | spouse: 1
+  Dec 1848 | Emerson, William | Hoxne | 13/1143 |   | spouse: 0
+  Dec 1848 | Emerson, William Henry | Bath | 11/44 |  
+  Mar 1849 | , Caroline | Hull | 22/243 |  
+  Mar 1849 | , Caroline | Hull | 22/245 |  
+  Mar 1849 | , Ralph | Aston | 16/7 |   | spouse: 32
+  Mar 1849 | , Ralph | Alston &c | 25/ |   | spouse: 1
+  Mar 1849 | , Stephen | Kensington | 3/289 |   | spouse: 0
+  Mar 1849 | , Thomas | Newcastle T | 25/342 |   | spouse: 1
+  Mar 1849 | , William | Sheffield | 22/438 |   | spouse: 0
+  Mar 1849 | , William | Sheffield | 22/458 |  
+  Mar 1849 | , William | Thorne | 23/604 |  
+  Jun 1849 | , Christopher | Weardale | 24/345 |  
+  Jun 1849 | , George | Weardale | 24/351 |  
+  Jun 1849 | , George | Weardale | 24/345 |  
+  Jun 1849 | , John | Durham | 24/109 |  
+  Jun 1849 | , Mary | Weardale | 24/351 |  
+  Jun 1849 | , Mary Ann | Louth | 14/949 |  
+  Jun 1849 | , Robert | Kensington | 3/257 |  
+  Sep 1849 | , Ann | Oldham | 20/773 |  
+  Sep 1849 | , Bessey | Glandford B | 14/481 |   | spouse: 1
+  Sep 1849 | , John | Sheffield | 22/520 |   | spouse: 0
+  Sep 1849 | , Mary | Chesterton | 14/53 |  
+  Sep 1849 | , Mary Ann | Hull | 22/301 |  
+  Dec 1849 | , James | Aylsham | 13/13 |  
+  Dec 1849 | , John | Weardale | 24/376 |  
+  Dec 1849 | , Josephe Theophilus | Hackney | 3/139 |  
+  Dec 1849 | , Richard | Weardale | 24/375 |  
+  Mar 1850 | , John | Caistor | 14/356 |  
+  Mar 1850 | , Sarah Ann | Pontefract | 22/347 |  
+  Jun 1850 | , Eliza | Thorne | 23/707 |  
+  Jun 1850 | , Elizabeth | Weardale | 24/396 |  
+  Jun 1850 | , Frances Priscilla | Weardale | 24/393 |  
+  Jun 1850 | , Jane Anne | Thorne | 23/703 |  
+  Jun 1850 | , Joseph | Manchester | 20/756 |  
+  Jun 1850 | , Mary | Oldham | 20/835 |  
+  Jun 1850 | , William | Walsingham | 13/573 |  
+  Jun 1850 | , William | Louth | 14/935 |  
+  Sep 1850 | , Amelia Perkins | Boston | /345 |  
+  Sep 1850 | , Ann | Oldham | 20/875 |  
+  Sep 1850 | , Hannah | Weardale | 24/335 |  
+  Sep 1850 | , Jacob | St Lukes | 2/317 |   | spouse: 1
+  Sep 1850 | , Joseph | Spilsby | 14/809 |   | spouse: 0
+  Sep 1850 | , Joseph | Teesdale | 24/331 |  
+  Sep 1850 | , Sindinia | Sculcoates | 22/472 |  
+  Sep 1850 | , William | Huddersfield | 22/292 |  
+  Dec 1850 | , Ann | Newport (M) | 26/167 |   | spouse: 1
+  Dec 1850 | , Eliza | London | 2/149 |  
+  Dec 1850 | , Francis | Newark | 15/1107 |   | spouse: 0
+  Dec 1850 | , Mary | Weardale | 24/395 |  
+  Dec 1850 | , Mary Ann | Malmesbury | 8/669 |  
+  Dec 1850 | , Scorer | Durham &c | 24/105 |   | spouse: 1
+  Dec 1850 | , Susanna | Plomesgate | 12/732 |   | spouse: 0
+  Dec 1850 | , Thomas | Weardale | 24/403 |  
+  Mar 1851 | , Alice | Oldham | 20/695 |  
+  Mar 1851 | , David | Kensington | 3/306 |  
+  Mar 1851 | , George | Glandford B | 14/483 |   | spouse: 1
+  Mar 1851 | , George Rose | Kensington | 3/255 |   | spouse: 0
+  Mar 1851 | , Harriet | Liverpool | 20/142 |   | spouse: 1
+  Mar 1851 | , Jane | Weardale | 24/348 |   | spouse: 0
+  Mar 1851 | , John | Bosmere | 12/441 |  
+  Mar 1851 | , John Pearson | Louth | 14/668 |  
+  Mar 1851 | , Margaret | Blackburn | 21/9 |  
+  Mar 1851 | , Marian | Clifton | 11/309 |  
+  Mar 1851 | , Mary Ann | Bermondsey | 4/4 |  
+  Mar 1851 | , Mary Nelson | Docking | 13/119 |  
+  Mar 1851 | , Russell Houghton | Lambeth | 4/333 |  
+  Mar 1851 | , William | Plomesgate | 12/513 |  
+  Jun 1851 | , Edward | Louth | 14/941 |  
+  Jun 1851 | , George Henry | Pancras St | 1/409 |   | spouse: 1
+  Jun 1851 | , Mary Ann | Caistor | 14/512 |   | spouse: 0
+  Jun 1851 | , William Fisher | Bradfield | 6/235 |  
+  Sep 1851 | , Ann | Castle Ward | 25/227 |  
+  Sep 1851 | , Ann | Manchester | 20/729 |  
+  Sep 1851 | , Robert | Gateshead | 24/151 |  
+  Sep 1851 | , Robert | St Geo Han Sqr | 1/4 |   | spouse: 1
+  Sep 1851 | , Thomas Wharton | E Retford | 15/669 |  
+  Sep 1851 | , William | Teesdale | 24/333 |   | spouse: 0
+  Dec 1851 | , Betty | Manchester | 20/726 |  
+  Dec 1851 | , Charles | Islington | 3/238 |  
+  Dec 1851 | , Elizabeth | Weardale | 24/397 |  
+  Dec 1851 | , Elizabeth | Bury St Eds | 13/1055 |   | spouse: 1
+  Dec 1851 | , Harriet | Sheffield | 22/684 |   | spouse: 0
+  Dec 1851 | , James | Spilsby | 14/951 |  
+  Dec 1851 | , James | Doncaster | 22/105 |  
+  Dec 1851 | , Robert | Aylsham | 13/49 |  
+  Dec 1851 | , Sarah | Oldham | 20/841 |  
+  Dec 1851 | , Sarah | Gateshead | 24/173 |  
+  Mar 1852 | , Hannah | Newport M | 11a/177 |  
+  Mar 1852 | , John Timothy | Stockton | 10a/73 |  
+  Mar 1852 | , Martha | Kensington | 1a/131 |  
+  Mar 1852 | , Mary | Manchester | 8d/510 |  
+  Mar 1852 | , Sarah Ann | St Giles | 1b/383 |  
+  Mar 1852 | , Sarah Ann | St Giles | 1b/389 |  
+  Mar 1852 | , Thomas | Newington | 1d/166 |  
+  Jun 1852 | , Arabella | Thornbury | 6a/548 |   | spouse: 32
+  Jun 1852 | , Arabella | Thorne | 9c/ |   | spouse: 0
+  Jun 1852 | , Eliza Ellen | Chorlton | 8c/577 |  
+  Jun 1852 | , Lawson | Richmond Yk | 9d/795 |  
+  Jun 1852 | , Maria | Norwich | 4b/207 |  
+  Jun 1852 | , Mary | Cockermouth | 10b/569 |  
+  Jun 1852 | , Robert | Stoke Damerel | 5b/557 |  
+  Jun 1852 | , William | East Ward | 10b/705 |  
+  Sep 1852 | EMERSON, Eliza | Wayland | 4b/455 |  
+  Sep 1852 | EMERSON, George | Weardale | 10a/179 |  
+  Sep 1852 | EMERSON, George | Spilsby | 7a/857 |  
+  Sep 1852 | EMERSON, James | Aston | 6d/387 |  
+  Sep 1852 | EMERSON, Thomas | Greenwich | 1d/792 |  
+  Dec 1852 | , Ann | Horncastle | 7a/995 |  
+  Dec 1852 | , Elizabeth | Newport M | 11a/268 |  
+  Dec 1852 | , Esther | Cockermouth | 10b/533 |  
+  Dec 1852 | Emerson, James | Freebridge Lynn | 4b/911 |  
+  Dec 1852 | Emerson, Lucy Ssusannah | Clerkenwell | 1b/625 |  
+  Dec 1852 | EMERSON, Lucy Susannah | Clerkenwell | 1b/ |  
+  Dec 1852 | EMERSON, Oliver | Chesterton | 3b/1095 |  
+  Dec 1852 | EMERSON, Robert | Tunstead | 4b/109 |  
+  Mar 1853 | , Dorothy | Newcastle T. | 10b/87 |   | spouse: 1
+  Mar 1853 | , George | St Geo Han Sq | 1a/304 |  
+  Mar 1853 | , George | Stockton | 10a/93 |   | spouse: 0
+  Mar 1853 | Emerson, Harry Cook | Lambeth | 1d/504 |  
+  Mar 1853 | EMERSON, John | Whitehaven | 10b/538 |  
+  Mar 1853 | EMERSON, Joseph | Weardale | 10a/183 |  
+  Mar 1853 | Emerson, Joseph Fisher | Oxford | 3a/636 |  
+  Mar 1853 | EMERSON, Richard | Manchester | 8d/541 |  
+  Jun 1853 | , Elizabeth | Weardale | 10a/235 |  
+  Jun 1853 | , Hannah | Thorne | 9c/593 |  
+  Jun 1853 | , Henry | Louth | 7a/1167 |  
+  Jun 1853 | , Jane | Weardale | 10a/226 |  
+  Jun 1853 | , Jessy | Tynemouth | 10b/241 |  
+  Jun 1853 | , John | Bradford Y | 9b/74 |   | spouse: 1
+  Jun 1853 | , Rebecca | Spilsby | 7a/1062 |   | spouse: 0
+  Jun 1853 | , Sarah | Bath | 5c/1209 |  
+  Sep 1853 | , Amelia | Greenwich | 1d/921 |  
+  Sep 1853 | , Anne | Chesterton | 3b/716 |  
+  Sep 1853 | , Edward | Walsingham | 4b/519 |  
+  Sep 1853 | , George | Weardale | 10a/211 |  
+  Sep 1853 | , Henry | St Geo H S. | 1a/410 |   | spouse: 1
+  Sep 1853 | , Jane | Weardale | 10a/211 |   | spouse: 0
+  Sep 1853 | , Mark | Manchester | 8d/595 |  
+  Sep 1853 | , Priscilla Susannah | Lambeth | 1d/475 |  
+  Sep 1853 | , Titus | Auckland | 10a/156 |  
+  Dec 1853 | Emerson, Barbara | Newcastle T | 10b/143 |   | spouse: 1
+  Dec 1853 | Emerson, Eliza | Louth | 7a/1155 |   | spouse: 0
+  Dec 1853 | Emerson, Elizabeth | Cosford | 4a/870a |  
+  Dec 1853 | Emerson, John | Alston | 10b/428 |  
+  Dec 1853 | Emerson, Joseph | Glanford B | 7a/1271 |   | spouse: 1
+  Dec 1853 | Emerson, Mary Ann | Freebridge L. | 4b/1013 |  
+  Dec 1853 | Emerson, Noah | Aylsham | 4b/207 |   | spouse: 0
+  Dec 1853 | Emerson, Rhoda | Downham | 4b/1117 |  
+  Dec 1853 | Emerson, Thomas | Weardale | 10a/245 |  
+  Dec 1853 | Emerson, Wm | Plomesgate | 4a/1424 |  
+  Mar 1854 | EMERSON, Frederick Robert | Freebridge L | 4b/625 |   | spouse: 1
+  Jun 1854 | , Elizabeth | Weardale | 10a/274 |   | spouse: 0
+  Jun 1854 | , Mary | Thorne | 9c/647 |  
+  Jun 1854 | , Peter | Strand | 1b/559 |   | spouse: 1
+  Jun 1854 | , Richard | Sheffield | 9c/223 |   | spouse: 0
+  Jun 1854 | , Robert | Brighton | 2b/297 |  
+  Jun 1854 | , Stephen | Gateshead | 10a/694 |  
+  Jun 1854 | Emerson, William | Melton Mowbray | 7a/407 |  
+  Jun 1854 | EMERSON, William | Weardale | 10a/282 |  
+  Jun 1854 | EMERSON, Wrather William | Gt. Boughton | 8a/433 |   | spouse: 1
+  Sep 1854 | Emerson, Elizabeth | Pontypool | 11a/165 |   | spouse: 0
+  Sep 1854 | Emerson, Elizabeth | Oldham | 8d/769 |  
+  Sep 1854 | Emerson, Ellen | Bury | 8c/474 |  
+  Sep 1854 | Emerson, Jane | Weardale | 10a/211 |  
+  Sep 1854 | EMERSON, Maria | Pancras | 1b/155 |  
+  Sep 1854 | Emerson, Mary | Wigan | 8c/74 |  
+  Sep 1854 | Emerson, Mary Ann | Leicester | 7a/288 |   | spouse: 1
+  Sep 1854 | Emerson, Moses | Stockton | 10a/54 |   | spouse: 0
+  Sep 1854 | Emerson, Sarah | Doncaster | 9c/579 |  
+  Sep 1854 | Emerson, Thomas | Whitby | 9d/547 |  
+  Sep 1854 | EMERSON, Wiliam James | St.Geo.East | 1c/791 |   | spouse: 1
+  Sep 1854 | Emerson, William James | St Geo E | 1c/798 |  
+  Dec 1854 | , Charles | Louth | 7a/1101 |   | spouse: 0
+  Dec 1854 | , Jane | Beverley | 9d/238 |  
+  Dec 1854 | , Mary | Huddersfield | 9a/404 |  
+  Dec 1854 | , William | Chorlton | 8c/654 |  
+  Dec 1854 | , William | Sculcoates | 9d/314 |  
+  Mar 1855 | EMERSON, Emma | Plomesgate | 4a/781 |  
+  Mar 1855 | EMERSON, Mary | Louth | 7a/689 |  
+  Mar 1855 | EMERSON, Robert | York | 9d/68 |  
+  Jun 1855 | , Eliza | E London | 1c/41 |   | spouse: 1
+  Jun 1855 | , Elizabeth | Teesdale | 10a/253 |   | spouse: 0
+  Jun 1855 | , John | Tynemouth | 10b/245 |  
+  Jun 1855 | , John George | Weardale | 10a/285 |  
+  Sep 1855 | Emerson, Eleanor | Tynemouth | 10b/250 |  
+  Sep 1855 | Emerson, Mary | Buckingham | 3a/573 |  
+  Sep 1855 | Emerson, Matthew | Tunstead | 4b/57 |  
+  Sep 1855 | Emerson, Thomas | Spilsby | 7a/777 |  
+  Dec 1855 | , Ann | Thorne | 9c/675 |  
+  Dec 1855 | , Elizabeth | Weardale | 10a/310 |  
+  Dec 1855 | , Jane | Weardale | 10a/297 |  
+  Dec 1855 | , Martha | Mitford | 4b/781 |  
+  Dec 1855 | , Sarah | Weardale | 10a/299 |  
+  Mar 1856 | , Emma Ann | Lambeth | 1d/455 |  
+  Mar 1856 | , Hannah | Weardale | 10a/215 |  
+  Mar 1856 | , Jane Nelson | Mitford | 4b/491 |  
+  Mar 1856 | , Noah | Plomesgate | 4a/893 |  
+  Jun 1856 | EMERSON, Caroline Catherine | Hull | 9d/304 |  
+  Jun 1856 | EMERSON, Robert Charles Owen | Lambeth | 1d/325 |  
+  Jun 1856 | EMERSON, Thomas | Newcastle Tyne | 10b/133 |   | spouse: 1
+  Jun 1856 | EMERSON, Thomas | Teesdale | 10a/254 |   | spouse: 0
+  Jun 1856 | EMERSON, William | Caistor | 7a/1101 |  
+  Sep 1856 | Emerson, Ambrose | Bath | 5c/1131 |  
+  Sep 1856 | Emerson, Ann Jane | Manchester | 8d/327 |  
+  Sep 1856 | EMERSON, Edwin | Whitechapel | 1c/761 |  
+  Sep 1856 | EMERSON, Daniel | Shoreditch | 1c/363 |  
+  Sep 1856 | EMERSON, Elizabeth | Greenwich | 1d/939 |  
+  Sep 1856 | EMERSON, Hannah | Weardale | 10a/250 |  
+  Sep 1856 | EMERSON, James | Worcester | 6c/346 |  
+  Sep 1856 | EMERSON, William | Cheltenham | 6a/609 |  
+  Sep 1856 | EMERSON, William | Carlisle | 10b/463 |  
+  Dec 1856 | , Caroline | Walsingham | 4b/837 |  
+  Dec 1856 | , Caroline | Caistor | 7a/1267 |  
+  Dec 1856 | , Elizabeth Hunter | Newcastle Tyne | 10b/27 |   | spouse: 1
+  Dec 1856 | , Fanny Herbert | Bedminster | 5c/1345 |   | spouse: 0
+  Dec 1856 | , George | Thorne | 9c/735 |  
+  Dec 1856 | , Hannah | Sunderland | 10a/524 |  
+  Dec 1856 | , Mary | Sheffield | 9c/425 |  
+  Dec 1856 | , Mary | Teesdale | 10a/252 |  
+  Dec 1856 | , Matilda Harris | Worcester | 6c/426 |  
+  Dec 1856 | , Robert Jackson | Leicester | 7a/417 |   | spouse: 1
+  Dec 1856 | , William | Chesterton | 3b/1119 |   | spouse: 0
+  Dec 1856 | , William | Bosmere | 4a/1285 |  
+  Mar 1857 | Emerson, Ann | Cockermouth | 10b/602 |  
+  Mar 1857 | Emerson, Eliza | St Luke | 1b/634 |  
+  Mar 1857 | Emerson, Eliza | Manchester | 8d/481 |  
+  Mar 1857 | Emerson, John | Marylebone | 1a/685 |  
+  Mar 1857 | Emerson, Thomas | Basford | 7b/107 |  
+  Mar 1857 | Emerson, William | Ipswich | 4a/782 |  
+  Jun 1857 | , Ann | Docking | 4b/561 |  
+  Jun 1857 | , Ann | W Derby | 8b/654 |   | spouse: 1
+  Jun 1857 | , Ann | Newcastle Tyne | 10b/23 |  
+  Jun 1857 | , Ann | Newport M | 11a/319 |   | spouse: 0
+  Jun 1857 | , Fanny | Marylebone | 1a/719 |  
+  Jun 1857 | , Frances | Marylebone | 1a/807 |  
+  Jun 1857 | , George | Weardale | 10a/286 |  
+  Jun 1857 | , James | Bury | 8c/448 |  
+  Jun 1857 | , John | Weardale | 10a/277 |  
+  Jun 1857 | , John | Bury St E | 4a/719 |   | spouse: 1
+  Jun 1857 | , Mary | Teesdale | 10a/256 |   | spouse: 0
+  Jun 1857 | , Mary | Goole | 9c/627 |  
+  Jun 1857 | , Mary Ann Pleasents | Yarmouth | 4b/25 |  
+  Jun 1857 | , Roberson | Tunstead | 4b/62a |  
+  Jun 1857 | , Robert Castledine | Newport Pagnell | 3a/622 |  
+  Jun 1857 | , Sarah | Liverpool | 8b/288 |   | spouse: 1
+  Sep 1857 | , Ann | Tunstead | 4b/52 |   | spouse: 0
+  Sep 1857 | , John | Manchester | 8d/560 |  
+  Sep 1857 | , Pleasance | Mitford | 4b/463 |  
+  Sep 1857 | , Thomas | Spilsby | 7a/857 |  
+  Sep 1857 | , Thomas | Weardale | 10a/237 |  
+  Dec 1857 | , Ann | Hexham | 10b/375 |  
+  Dec 1857 | , Elizabeth | Monmouth | 11a/92 |  
+  Dec 1857 | , John | Pontefract | 9c/113 |  
+  Dec 1857 | , John | Weardale | 10a/278 |  
+  Dec 1857 | , Lucy | Thorne | 9c/705 |  
+  Dec 1857 | , Mary | Aylsham | 4b/197 |  
+  Dec 1857 | , Ralph | Weardale | 10a/277 |  
+  Mar 1858 | , Eliza | Manchester | 8d/416 |  
+  Mar 1858 | , James | Sunderland | 10a/369 |  
+  Mar 1858 | , Mary Vie | Bath | 5c/991 |  
+  Mar 1858 | , Phillip | St. James W. | 1a/434 |   | spouse: 1
+  Mar 1858 | , Sarah | Walsingham | 4b/499 |   | spouse: 0
+  Jun 1858 | , Elizabeth Field | Bristol | 6a/64 |  
+  Jun 1858 | , Elizabeth Mary | Stockton | 10a/144 |  
+  Jun 1858 | , Hannah | Wandsworth | 1d/634 |  
+  Jun 1858 | , Hannah | Weardale | 10a/273 |  
+  Jun 1858 | , John | Hexham | 10b/324 |  
+  Jun 1858 | , Maria | Lambeth | 1d/461 |  
+  Jun 1858 | , Rosabella | Shoreditch | 1c/398 |  
+  Jun 1858 | , Sarah | Cardiff | 11a/381 |  
+  Jun 1858 | , Sarah | Bolton | 8c/275 |  
+  Jun 1858 | , Thomas | Lambeth | 1d/544 |  
+  Sep 1858 | , Catherine Annabella | Kensington | 1a/203 |  
+  Sep 1858 | , John | Weardale | 10a/239 |  
+  Sep 1858 | , Joseph | Doncaster | 9c/515 |  
+  Sep 1858 | , Mary Ann | Manchester | 8d/473 |  
+  Sep 1858 | , Peggy | Manchester | 8d/553 |  
+  Sep 1858 | , Robert | Manchester | 8d/ |  
+  Sep 1858 | , Samuel | Chorlton | 8c/538 |  
+  Sep 1858 | , William | Stockton | 10a/104 |  
+  Sep 1858 | , William | Pancras | 1b/130 |  
+  Sep 1858 | , William | Cosford | 4a/583 |  
+  Dec 1858 | , Elizabeth | Pancras | 1b/33 |  
+  Dec 1858 | , Emeline | W London | 1c/141 |   | spouse: 1
+  Dec 1858 | , Frances | Weardale | 10a/264 |   | spouse: 0
+  Dec 1858 | , Frances Mary | Newport | 11a/211 |   | spouse: 1
+  Dec 1858 | , George | Morpeth | 10b/395 |   | spouse: 0
+  Dec 1858 | , Isabella | Weardale | 10a/269 |  
+  Dec 1858 | , Isabella | Weardale | 10a/258 |  
+  Dec 1858 | , James | Islington | 1b/310 |  
+  Dec 1858 | , James | Sunderland | 10a/485 |  
+  Dec 1858 | , Jonathan | Weardale | 10a/258 |  
+  Dec 1858 | , Robert | Downham | 4b/1059 |  
+  Dec 1858 | , Robert | St James | 1a/585 |   | spouse: 1
+  Dec 1858 | , Sarah | Kings L | 4b/1006 |  
+  Dec 1858 | , Steven | Newcastle T | 10b/146 |  
+  Dec 1858 | , Thomas | Weardale | 10a/264 |   | spouse: 0
+  Dec 1858 | , William | Cockermouth | 10b/679 |  
+  Dec 1858 | , Joseph | Marylebone | 1a/644 |  
+  Mar 1859 | , Caroline | Kensington | /38 |  
+  Mar 1859 | , Harriet | Blything | 4a/921 |  
+  Mar 1859 | , John | Gt Boughton | 8a/427 |   | spouse: 1
+  Mar 1859 | , Joseph | Castle W | 10b/287 |  
+  Mar 1859 | , Mary Rachel | Louth | 7a/781 |   | spouse: 0
+  Mar 1859 | , Sarah | Gt Boughton | 8a/424 |   | spouse: 1
+  Mar 1859 | , James | Ipswich | 4a/8*3 |   | spouse: 64
+  Jun 1859 | , Caroline | Kensington | 1a/33 |   | spouse: 0
+  Jun 1859 | , Charlotte | Louth | 7a/1219 |  
+  Jun 1859 | , Edward Trafford | Louth | 7a/1182 |  
+  Jun 1859 | , Jane | Farnham | 2a/102 |  
+  Jun 1859 | , Susannah | Newcastle T | 10b/24 |   | spouse: 1
+  Jun 1859 | , Susannah Isabella | Hastings | 2b/28 |  
+  Jun 1859 | , Thomas Edward | Kensington | 1a/6 |   | spouse: 0
+  Jun 1859 | , William | Docking | 4b/569 |  
+  Sep 1859 | , Harriet | Walsingham | /487 |  
+  Sep 1859 | , Harriett | Walsingham | / |  
+  Sep 1859 | , James | W. London | 1c/161 |   | spouse: 1
+  Sep 1859 | , John | Walsingham | 4b/509 |   | spouse: 0
+  Sep 1859 | , Jonathan | Walsingham | 4b/487 |  
+  Sep 1859 | , Thomas | Cockermouth | 10b/591 |  
+  Sep 1859 | , William Basham | Cosford | 4a/648 |  
+  Dec 1859 | , Albert | Eton | 3a/558 |  
+  Dec 1859 | , Alice | Manchester | 8d/651 |  
+  Dec 1859 | , Edards | West London | 1c/106 |  
+  Dec 1859 | , Eleanor | Hartlepool | 10a/156 |  
+  Dec 1859 | , Eliza | Docking | 4b/909 |  
+  Dec 1859 | , George | Cardiff | 11a/404 |  
+  Dec 1859 | , Harriett | Rotherham | 9c/681 |  
+  Dec 1859 | , John | Bolton | 8c/285 |  
+  Dec 1859 | , John Lively | Buckingham | 3a/812 |  
+  Dec 1859 | , Joseph | Wigan | 8c/79 |  
+  Dec 1859 | , Mary Ann | Gainsbro' | 7a/1285 |   | spouse: 1
+  Dec 1859 | , Phebe | Weardale | 10a/286 |   | spouse: 0
+  Dec 1859 | , Thomas | Wandsworth | 1d/670 |  
+  Mar 1860 | , Elizabeth | Reeth | 9d/731 |  
+  Mar 1860 | , Jane | Newport | 11a/263 |   | spouse: 1
+  Mar 1860 | , John | Thorne | 9c/577 |   | spouse: 0
+  Mar 1860 | , Margaret | St Geo S. | 1d/166a |   | spouse: 1
+  Mar 1860 | , Patrick | Pateley B | 9a/82 |  
+  Mar 1860 | , Robert Charles | London City | 1c/161 |   | spouse: 0
+  Jun 1860 | , Eliza | Whitehaven | 10b/769 |  
+  Jun 1860 | , Emma Jane | Pancras | 1b/51 |  
+  Jun 1860 | , George | Bedminster | 5c/1356 |  
+  Jun 1860 | , Jane Sophia | Bath | 5c/1280 |  
+  Jun 1860 | , Mary Ann | Bury St. E. | 4a/753 |   | spouse: 1
+  Sep 1860 | , Cordelia | Yarmouth | 4b/5 |   | spouse: 0
+  Sep 1860 | , Elizabeth | Auckland | 10a/203 |  
+  Sep 1860 | , James | Walsingham | 4b/469 |  
+  Sep 1860 | , Jonathan | Darlington | 10a/27 |  
+  Sep 1860 | , Joseph | Weardale | 10a/249 |  
+  Sep 1860 | , Katharine | Buckingham | 3a/649 |  
+  Sep 1860 | , Peter William | Bethnal Gn | 1c/663 |   | spouse: 1
+  Sep 1860 | , Richard | Winslow | 3a/593 |   | spouse: 0
+  Sep 1860 | , Sarah | Manchester | 8d/625 |  
+  Dec 1860 | , Ann | Castle W | 10b/328 |   | spouse: 1
+  Dec 1860 | , Emma | Kensington | 1a/79 |   | spouse: 0
+  Dec 1860 | , James | Bosmere | 4a/1191 |  
+  Dec 1860 | , John William | Louth | 7a/1156 |  
+  Dec 1860 | , Mary Drake | Freebridge L | 4b/951 |   | spouse: 1
+  Mar 1861 | , Ann | Bury | 8c/485 |   | spouse: 0
+  Mar 1861 | , Ann | Castle W | 10B/286 |   | spouse: 1
+  Mar 1861 | , Charles | Newport M | 11a/183 |   | spouse: 0
+  Mar 1861 | , Sarah Ann | Weardale | 10a/210 |  
+  Mar 1861 | , Thomas | Kensington | 1a/124 |  
+  Jun 1861 | EMERSON, Alice | Manchester | 8d/618 |  
+  Jun 1861 | EMERSON, Anne | Cardiff | 11a/323 |  
+  Jun 1861 | EMERSON, Charles | Dunmow | 4a/477 |  
+  Jun 1861 | EMERSON, Eliza Ann | Hartlepool | 10a/182 |  
+  Jun 1861 | EMERSON, George | Weardale | 10a/342 |  
+  Jun 1861 | EMERSON, Hannah Maria | Louth | 7a/1095 |  
+  Jun 1861 | EMERSON, John | Hartlepool | 10a/182 |  
+  Jun 1861 | EMERSON, Nicholas | Weardale | 10a/343 |  
+  Jun 1861 | EMERSON, Susanna | Gainsbro | 7a/1313 |   | spouse: 1
+  Jun 1861 | EMERSON, Thomas | Louth | 7a/1035 |   | spouse: 0
+  Jun 1861 | EMERSON, William Bacon | Wayland | 4b/437 |  
+  Sep 1861 | , Daniel | Huddersfield | 9a/455 |  
+  Sep 1861 | , Esther | Weardale | 10a/274 |  
+  Sep 1861 | , George | Gateshead | 10a/663 |  
+  Sep 1861 | , Henry John | Rochford | 4a/233 |  
+  Sep 1861 | , John | Manchester | 8d/626 |  
+  Sep 1861 | , Martha | Leighton B. | 3b/575 |   | spouse: 1
+  Sep 1861 | , Mary | Hexham | 10b/327 |   | spouse: 0
+  Sep 1861 | , William | Hexham | 10b/333 |  
+  Dec 1861 | Emerson, Charlotte | Freebridge L | 4b/980 |   | spouse: 1
+  Dec 1861 | Emerson, Hannah | Chesterton | 3b/1023 |   | spouse: 0
+  Dec 1861 | Emerson, Rebecca | Gainsbro | 7a/1282 |   | spouse: 1
+  Dec 1861 | Emerson, Sarah Ann | Easington | 10a/453 |   | spouse: 0
+  Dec 1861 | Emerson, William Andrew | Horncastle | 7a/1001 |  
+  Mar 1862 | , David | Newport P. | 3a/551 |   | spouse: 1
+  Mar 1862 | , Elizabeth Sarah | Shoreditch | 1c/261 |   | spouse: 0
+  Mar 1862 | , Frederick | Worcester | 6c/289 |  
+  Jun 1862 | , Ann Elizabeth | Sheffield | 9c/375 |  
+  Jun 1862 | , Charles Graves | St Olave | 1d/40 |   | spouse: 1
+  Jun 1862 | , Charles James | St Olave | 1d/ |  
+  Jun 1862 | , Eliza | Gainsbro | 7a/1375 |  
+  Jun 1862 | , Elizabeth | Oldham | 8d/808 |   | spouse: 0
+  Jun 1862 | , James | Pancras | 1b/115 |  
+  Jun 1862 | , John | Chesterton | 3b/758 |  
+  Jun 1862 | , John | Sunderland | 10a/593 |  
+  Jun 1862 | , Joseph | Pancras | 1b/114 |  
+  Jun 1862 | , Robert | Rotherhithe | 1d/779 |   | spouse: 1
+  Sep 1862 | EMERSON, Joseph Harrison | Liverpool | 8b/475 |  
+  Sep 1862 | EMERSON, Samuel | St Martin | 1a/691 |  
+  Sep 1862 | EMERSON, William | St Martin | 1a/687 |  
+  Dec 1862 | Emerson, Edward | Louth | 7a/1158 |   | spouse: 0
+  Dec 1862 | Emerson, Edward Morris | Freebridge L | 4b/917 |   | spouse: 1
+  Dec 1862 | Emerson, Elizabeth | Whitehaven | 10b/814 |   | spouse: 0
+  Dec 1862 | Emerson, George | Louth | 7a/1109 |  
+  Dec 1862 | Emerson, Harriet | Chesterton | 3b/1039 |  
+  Dec 1862 | Emerson, Harriet | Gainsbro | 7a/1319 |   | spouse: 1
+  Dec 1862 | Emerson, Jane | Helmsley | 9d/782 |   | spouse: 0
+  Dec 1862 | Emerson, John | Newcastle T | 10b/23 |   | spouse: 1
+  Dec 1862 | Emerson, Margaret | Durham | 10a/350 |   | spouse: 32
+  Dec 1862 | Emerson, Mary | Macclesfield | 8a/130 |   | spouse: 0
+  Dec 1862 | Emerson, Stephen | Louth | 7a/1124 |  
+  Dec 1862 | Emerson, William Thomas Yarwood | Lewisham | 1d/1011 |  
+  Mar 1863 | , Charles | Thorne | 9c/613 |  
+  Mar 1863 | , Harriet | Reeth | 9D/691 |  
+  Mar 1863 | , John | Pershore | 6c/405 |  
+  Mar 1863 | , Mary Lucy | Cardiff | 11a/263 |  
+  Mar 1863 | , Susan | Hexham | 10B/355 |  
+  Mar 1863 | EMERSON, Susanna Hester | Lambeth | 1D/402 |  
+  Mar 1863 | EMERSON, Thomas Ollen | Ipswich | 4A/715 |  
+  Mar 1863 | Emerson, Thomas Olley | Ipswich | 4a/ |  
+  Jun 1863 | , Ernest Sugden | Lambeth | 1d/606 |  
+  Jun 1863 | , Joseph | Gateshead | 10a/736 |  
+  Jun 1863 | , Joseph Augustus | Glanford B | 7a/1303 |   | spouse: 1
+  Jun 1863 | , Richard | Kensington | 1a/11 |   | spouse: 0
+  Jun 1863 | , Richard | Manchester | 8d/609 |  
+  Jun 1863 | , Thomas | Thorne | 9c/684 |  
+  Jun 1863 | , Thomas | Lincoln | 7a/842 |  
+  Sep 1863 | , Ann Eliza | Norwich | 4b/259 |  
+  Sep 1863 | , Charlotte | Lambeth | 1d/571 |  
+  Sep 1863 | , Frank | Pershore | 6c/449 |  
+  Sep 1863 | , Joseph | E London | 1c/31 |   | spouse: 1
+  Sep 1863 | , Joseph | Weardale | 10a/264 |   | spouse: 0
+  Dec 1863 | , Elizabeth | Tynemouth | 10b/260 |  
+  Dec 1863 | , Hannah | Weardale | 10a/362 |  
+  Dec 1863 | , Harriet | St Martin | 1a/634 |   | spouse: 1
+  Dec 1863 | , Jane Ann | Tynemouth | 10b/262 |   | spouse: 0
+  Dec 1863 | , John | S. Shields | 10a/681 |   | spouse: 1
+  Dec 1863 | , Joseph | Sheffield | 9c/391 |   | spouse: 0
+  Dec 1863 | , William | Chesterton | 3b/1108 |  
+  Mar 1864 | , Jane | Buckingham | 3a/587 |  
+  Jun 1864 | , Ann | Radford | 7b/220 |  
+  Jun 1864 | , Charles Henry | Tunbridge | 2a/733 |   | spouse: 1
+  Jun 1864 | , Elizabeth | Weardale | 10a/387 |   | spouse: 0
+  Jun 1864 | , Emma | Portsea | 2b/679 |   | spouse: 1
+  Jun 1864 | , John | Hexham | 10b/369 |   | spouse: 0
+  Jun 1864 | , Martha | Weardale | 10a/362 |  
+  Jun 1864 | , Mary Ann | Louth | 7a/1110 |  
+  Jun 1864 | , Stephen | Manchester | 8d/584 |  
+  Jun 1864 | , William | Burton | 6b/459 |   | spouse: 1
+  Jun 1864 | , William | Cosford | 4a/644 |   | spouse: 0
+  Sep 1864 | EMERSON, Ellen Harriet | W Ham | /29 |   | spouse: 1
+  Sep 1864 | EMERSON, Ellen Harriet | W Ham | /72 |  
+  Sep 1864 | EMERSON, Jane | Chelsea | 1a/350 |   | spouse: 0
+  Sep 1864 | EMERSON, John | Manchester | 8d/625 |  
+  Sep 1864 | EMERSON, Joseph | Gateshead | 10a/725 |  
+  Sep 1864 | EMERSON, Matthew Sallitt | Norwich | 4b/221 |  
+  Sep 1864 | EMERSON, Robert | Kensington | 1a/24 |  
+  Sep 1864 | EMERSON, William | Louth | 7a/982 |  
+  Dec 1864 | Emerson, Ann | Newport P | 3a/795 |   | spouse: 33
+  Dec 1864 | Emerson, Charlotte | Ipswich | 4a/1323 |   | spouse: 0
+  Dec 1864 | Emerson, Hannah | Clerkenwell | 1b/905 |  
+  Dec 1864 | Emerson, Jacob | St Geo Han Sq | 1a/516 |   | spouse: 1
+  Dec 1864 | Emerson, Job | Weardale | 10a/357 |   | spouse: 0
+  Dec 1864 | Emerson, John Joseph | Mile End | 1c/1131 |   | spouse: 1
+  Dec 1864 | Emerson, Louise Juliette | Gainsbro | 7a/1301 |  
+  Dec 1864 | Emerson, Richard | Gt Boughton | 8a/478 |  
+  Dec 1864 | Emerson, Robert | Walsingham | 4b/866 |   | spouse: 0
+  Dec 1864 | Emerson, Thomas | Weardale | 10a/378 |  
+  Mar 1865 | , Emma | Bethnal Green | 1c/447 |  
+  Jun 1865 | , Ambrose | Richmond S | 2a/383 |   | spouse: 1
+  Jun 1865 | , Ann | Louth | 7a/1184 |   | spouse: 0
+  Jun 1865 | , Annie | Scarbro | 9d/507 |   | spouse: 1
+  Jun 1865 | , Fanny | St Saviour | 1d/28 |  
+  Jun 1865 | , Frederic William | Barnstaple | 5b/849 |   | spouse: 0
+  Jun 1865 | , George | Edmonton | 3a/191 |  
+  Jun 1865 | , Harriett | Blything | 4a/1028 |  
+  Jun 1865 | , William | Downham | 4b/647 |  
+  Sep 1865 | , Amos | Bury | 8c/504 |  
+  Sep 1865 | , Eliza Ann | Hull | 9d/383 |  
+  Sep 1865 | , Isabella Mary | Bethnal Gn | 1c/811 |   | spouse: 1
+  Sep 1865 | , Jane | Marylebone | 1a/988 |   | spouse: 0
+  Sep 1865 | , Jane | Weardale | 10a/345 |  
+  Sep 1865 | , Jonathan | Newcastle T | 10b/221 |   | spouse: 1
+  Sep 1865 | , William | Worcester | 6c/393 |   | spouse: 0
+  Dec 1865 | , Anna | Yarmouth | 4b/58 |  
+  Dec 1865 | , Anne | Yarmouth | 4b/ |  
+  Dec 1865 | , Caroline Margaret Eliza | Clerkenwell | 1b/1068 |  
+  Dec 1865 | , Charles | Weardale | 10a/396 |  
+  Dec 1865 | , Daniel | Tynemouth | 10b/293 |  
+  Dec 1865 | , Elizabeth | Blything | 4a/1497 |  
+  Dec 1865 | , Frederick | Islington | 1b/486 |  
+  Dec 1865 | , George | Sheffield | 9c/405 |  
+  Dec 1865 | , George | Sheffield | 9c/406 |  
+  Dec 1865 | , Mary | Cockermouth | 10b/835 |  
+  Dec 1865 | , Robert | Bridlington | 9d/619 |  
+  Dec 1865 | , Stephen Samuel | Stepney | 1c/1144 |  
