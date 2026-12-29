@@ -1,0 +1,4622 @@
+[
+  {
+    "personId": "evan_owen_1650",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Peterston-super-Montem, Glamorgan, Wales",
+    "town": "Peterston-super-Montem",
+    "source": "places: Peterston-super-Montem, Glamorgan, Wales"
+  },
+  {
+    "personId": "evan_owen_1650",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1696,
+    "type": "residence",
+    "placeText": "He lived at Peterston-super-Montem in Glamorgan, and his 1696 will shows that he held leases of land in the neighbouring parishes of Llanharan and Llantrisant (Llantrithyd), so he ",
+    "town": "Peterston-super-Montem",
+    "source": "He lived at Peterston-super-Montem in Glamorgan, and his 1696 will shows that he held leases of land in the neighbouring parishes of Llanharan and Llantrisant (Llantrithyd), so he was a landholder living off leased farmland."
+  },
+  {
+    "personId": "evan_owen_1650",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1696,
+    "type": "residence",
+    "placeText": "He lived at Peterston-super-Montem in Glamorgan, and his 1696 will shows that he held leases of land in the neighbouring parishes of Llanharan and Llantrisant (Llantrithyd), so he ",
+    "town": "Llantrisant",
+    "source": "He lived at Peterston-super-Montem in Glamorgan, and his 1696 will shows that he held leases of land in the neighbouring parishes of Llanharan and Llantrisant (Llantrithyd), so he was a landholder living off leased farmland."
+  },
+  {
+    "personId": "evan_owen_1650",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1696,
+    "type": "residence",
+    "placeText": "He lived at Peterston-super-Montem in Glamorgan, and his 1696 will shows that he held leases of land in the neighbouring parishes of Llanharan and Llantrisant (Llantrithyd), so he ",
+    "town": "Llanharan",
+    "source": "He lived at Peterston-super-Montem in Glamorgan, and his 1696 will shows that he held leases of land in the neighbouring parishes of Llanharan and Llantrisant (Llantrithyd), so he was a landholder living off leased farmland."
+  },
+  {
+    "personId": "thomas_david",
+    "name": "Thomas David",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llangynwyd, Glamorgan, Wales",
+    "town": "Llangynwyd",
+    "source": "places: Llangynwyd, Glamorgan, Wales"
+  },
+  {
+    "personId": "joanna_jenkin",
+    "name": "Joanna Jenkin",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llangynwyd, Glamorgan, Wales",
+    "town": "Llangynwyd",
+    "source": "places: Llangynwyd, Glamorgan, Wales"
+  },
+  {
+    "personId": "joanna_jenkin",
+    "name": "Joanna Jenkin",
+    "side": "williams",
+    "year": 1691,
+    "type": "baptism",
+    "placeText": "at St Cynwyd's, Llangynwyd, on 14 April 1691 and who married Evan Owen there in 1715.",
+    "town": "Llangynwyd",
+    "source": "She was the mother of Margaret David, who was baptised at St Cynwyd's, Llangynwyd, on 14 April 1691 and who married Evan Owen there in 1715."
+  },
+  {
+    "personId": "william_laurence_1660",
+    "name": "William Laurence",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Machen, Monmouthshire, Wales",
+    "town": "Machen",
+    "source": "places: Machen, Monmouthshire, Wales"
+  },
+  {
+    "personId": "evan_owen_1685",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Peterston-super-Montem & Llanharan, Glamorgan",
+    "town": "Peterston-super-Montem",
+    "source": "places: Peterston-super-Montem & Llanharan, Glamorgan"
+  },
+  {
+    "personId": "evan_owen_1685",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Peterston-super-Montem & Llanharan, Glamorgan",
+    "town": "Llanharan",
+    "source": "places: Peterston-super-Montem & Llanharan, Glamorgan"
+  },
+  {
+    "personId": "evan_owen_1685",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1685,
+    "type": "birth",
+    "placeText": "Evan Owen was born about 1685 at Peterston-super-Montem, Glamorgan, the eldest son of Evan Owen and Gwenllian Griffith.",
+    "town": "Peterston-super-Montem",
+    "source": "Evan Owen was born about 1685 at Peterston-super-Montem, Glamorgan, the eldest son of Evan Owen and Gwenllian Griffith."
+  },
+  {
+    "personId": "evan_owen_1685",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1715,
+    "type": "marriage",
+    "placeText": "Llangynwyd, Glamorgan.",
+    "town": "Llangynwyd",
+    "source": "In 1715 he married Margaret David at Llangynwyd, Glamorgan."
+  },
+  {
+    "personId": "margaret_david",
+    "name": "Margaret David",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llangynwyd, Glamorgan, Wales",
+    "town": "Llangynwyd",
+    "source": "places: Llangynwyd, Glamorgan, Wales"
+  },
+  {
+    "personId": "margaret_david",
+    "name": "Margaret David",
+    "side": "williams",
+    "year": 1691,
+    "type": "baptism",
+    "placeText": "on 14 April 1691 at St Cynwyd's, Llangynwyd, Glamorgan, the daughter of Thomas David and",
+    "town": "Llangynwyd",
+    "source": "Margaret David was baptised on 14 April 1691 at St Cynwyd's, Llangynwyd, Glamorgan, the daughter of Thomas David and Joanna Jenkin."
+  },
+  {
+    "personId": "margaret_david",
+    "name": "Margaret David",
+    "side": "williams",
+    "year": 1715,
+    "type": "marriage",
+    "placeText": "Llangynwyd.",
+    "town": "Llangynwyd",
+    "source": "In 1715 she married Evan Owen of Peterston-super-Montem at Llangynwyd."
+  },
+  {
+    "personId": "william_laurence_1695",
+    "name": "William Laurence",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Machen, Monmouthshire / Llandaff, Glamorgan",
+    "town": "Llandaff",
+    "source": "places: Machen, Monmouthshire / Llandaff, Glamorgan"
+  },
+  {
+    "personId": "william_laurence_1695",
+    "name": "William Laurence",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Machen, Monmouthshire / Llandaff, Glamorgan",
+    "town": "Machen",
+    "source": "places: Machen, Monmouthshire / Llandaff, Glamorgan"
+  },
+  {
+    "personId": "william_laurence_1695",
+    "name": "William Laurence",
+    "side": "williams",
+    "year": 1726,
+    "type": "baptism",
+    "placeText": "at Llandaff Cathedral on 15 May 1726.",
+    "town": "Llandaff",
+    "source": "He was married to Cecil(e), and their daughter Dorothy was baptised at Llandaff Cathedral on 15 May 1726."
+  },
+  {
+    "personId": "william_laurence_1695",
+    "name": "William Laurence",
+    "side": "williams",
+    "year": 1726,
+    "type": "marriage",
+    "placeText": "Llandaff Cathedral on 15 May 1726.",
+    "town": "Llandaff",
+    "source": "He was married to Cecil(e), and their daughter Dorothy was baptised at Llandaff Cathedral on 15 May 1726."
+  },
+  {
+    "personId": "william_laurence_1695",
+    "name": "William Laurence",
+    "side": "williams",
+    "year": 1750,
+    "type": "marriage",
+    "placeText": "Llandaff in 1750, and through her William is a 7\u00d7 great-grandfather of Cecily and Sarah.",
+    "town": "Llandaff",
+    "source": "Dorothy married Evan Owen at Llandaff in 1750, and through her William is a 7\u00d7 great-grandfather of Cecily and Sarah."
+  },
+  {
+    "personId": "cecile_laurence",
+    "name": "Cecil(e) [Laurence]",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llandaff, Glamorgan, Wales",
+    "town": "Llandaff",
+    "source": "places: Llandaff, Glamorgan, Wales"
+  },
+  {
+    "personId": "cecile_laurence",
+    "name": "Cecil(e) [Laurence]",
+    "side": "williams",
+    "year": 1726,
+    "type": "baptism",
+    "placeText": "at Llandaff Cathedral on 15 May 1726.",
+    "town": "Llandaff",
+    "source": "Cecil(e) was the wife of William Laurence of Machen and Llandaff, and the mother of Dorothy Laurence, who was baptised at Llandaff Cathedral on 15 May 1726."
+  },
+  {
+    "personId": "evan_owen_1720",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llanharan & Llandaff, Glamorgan, Wales",
+    "town": "Llanharan",
+    "source": "places: Llanharan & Llandaff, Glamorgan, Wales"
+  },
+  {
+    "personId": "evan_owen_1720",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llanharan & Llandaff, Glamorgan, Wales",
+    "town": "Llandaff",
+    "source": "places: Llanharan & Llandaff, Glamorgan, Wales"
+  },
+  {
+    "personId": "evan_owen_1720",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1720,
+    "type": "baptism",
+    "placeText": "on 23 October 1720 at St Julius and St Aaron, Llanharan, Glamorgan, the son of Evan Owen",
+    "town": "Llanharan",
+    "source": "Evan Owen was baptised on 23 October 1720 at St Julius and St Aaron, Llanharan, Glamorgan, the son of Evan Owen and Margaret David."
+  },
+  {
+    "personId": "evan_owen_1720",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1750,
+    "type": "marriage",
+    "placeText": "Llandaff on 4 September 1750.",
+    "town": "Llandaff",
+    "source": "He married Dorothy Laurence at Llandaff on 4 September 1750."
+  },
+  {
+    "personId": "evan_owen_1720",
+    "name": "Evan Owen",
+    "side": "williams",
+    "year": 1757,
+    "type": "burial",
+    "placeText": "at Llandaff in April 1757 (WikiTree gives both 11 and 17 April).",
+    "town": "Llandaff",
+    "source": "Evan died young, in his thirties, and was buried at Llandaff in April 1757 (WikiTree gives both 11 and 17 April)."
+  },
+  {
+    "personId": "dorothy_laurence",
+    "name": "Dorothy Laurence",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llandaff, Glamorgan, Wales",
+    "town": "Llandaff",
+    "source": "places: Llandaff, Glamorgan, Wales"
+  },
+  {
+    "personId": "dorothy_laurence",
+    "name": "Dorothy Laurence",
+    "side": "williams",
+    "year": 1726,
+    "type": "baptism",
+    "placeText": "on 15 May 1726 at Llandaff Cathedral, the daughter of William Laurence and Cecil(e).",
+    "town": "Llandaff",
+    "source": "Dorothy Laurence was baptised on 15 May 1726 at Llandaff Cathedral, the daughter of William Laurence and Cecil(e)."
+  },
+  {
+    "personId": "dorothy_laurence",
+    "name": "Dorothy Laurence",
+    "side": "williams",
+    "year": 1750,
+    "type": "marriage",
+    "placeText": "Llandaff on 4 September 1750, and they had two children, Evan (1751) and Cecile, later called Celia (1753).",
+    "town": "Llandaff",
+    "source": "She married Evan Owen at Llandaff on 4 September 1750, and they had two children, Evan (1751) and Cecile, later called Celia (1753)."
+  },
+  {
+    "personId": "dorothy_laurence",
+    "name": "Dorothy Laurence",
+    "side": "williams",
+    "year": 1771,
+    "type": "burial",
+    "placeText": "at Llandaff on 18 February 1771, when Celia was 18.",
+    "town": "Llandaff",
+    "source": "Dorothy was buried at Llandaff on 18 February 1771, when Celia was 18."
+  },
+  {
+    "personId": "samuel_hawker",
+    "name": "Samuel Hawker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Chaffcombe & Broadway, Somerset",
+    "town": "Chaffcombe",
+    "source": "places: Chaffcombe & Broadway, Somerset"
+  },
+  {
+    "personId": "samuel_hawker",
+    "name": "Samuel Hawker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Chaffcombe & Broadway, Somerset",
+    "town": "Broadway",
+    "source": "places: Chaffcombe & Broadway, Somerset"
+  },
+  {
+    "personId": "samuel_hawker",
+    "name": "Samuel Hawker",
+    "side": "williams",
+    "year": 1746,
+    "type": "marriage",
+    "placeText": "Broadway, Somerset, on 3 April 1746.",
+    "town": "Broadway",
+    "source": "Samuel Hawker married Sarah Carter at Broadway, Somerset, on 3 April 1746."
+  },
+  {
+    "personId": "sarah_carter",
+    "name": "Sarah Carter",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Chaffcombe & Broadway, Somerset",
+    "town": "Chaffcombe",
+    "source": "places: Chaffcombe & Broadway, Somerset"
+  },
+  {
+    "personId": "sarah_carter",
+    "name": "Sarah Carter",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Chaffcombe & Broadway, Somerset",
+    "town": "Broadway",
+    "source": "places: Chaffcombe & Broadway, Somerset"
+  },
+  {
+    "personId": "sarah_carter",
+    "name": "Sarah Carter",
+    "side": "williams",
+    "year": 1746,
+    "type": "marriage",
+    "placeText": "Broadway, Somerset, on 3 April 1746, both of them 'of Chaffcombe'.",
+    "town": "Chaffcombe",
+    "source": "Sarah Carter married Samuel Hawker at Broadway, Somerset, on 3 April 1746, both of them 'of Chaffcombe'."
+  },
+  {
+    "personId": "sarah_carter",
+    "name": "Sarah Carter",
+    "side": "williams",
+    "year": 1746,
+    "type": "marriage",
+    "placeText": "Broadway, Somerset, on 3 April 1746, both of them 'of Chaffcombe'.",
+    "town": "Broadway",
+    "source": "Sarah Carter married Samuel Hawker at Broadway, Somerset, on 3 April 1746, both of them 'of Chaffcombe'."
+  },
+  {
+    "personId": "evan_owen_1751",
+    "name": "Evan Owen of Sherborne",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llandaff, Wales",
+    "town": "Llandaff",
+    "source": "places: Llandaff, Wales \u2192 Sherborne, Dorset"
+  },
+  {
+    "personId": "evan_owen_1751",
+    "name": "Evan Owen of Sherborne",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sherborne, Dorset",
+    "town": "Sherborne",
+    "source": "places: Llandaff, Wales \u2192 Sherborne, Dorset"
+  },
+  {
+    "personId": "evan_owen_1751",
+    "name": "Evan Owen of Sherborne",
+    "side": "williams",
+    "year": 1751,
+    "type": "baptism",
+    "placeText": "at Llandaff, Glamorgan, on 10 July 1751, the elder child of Evan Owen and Dorothy Laurenc",
+    "town": "Llandaff",
+    "source": "Evan Owen was baptised at Llandaff, Glamorgan, on 10 July 1751, the elder child of Evan Owen and Dorothy Laurence."
+  },
+  {
+    "personId": "evan_owen_1751",
+    "name": "Evan Owen of Sherborne",
+    "side": "williams",
+    "year": 1788,
+    "type": "marriage",
+    "placeText": "Sherborne on 5 May 1788, and after her death he married Mary Thorne, also by licence, on 14 July 1795.",
+    "town": "Sherborne",
+    "source": "He married Ann Gerard by licence at Sherborne on 5 May 1788, and after her death he married Mary Thorne, also by licence, on 14 July 1795."
+  },
+  {
+    "personId": "celia_owen",
+    "name": "Cecile / Celia Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llandaff, Wales",
+    "town": "Llandaff",
+    "source": "places: Llandaff, Wales \u2192 London \u2192 Sherborne, Dorset"
+  },
+  {
+    "personId": "celia_owen",
+    "name": "Cecile / Celia Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: Llandaff, Wales \u2192 London \u2192 Sherborne, Dorset"
+  },
+  {
+    "personId": "celia_owen",
+    "name": "Cecile / Celia Owen",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sherborne, Dorset",
+    "town": "Sherborne",
+    "source": "places: Llandaff, Wales \u2192 London \u2192 Sherborne, Dorset"
+  },
+  {
+    "personId": "celia_owen",
+    "name": "Cecile / Celia Owen",
+    "side": "williams",
+    "year": 1753,
+    "type": "baptism",
+    "placeText": "at Llandaff on 16 October 1753, the younger child of Evan Owen and Dorothy Laurence.",
+    "town": "Llandaff",
+    "source": "Cecile Owen, usually called Celia, was baptised at Llandaff on 16 October 1753, the younger child of Evan Owen and Dorothy Laurence."
+  },
+  {
+    "personId": "celia_owen",
+    "name": "Cecile / Celia Owen",
+    "side": "williams",
+    "year": 1785,
+    "type": "marriage",
+    "placeText": "St Andrew Undershaft in the City of London.",
+    "town": "London",
+    "source": "In 1785 she married Joseph Hacker at St Andrew Undershaft in the City of London."
+  },
+  {
+    "personId": "celia_owen",
+    "name": "Cecile / Celia Owen",
+    "side": "williams",
+    "year": 1829,
+    "type": "burial",
+    "placeText": "close to her brother at Castleton, near Sherborne, on 17 December 1829.",
+    "town": "Castleton",
+    "source": "Celia was buried close to her brother at Castleton, near Sherborne, on 17 December 1829."
+  },
+  {
+    "personId": "joseph_hacker",
+    "name": "Joseph Hacker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London (possibly b. Dowlish Wake, Somerset)"
+  },
+  {
+    "personId": "joseph_hacker",
+    "name": "Joseph Hacker",
+    "side": "williams",
+    "year": 1785,
+    "type": "marriage",
+    "placeText": "St Andrew Undershaft in the City of London.",
+    "town": "London",
+    "source": "Joseph Hacker married Celia Owen in 1785 at St Andrew Undershaft in the City of London."
+  },
+  {
+    "personId": "david_williams_g7",
+    "name": "David Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llangattock, South Wales",
+    "town": "Llangattock",
+    "source": "places: Llangattock, South Wales"
+  },
+  {
+    "personId": "david_williams_g7",
+    "name": "David Williams",
+    "side": "williams",
+    "year": 1817,
+    "type": "marriage",
+    "placeText": "Llangattock on 17 August 1817, and a nearby note mentions a solicitor, John Lewis of Llangattock, in 1821.",
+    "town": "Llangattock",
+    "source": "A margin note on the chart records that 'Evans = David' were married at Llangattock on 17 August 1817, and a nearby note mentions a solicitor, John Lewis of Llangattock, in 1821."
+  },
+  {
+    "personId": "evans_g7",
+    "name": "[?] Evans",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Llangattock, South Wales",
+    "town": "Llangattock",
+    "source": "places: Llangattock, South Wales"
+  },
+  {
+    "personId": "evans_g7",
+    "name": "[?] Evans",
+    "side": "williams",
+    "year": 1817,
+    "type": "marriage",
+    "placeText": "Llangattock on 17 August 1817.",
+    "town": "Llangattock",
+    "source": "This woman is known only by her surname, Evans, from a margin note on Chart 1 recording that 'Evans = David' were married at Llangattock on 17 August 1817."
+  },
+  {
+    "personId": "william_williams_g7",
+    "name": "William Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Cardiff, Glamorgan, Wales",
+    "town": "Cardiff",
+    "source": "places: Cardiff, Glamorgan, Wales"
+  },
+  {
+    "personId": "william_williams_g7",
+    "name": "William Williams",
+    "side": "williams",
+    "year": 1820,
+    "type": "death",
+    "placeText": "Cardiff 16.7.1820'.",
+    "town": "Cardiff",
+    "source": "William Williams is drawn on the top row of Chart 1 among the siblings of John Williams (alive 1819, dead 1820), with the note 'died Cardiff 16.7.1820'."
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sherborne, Dorset",
+    "town": "Sherborne",
+    "source": "places: Wales (per Chart 1) \u2192 Sherborne, Dorset \u2192 George Street, Luton, Bedfordshire"
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "George Street, Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Wales (per Chart 1) \u2192 Sherborne, Dorset \u2192 George Street, Luton, Bedfordshire"
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1821,
+    "type": "marriage",
+    "placeText": "Sherborne, Dorset, where Caroline lived with her mother and her uncle, the builder Evan Owen.",
+    "town": "Sherborne",
+    "source": "He married Caroline Hacker on 23 April 1821 at Sherborne, Dorset, where Caroline lived with her mother and her uncle, the builder Evan Owen."
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1831,
+    "type": "residence",
+    "placeText": "1831: Overseer in Luton, when the population was 5,700 and a penny poor rate produced less than \u00a3200 (Beds and Herts Pictorial, 19 May 1931).",
+    "town": "Luton",
+    "source": "1831: Overseer in Luton, when the population was 5,700 and a penny poor rate produced less than \u00a3200 (Beds and Herts Pictorial, 19 May 1931)."
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "In the 1841 census he and Caroline lived on the eastern side of George Street with eight of their children.",
+    "town": "Luton",
+    "source": "In the 1841 census he and Caroline lived on the eastern side of George Street with eight of their children."
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1843,
+    "type": "residence",
+    "placeText": "1843: Mentioned in the Morning Post of 4 April 1843 as John Williams, Luton builder and owner of brick-fields on London Road.",
+    "town": "Luton",
+    "source": "1843: Mentioned in the Morning Post of 4 April 1843 as John Williams, Luton builder and owner of brick-fields on London Road."
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1850,
+    "type": "death",
+    "placeText": "at Luton after a few days' illness,",
+    "town": "Luton",
+    "source": "16 February 1850: Died at Luton after a few days' illness, described as late of Tut Hill Farm, Caundle Marsh, Dorset, aged 64 (Sherborne Mercury, 26 February 1850); recorded birth date would make him 59. Buried at St Mary's, Luton, on 23 February 1850."
+  },
+  {
+    "personId": "john_williams_1790",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1850,
+    "type": "burial",
+    "placeText": "at St Mary's, Luton, on 23 February 1850.",
+    "town": "Luton",
+    "source": "16 February 1850: Died at Luton after a few days' illness, described as late of Tut Hill Farm, Caundle Marsh, Dorset, aged 64 (Sherborne Mercury, 26 February 1850); recorded birth date would make him 59. Buried at St Mary's, Luton, on 23 February 1850."
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Covent Garden, London",
+    "town": "London",
+    "source": "places: Covent Garden, London \u2192 Sherborne, Dorset \u2192 Luton \u2192 St Albans (d. 1869)"
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sherborne, Dorset",
+    "town": "Sherborne",
+    "source": "places: Covent Garden, London \u2192 Sherborne, Dorset \u2192 Luton \u2192 St Albans (d. 1869)"
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Covent Garden, London \u2192 Sherborne, Dorset \u2192 Luton \u2192 St Albans (d. 1869)"
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "St Albans",
+    "town": "St Albans",
+    "source": "places: Covent Garden, London \u2192 Sherborne, Dorset \u2192 Luton \u2192 St Albans (d. 1869)"
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": 1794,
+    "type": "baptism",
+    "placeText": "on 17 September 1794 at St Paul, Covent Garden, London, the daughter of Joseph Hacker, a",
+    "town": "London",
+    "source": "Caroline Hacker was born on 27 July 1794 and baptised on 17 September 1794 at St Paul, Covent Garden, London, the daughter of Joseph Hacker, a licensed victualler, and Celia (Owen) Hacker of Llandaff."
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": 1821,
+    "type": "marriage",
+    "placeText": "Sherborne on 23 April 1821, with her uncle Evan and her sister Sarah as witnesses.",
+    "town": "Sherborne",
+    "source": "She married John Williams at Sherborne on 23 April 1821, with her uncle Evan and her sister Sarah as witnesses."
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": 1850,
+    "type": "residence",
+    "placeText": "After John's death in 1850, Caroline lived on North Street, Luton, and in the 1851 census she headed a household that included her unmarried son Evan and daughters Caroline and Cec",
+    "town": "Luton",
+    "source": "After John's death in 1850, Caroline lived on North Street, Luton, and in the 1851 census she headed a household that included her unmarried son Evan and daughters Caroline and Cecilia."
+  },
+  {
+    "personId": "caroline_hacker",
+    "name": "Caroline Hacker",
+    "side": "williams",
+    "year": 1869,
+    "type": "death",
+    "placeText": "at St Albans,",
+    "town": "St Albans",
+    "source": "1 July 1869: Died at St Albans, described as the widow of John Williams of Luton, aged 75 (Northampton Mercury and Bucks Herald, 10 July 1869); her recorded birth date would make her 74."
+  },
+  {
+    "personId": "james_waters",
+    "name": "James Waters",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Caddington, Herts/Beds & Paddington Green",
+    "town": "Paddington",
+    "source": "places: Caddington, Herts/Beds & Paddington Green"
+  },
+  {
+    "personId": "james_waters",
+    "name": "James Waters",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Caddington, Herts/Beds & Paddington Green",
+    "town": "Caddington",
+    "source": "places: Caddington, Herts/Beds & Paddington Green"
+  },
+  {
+    "personId": "james_waters",
+    "name": "James Waters",
+    "side": "williams",
+    "year": 1865,
+    "type": "death",
+    "placeText": "in the Luton registration district in the first quarter of 1865",
+    "town": "Luton",
+    "source": "A James Waters died in the Luton registration district in the first quarter of 1865 (GRO 3b/288), which is probably him, though this has not been confirmed."
+  },
+  {
+    "personId": "rev_thomas_williams",
+    "name": "Rev. Thomas Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Preston Candover, Hampshire",
+    "town": "Preston Candover",
+    "source": "places: Preston Candover, Hampshire"
+  },
+  {
+    "personId": "rev_thomas_williams",
+    "name": "Rev. Thomas Williams",
+    "side": "williams",
+    "year": 1820,
+    "type": "death",
+    "placeText": "at Cardiff in 1820), who is shown as his father.",
+    "town": "Cardiff",
+    "source": "Thomas Williams is drawn on the right-hand branch of Chart 1, on the row below William Williams (died at Cardiff in 1820), who is shown as his father."
+  },
+  {
+    "personId": "rev_thomas_williams",
+    "name": "Rev. Thomas Williams",
+    "side": "williams",
+    "year": 1829,
+    "type": "death",
+    "placeText": "as curate of Preston Candover, Hampshire,",
+    "town": "Preston Candover",
+    "source": "7 August 1829: Died as curate of Preston Candover, Hampshire, according to the Salisbury and Winchester Journal of 24 August 1829."
+  },
+  {
+    "personId": "jane_williams_edwards",
+    "name": "Jane Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Brecon, Brecknockshire (Camden Road)",
+    "town": "Brecon",
+    "source": "places: Llangathen (or Llanarthne), Carmarthenshire \u2192 Brecon, Brecknockshire (Camden Road)"
+  },
+  {
+    "personId": "jane_williams_edwards",
+    "name": "Jane Williams",
+    "side": "williams",
+    "year": 1850,
+    "type": "marriage",
+    "placeText": "Brechfa Church, Carmarthenshire, by the Rev. Joshua Davies, Rector",
+    "town": "Brechfa",
+    "source": "10 December 1850: Married Robert Edwards at Brechfa Church, Carmarthenshire, by the Rev. Joshua Davies, Rector; both were described as of Brecon (Welshman, 13 December 1850)."
+  },
+  {
+    "personId": "jane_williams_edwards",
+    "name": "Jane Williams",
+    "side": "williams",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "Jane and Robert lived in Brecon, where their daughters Frances (1851) and Edith Jane (25 February 1857) were born.",
+    "town": "Brecon",
+    "source": "Jane and Robert lived in Brecon, where their daughters Frances (1851) and Edith Jane (25 February 1857) were born."
+  },
+  {
+    "personId": "jane_williams_edwards",
+    "name": "Jane Williams",
+    "side": "williams",
+    "year": 1873,
+    "type": "death",
+    "placeText": "at Camden Road, Brecon, aged 53,",
+    "town": "Brecon",
+    "source": "20 July 1873: Died at Camden Road, Brecon, aged 53, widow of Robert Edwards."
+  },
+  {
+    "personId": "robert_edwards",
+    "name": "Robert Edwards",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Brecon, Brecknockshire, Wales (High Street)",
+    "town": "Brecon",
+    "source": "places: Brecon, Brecknockshire, Wales (High Street)"
+  },
+  {
+    "personId": "robert_edwards",
+    "name": "Robert Edwards",
+    "side": "williams",
+    "year": 1850,
+    "type": "marriage",
+    "placeText": "Brechfa Church, Carmarthenshire, by the Rev. Joshua Davies, Rector",
+    "town": "Brechfa",
+    "source": "10 December 1850: Married Jane Williams at Brechfa Church, Carmarthenshire, by the Rev. Joshua Davies, Rector; both were described as of Brecon (GRO 26/883)."
+  },
+  {
+    "personId": "robert_edwards",
+    "name": "Robert Edwards",
+    "side": "williams",
+    "year": 1864,
+    "type": "death",
+    "placeText": "in the morning, aged 46; partner in Price and Edwards, drapers, High Street, Brecon",
+    "town": "Brecon",
+    "source": "14 September 1864: Died in the morning, aged 46; partner in Price and Edwards, drapers, High Street, Brecon (GRO 11b/78)."
+  },
+  {
+    "personId": "robert_edwards",
+    "name": "Robert Edwards",
+    "side": "williams",
+    "year": 1818,
+    "type": "birth",
+    "placeText": "1851: Draper's assistant, 33, born at Llanelly, Brecknockshire (census).",
+    "town": "Llanelly",
+    "source": "1851: Draper's assistant, 33, born at Llanelly, Brecknockshire (census)."
+  },
+  {
+    "personId": "robert_edwards",
+    "name": "Robert Edwards",
+    "side": "williams",
+    "year": 1861,
+    "type": "residence",
+    "placeText": "1861: Draper on High Street, Brecon, with wife Jane and daughters Frances J, Edith J and Emily J.",
+    "town": "Brecon",
+    "source": "1861: Draper on High Street, Brecon, with wife Jane and daughters Frances J, Edith J and Emily J."
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Luton, Bedfordshire \u2192 Harpenden, Hertfordshire (d. Hastings, Sussex)"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Harpenden, Hertfordshire",
+    "town": "Harpenden",
+    "source": "places: Luton, Bedfordshire \u2192 Harpenden, Hertfordshire (d. Hastings, Sussex)"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1886,
+    "type": "death",
+    "placeText": "Hastings, Sussex)",
+    "town": "Hastings",
+    "source": "places: Luton, Bedfordshire \u2192 Harpenden, Hertfordshire (d. Hastings, Sussex)"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1822,
+    "type": "birth",
+    "placeText": "Evan Owen Williams was born on 16 January 1822 in Luton and baptised at St Mary's on 15 February 1822, the eldest son of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Evan Owen Williams was born on 16 January 1822 in Luton and baptised at St Mary's on 15 February 1822, the eldest son of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1822,
+    "type": "baptism",
+    "placeText": "at St Mary's on 15 February 1822, the eldest son of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Evan Owen Williams was born on 16 January 1822 in Luton and baptised at St Mary's on 15 February 1822, the eldest son of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1853,
+    "type": "marriage",
+    "placeText": "St Mary, Paddington Green, London, and their only son, Herbert Owen Williams, was born in 1855.",
+    "town": "Paddington",
+    "source": "On 7 June 1853 he married Emma Waters at St Mary, Paddington Green, London, and their only son, Herbert Owen Williams, was born in 1855."
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1876,
+    "type": "residence",
+    "placeText": "1876: Acting as returning officer at the election of Luton's first Town Council, installed the first Mayor, William Bigg; also Chairman of the Board of Guardians and of the Local B",
+    "town": "Luton",
+    "source": "1876: Acting as returning officer at the election of Luton's first Town Council, installed the first Mayor, William Bigg; also Chairman of the Board of Guardians and of the Local Board of Health, and one of the first borough magistrates."
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1881,
+    "type": "residence",
+    "placeText": "In the 1881 census he was a Justice of the Peace for the Borough of Luton and a builders' merchant, sawmill owner and builder.",
+    "town": "Luton",
+    "source": "In the 1881 census he was a Justice of the Peace for the Borough of Luton and a builders' merchant, sawmill owner and builder."
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Caddington, Hertfordshire",
+    "town": "Caddington",
+    "source": "places: Caddington, Hertfordshire \u2192 Paddington \u2192 Luton"
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Paddington",
+    "town": "Paddington",
+    "source": "places: Caddington, Hertfordshire \u2192 Paddington \u2192 Luton"
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Caddington, Hertfordshire \u2192 Paddington \u2192 Luton"
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": 1853,
+    "type": "marriage",
+    "placeText": "St Mary, Paddington Green.",
+    "town": "Paddington",
+    "source": "She married Evan Owen Williams of Luton on 7 June 1853 at St Mary, Paddington Green."
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": 1890,
+    "type": "death",
+    "placeText": "in Luton, aged 65,",
+    "town": "Luton",
+    "source": "2 May 1890: Died in Luton, aged 65, described as the widow of Evan Owen Williams (Bedfordshire Mercury, 10 May 1890; Daily News, 6 May 1890); probate granted at Northampton on 13 June 1890."
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Hastings, Sussex \u2192 Stedham & Redhill, Surrey"
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Hastings, Sussex",
+    "town": "Hastings",
+    "source": "places: Luton \u2192 Hastings, Sussex \u2192 Stedham & Redhill, Surrey"
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Stedham & Redhill, Surrey",
+    "town": "Redhill",
+    "source": "places: Luton \u2192 Hastings, Sussex \u2192 Stedham & Redhill, Surrey"
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Stedham & Redhill, Surrey",
+    "town": "Stedham",
+    "source": "places: Luton \u2192 Hastings, Sussex \u2192 Stedham & Redhill, Surrey"
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": 1823,
+    "type": "birth",
+    "placeText": "Caroline Williams was born on 29 November 1823 in Luton, the second child and eldest daughter of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Caroline Williams was born on 29 November 1823 in Luton, the second child and eldest daughter of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census she headed a household at St Mary in the Castle, Hastings, where her youngest brother David Lewis, visiting from Queensland, was staying.",
+    "town": "Hastings",
+    "source": "In the 1871 census she headed a household at St Mary in the Castle, Hastings, where her youngest brother David Lewis, visiting from Queensland, was staying."
+  },
+  {
+    "personId": "caroline_williams_1823",
+    "name": "Caroline Williams",
+    "side": "williams",
+    "year": 1914,
+    "type": "death",
+    "placeText": "unmarried at her residence, 'Aplins', Crossland Road, Redhill, Surrey,",
+    "town": "Redhill",
+    "source": "11 January 1914: Died unmarried at her residence, 'Aplins', Crossland Road, Redhill, Surrey, described as the eldest daughter of the late John Williams of Luton; aged 90 according to the Luton Reporter and a Surrey Mirror notice, or 91 according to another Surrey Mirror report; d"
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Houghton Regis, Beds \u2192 Dunstable \u2192 Evesham, Worcs \u2192 North Littleton, Worcestershire (probable)"
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Houghton Regis, Beds",
+    "town": "Houghton Regis",
+    "source": "places: Luton \u2192 Houghton Regis, Beds \u2192 Dunstable \u2192 Evesham, Worcs \u2192 North Littleton, Worcestershire (probable)"
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Dunstable",
+    "town": "Dunstable",
+    "source": "places: Luton \u2192 Houghton Regis, Beds \u2192 Dunstable \u2192 Evesham, Worcs \u2192 North Littleton, Worcestershire (probable)"
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Evesham, Worcs",
+    "town": "Evesham",
+    "source": "places: Luton \u2192 Houghton Regis, Beds \u2192 Dunstable \u2192 Evesham, Worcs \u2192 North Littleton, Worcestershire (probable)"
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1825,
+    "type": "birth",
+    "placeText": "John Williams was born in 1825 in Luton, the second son of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "John Williams was born in 1825 in Luton, the second son of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1825,
+    "type": "baptism",
+    "placeText": "at St Mary's, Luton, on 6 January 1826.",
+    "town": "Luton",
+    "source": "Chart 1 gives his birth as 20 June 1825, while WikiTree gives 1 December 1825; he was baptised at St Mary's, Luton, on 6 January 1826."
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1850,
+    "type": "marriage",
+    "placeText": "Berkhamsted.",
+    "town": "Berkhamsted",
+    "source": "On 25 December 1850 he married Sarah Tomkins of Northchurch, Hertfordshire, at Berkhamsted."
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "In the 1851 census he was a coal merchant at Houghton Regis, and by 1861 he was living in Dunstable.",
+    "town": "Houghton Regis",
+    "source": "In the 1851 census he was a coal merchant at Houghton Regis, and by 1861 he was living in Dunstable."
+  },
+  {
+    "personId": "john_williams_1825",
+    "name": "John Williams",
+    "side": "williams",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "In the 1851 census he was a coal merchant at Houghton Regis, and by 1861 he was living in Dunstable.",
+    "town": "Dunstable",
+    "source": "In the 1851 census he was a coal merchant at Houghton Regis, and by 1861 he was living in Dunstable."
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Sherborne, Dorset \u2192 Melbourne & Geelong, Victoria, Australia"
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sherborne, Dorset",
+    "town": "Sherborne",
+    "source": "places: Luton \u2192 Sherborne, Dorset \u2192 Melbourne & Geelong, Victoria, Australia"
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Melbourne & Geelong, Victoria, Australia",
+    "town": "Melbourne",
+    "source": "places: Luton \u2192 Sherborne, Dorset \u2192 Melbourne & Geelong, Victoria, Australia"
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Melbourne & Geelong, Victoria, Australia",
+    "town": "Geelong",
+    "source": "places: Luton \u2192 Sherborne, Dorset \u2192 Melbourne & Geelong, Victoria, Australia"
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": 1827,
+    "type": "birth",
+    "placeText": "26 March 1827: Born in Luton (Chart 1); baptised at St Mary's, Luton, 26 July 1827.",
+    "town": "Luton",
+    "source": "26 March 1827: Born in Luton (Chart 1); baptised at St Mary's, Luton, 26 July 1827."
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": 1827,
+    "type": "baptism",
+    "placeText": "at St Mary's, Luton, 26 July 1827.",
+    "town": "Luton",
+    "source": "26 March 1827: Born in Luton (Chart 1); baptised at St Mary's, Luton, 26 July 1827."
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": 1847,
+    "type": "residence",
+    "placeText": "1847: Said to have helped his father build the first Luton Town Hall (WikiTree).",
+    "town": "Luton",
+    "source": "1847: Said to have helped his father build the first Luton Town Hall (WikiTree)."
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": 1861,
+    "type": "residence",
+    "placeText": "1861: Gentleman visitor at his Baker cousins' house in Sherborne (census).",
+    "town": "Sherborne",
+    "source": "1861: Gentleman visitor at his Baker cousins' house in Sherborne (census)."
+  },
+  {
+    "personId": "daniel_williams_1827",
+    "name": "Daniel Williams",
+    "side": "williams",
+    "year": 1884,
+    "type": "death",
+    "placeText": "at St Leonards-on-Sea,",
+    "town": "St Leonards-on-Sea",
+    "source": "9 May 1884: Died at St Leonards-on-Sea, according to WikiTree and a Sydney newspaper death notice; GRO death index, Hastings, June quarter 1884, aged 56."
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Redhill, Surrey \u2192 Kensington, London"
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Redhill, Surrey",
+    "town": "Redhill",
+    "source": "places: Luton \u2192 Redhill, Surrey \u2192 Kensington, London"
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Kensington, London",
+    "town": "Kensington",
+    "source": "places: Luton \u2192 Redhill, Surrey \u2192 Kensington, London"
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": 1829,
+    "type": "birth",
+    "placeText": "Cecilia Williams was born on 9 March 1829 in Luton, the daughter of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Cecilia Williams was born on 9 March 1829 in Luton, the daughter of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "death",
+    "placeText": "at 1 Holland Villas Road, Kensington, London, aged 90; formerly of Luton",
+    "town": "Kensington",
+    "source": "29 July 1919: Died at 1 Holland Villas Road, Kensington, London, aged 90; formerly of Luton (Luton News and Bedfordshire Chronicle, 31 July 1919)."
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "death",
+    "placeText": "at 1 Holland Villas Road, Kensington, London, aged 90; formerly of Luton",
+    "town": "Luton",
+    "source": "29 July 1919: Died at 1 Holland Villas Road, Kensington, London, aged 90; formerly of Luton (Luton News and Bedfordshire Chronicle, 31 July 1919)."
+  },
+  {
+    "personId": "clara_williams",
+    "name": "Clara Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Luton, Bedfordshire"
+  },
+  {
+    "personId": "clara_williams",
+    "name": "Clara Williams",
+    "side": "williams",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "Clara is missing from the family's 1841 census household on George Street, Luton, which lists Evan, Caroline, John, Cecilia, Alfred, Mary, Emma and David, with Daniel away in Dorse",
+    "town": "Luton",
+    "source": "Clara is missing from the family's 1841 census household on George Street, Luton, which lists Evan, Caroline, John, Cecilia, Alfred, Mary, Emma and David, with Daniel away in Dorset."
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Stedham, Sussex"
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Stedham, Sussex",
+    "town": "Stedham",
+    "source": "places: Luton \u2192 Stedham, Sussex"
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": 1831,
+    "type": "birth",
+    "placeText": "Alfred Williams was born about 1831 or 1832 in Luton, a son of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Alfred Williams was born about 1831 or 1832 in Luton, a son of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "In the 1841 census, aged 9, he was living with his parents and siblings on George Street, Luton.",
+    "town": "Luton",
+    "source": "In the 1841 census, aged 9, he was living with his parents and siblings on George Street, Luton."
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": 1881,
+    "type": "residence",
+    "placeText": "In the 1881 census Alfred, aged 49, headed a household at Stedham, near Midhurst in Sussex, with his unmarried sister Caroline (57), three daughters, Kate (19), Edith M.",
+    "town": "Midhurst",
+    "source": "In the 1881 census Alfred, aged 49, headed a household at Stedham, near Midhurst in Sussex, with his unmarried sister Caroline (57), three daughters, Kate (19), Edith M."
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": 1881,
+    "type": "residence",
+    "placeText": "In the 1881 census Alfred, aged 49, headed a household at Stedham, near Midhurst in Sussex, with his unmarried sister Caroline (57), three daughters, Kate (19), Edith M.",
+    "town": "Stedham",
+    "source": "In the 1881 census Alfred, aged 49, headed a household at Stedham, near Midhurst in Sussex, with his unmarried sister Caroline (57), three daughters, Kate (19), Edith M."
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Northampton \u2192 New South Wales, Australia"
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Northampton",
+    "town": "Northampton",
+    "source": "places: Luton \u2192 Northampton \u2192 New South Wales, Australia"
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": 1833,
+    "type": "baptism",
+    "placeText": "on 24 July 1833 at St Mary's, Luton, the daughter of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Mary Williams, known as Polly, was baptised on 24 July 1833 at St Mary's, Luton, the daughter of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "In the 1841 census, aged 8, she was living with her family on George Street, Luton.",
+    "town": "Luton",
+    "source": "In the 1841 census, aged 8, she was living with her family on George Street, Luton."
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": 1858,
+    "type": "marriage",
+    "placeText": "St Mary's, Luton.",
+    "town": "Luton",
+    "source": "On 9 December 1858 she married her first cousin Thomas Baker at St Mary's, Luton."
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": 1861,
+    "type": "residence",
+    "placeText": "In the 1861 census Mary and Thomas were living in Northampton with their one-year-old daughter Clara Marion.",
+    "town": "Northampton",
+    "source": "In the 1861 census Mary and Thomas were living in Northampton with their one-year-old daughter Clara Marion."
+  },
+  {
+    "personId": "mary_polly_baker",
+    "name": "Mary 'Polly' Williams (Baker)",
+    "side": "williams",
+    "year": 1885,
+    "type": "death",
+    "placeText": "in 1885 at Mittagong, New South Wales, and WikiTree notes that she has living descendants",
+    "town": "Mittagong",
+    "source": "Mary died in 1885 at Mittagong, New South Wales, and WikiTree notes that she has living descendants."
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Cannock, Staffordshire \u2192 Sydney, NSW, Australia"
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Cannock, Staffordshire",
+    "town": "Cannock",
+    "source": "places: Luton \u2192 Cannock, Staffordshire \u2192 Sydney, NSW, Australia"
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sydney, NSW, Australia",
+    "town": "Sydney",
+    "source": "places: Luton \u2192 Cannock, Staffordshire \u2192 Sydney, NSW, Australia"
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": 1835,
+    "type": "birth",
+    "placeText": "Emma Williams was born about 1835 in Luton, the daughter of John Williams and Caroline Hacker.",
+    "town": "Luton",
+    "source": "Emma Williams was born about 1835 in Luton, the daughter of John Williams and Caroline Hacker."
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "In the 1841 census, aged 6, she was living with her family on George Street, Luton.",
+    "town": "Luton",
+    "source": "In the 1841 census, aged 6, she was living with her family on George Street, Luton."
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": 1881,
+    "type": "residence",
+    "placeText": "WikiTree says they had family in Yorkshire before moving to Staffordshire; in the 1881 census Emma and Joel were living on Market Street in the Cannock district, Staffordshire.",
+    "town": "Cannock",
+    "source": "WikiTree says they had family in Yorkshire before moving to Staffordshire; in the 1881 census Emma and Joel were living on Market Street in the Cannock district, Staffordshire."
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": 1919,
+    "type": "death",
+    "placeText": "on 9 October 1919 at Drummoyne, Sydney, and was",
+    "town": "Sydney",
+    "source": "Emma died on 9 October 1919 at Drummoyne, Sydney, and was buried at Rookwood cemetery."
+  },
+  {
+    "personId": "emma_scott",
+    "name": "Emma Williams (Scott)",
+    "side": "williams",
+    "year": 1919,
+    "type": "burial",
+    "placeText": "at Rookwood cemetery.",
+    "town": "Sydney",
+    "source": "Emma died on 9 October 1919 at Drummoyne, Sydney, and was buried at Rookwood cemetery."
+  },
+  {
+    "personId": "david_lewis_williams",
+    "name": "David Lewis Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Queensland, Australia"
+  },
+  {
+    "personId": "david_lewis_williams",
+    "name": "David Lewis Williams",
+    "side": "williams",
+    "year": 1837,
+    "type": "birth",
+    "placeText": "David Lewis Williams was born on 22 January 1837 in Luton, the youngest son of John Williams and Caroline Hacker, and was baptised at St Mary's, Luton, on 19 February 1837.",
+    "town": "Luton",
+    "source": "David Lewis Williams was born on 22 January 1837 in Luton, the youngest son of John Williams and Caroline Hacker, and was baptised at St Mary's, Luton, on 19 February 1837."
+  },
+  {
+    "personId": "david_lewis_williams",
+    "name": "David Lewis Williams",
+    "side": "williams",
+    "year": 1837,
+    "type": "baptism",
+    "placeText": "at St Mary's, Luton, on 19 February 1837.",
+    "town": "Luton",
+    "source": "David Lewis Williams was born on 22 January 1837 in Luton, the youngest son of John Williams and Caroline Hacker, and was baptised at St Mary's, Luton, on 19 February 1837."
+  },
+  {
+    "personId": "david_lewis_williams",
+    "name": "David Lewis Williams",
+    "side": "williams",
+    "year": 1872,
+    "type": "marriage",
+    "placeText": "All Saints, Brisbane (the index gives 31 March).",
+    "town": "Brisbane",
+    "source": "On 21 March 1872 he married Elizabeth Ann Fleming at All Saints, Brisbane (the index gives 31 March)."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Sheffield",
+    "town": "Sheffield",
+    "source": "places: Sheffield \u2192 Halifax, West Yorkshire (Royal Oak Inn, Wards End; 6 Leicester Terrace, Manor Drive)"
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax, West Yorkshire (Royal Oak Inn, Wards End",
+    "town": "Halifax",
+    "source": "places: Sheffield \u2192 Halifax, West Yorkshire (Royal Oak Inn, Wards End; 6 Leicester Terrace, Manor Drive)"
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "1851: Aged 7, born Sheffield, living at Little Steeping as grandson of Thomas and Elenor Emerson.",
+    "town": "Sheffield",
+    "source": "1851: Aged 7, born Sheffield, living at Little Steeping as grandson of Thomas and Elenor Emerson."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "1851: Aged 7, born Sheffield, living at Little Steeping as grandson of Thomas and Elenor Emerson.",
+    "town": "Little Steeping",
+    "source": "1851: Aged 7, born Sheffield, living at Little Steeping as grandson of Thomas and Elenor Emerson."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1870,
+    "type": "marriage",
+    "placeText": "Christiana Millward in Halifax in the first quarter of 1870 (GRO 9a/516).",
+    "town": "Halifax",
+    "source": "He married Christiana Millward in Halifax in the first quarter of 1870 (GRO 9a/516)."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census the couple lived at 16 North Castle Street, Halifax, with their four-month-old son George Edward, and Thomas was a billiard table proprietor.",
+    "town": "Halifax",
+    "source": "In the 1871 census the couple lived at 16 North Castle Street, Halifax, with their four-month-old son George Edward, and Thomas was a billiard table proprietor."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "By the 1891 census they lived at 9 Brunswick Street, Halifax, where Thomas was a hotel manager, with sons George Edward (20), a broker's assistant, and Joseph (17), a merchant's as",
+    "town": "Halifax",
+    "source": "By the 1891 census they lived at 9 Brunswick Street, Halifax, where Thomas was a hotel manager, with sons George Edward (20), a broker's assistant, and Joseph (17), a merchant's assistant."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1908,
+    "type": "death",
+    "placeText": "suddenly at 6 Leicester Terrace, Manor Drive, Halifax, aged 65, from the rupture of a blo",
+    "town": "Halifax",
+    "source": "6 April 1908: Died suddenly at 6 Leicester Terrace, Manor Drive, Halifax, aged 65, from the rupture of a blood vessel in the head."
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1908,
+    "type": "burial",
+    "placeText": "at All Saints' Church, Salterhebble; Rev. R. L. Bellamy of St James's officiate",
+    "town": "Halifax",
+    "source": "9 April 1908: Buried at All Saints' Church, Salterhebble; Rev. R. L. Bellamy of St James's officiated; bearers from Heroes' Glory Lodge, Manchester Unity Oddfellows; mourners included his widow, George Edward Emerson and his wife, sons Joseph, Thomas and Louis, and daughter Annie"
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Kidderminster, Worcestershire",
+    "town": "Kidderminster",
+    "source": "places: Kidderminster, Worcestershire \u2192 Halifax (6 Leicester Terrace)"
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax (6 Leicester Terrace)",
+    "town": "Halifax",
+    "source": "places: Kidderminster, Worcestershire \u2192 Halifax (6 Leicester Terrace)"
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "1851: Christianna Millward, 7, living in Halifax with her parents Edward and Jane Millward and siblings.",
+    "town": "Halifax",
+    "source": "1851: Christianna Millward, 7, living in Halifax with her parents Edward and Jane Millward and siblings."
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1870,
+    "type": "marriage",
+    "placeText": "Thomas Simpson Emerson in Halifax, West Yorkshire, in the first quarter of 1870 (GRO 9a/516).",
+    "town": "Halifax",
+    "source": "She married Thomas Simpson Emerson in Halifax, West Yorkshire, in the first quarter of 1870 (GRO 9a/516)."
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census she was living at 16 North Castle Street, Halifax, with Thomas, then a billiard table proprietor, and their baby son George Edward.",
+    "town": "Halifax",
+    "source": "In the 1871 census she was living at 16 North Castle Street, Halifax, with Thomas, then a billiard table proprietor, and their baby son George Edward."
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1925,
+    "type": "death",
+    "placeText": "at 6 Leicester Terrace, Halifax, in her 82nd year",
+    "town": "Halifax",
+    "source": "4 February 1925: Died at 6 Leicester Terrace, Halifax, in her 82nd year (aged 81, so born about 1843\u201344), widow of Thomas S. Emerson."
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1925,
+    "type": "burial",
+    "placeText": "at All Saints', Salterhebble.",
+    "town": "Halifax",
+    "source": "7 February 1925: Buried at All Saints', Salterhebble."
+  },
+  {
+    "personId": "william_pickles",
+    "name": "William Pickles",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Heptonstall & Halifax, West Yorkshire",
+    "town": "Heptonstall",
+    "source": "places: Heptonstall & Halifax, West Yorkshire"
+  },
+  {
+    "personId": "william_pickles",
+    "name": "William Pickles",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Heptonstall & Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Heptonstall & Halifax, West Yorkshire"
+  },
+  {
+    "personId": "william_pickles",
+    "name": "William Pickles",
+    "side": "emerson",
+    "year": 1843,
+    "type": "marriage",
+    "placeText": "Warley, near Halifax.",
+    "town": "Halifax",
+    "source": "He married Hannah, who was born about 1843 at Warley, near Halifax."
+  },
+  {
+    "personId": "william_pickles",
+    "name": "William Pickles",
+    "side": "emerson",
+    "year": 1843,
+    "type": "marriage",
+    "placeText": "Warley, near Halifax.",
+    "town": "Warley",
+    "source": "He married Hannah, who was born about 1843 at Warley, near Halifax."
+  },
+  {
+    "personId": "william_pickles",
+    "name": "William Pickles",
+    "side": "emerson",
+    "year": 1845,
+    "type": "birth",
+    "placeText": "William Pickles was born about 1845 at Heptonstall, near Hebden Bridge in the West Riding of Yorkshire.",
+    "town": "Heptonstall",
+    "source": "William Pickles was born about 1845 at Heptonstall, near Hebden Bridge in the West Riding of Yorkshire."
+  },
+  {
+    "personId": "william_pickles",
+    "name": "William Pickles",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "In the 1891 census William, aged 46, was an india rubber cloth maker living at 13 Vickerman Street, St Paul's, Halifax, with Hannah and their children Fred (25), Mary H.",
+    "town": "Halifax",
+    "source": "In the 1891 census William, aged 46, was an india rubber cloth maker living at 13 Vickerman Street, St Paul's, Halifax, with Hannah and their children Fred (25), Mary H."
+  },
+  {
+    "personId": "hannah_pickles",
+    "name": "Hannah [Pickles]",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Warley & Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Warley & Halifax, West Yorkshire"
+  },
+  {
+    "personId": "hannah_pickles",
+    "name": "Hannah [Pickles]",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Warley & Halifax, West Yorkshire",
+    "town": "Warley",
+    "source": "places: Warley & Halifax, West Yorkshire"
+  },
+  {
+    "personId": "hannah_pickles",
+    "name": "Hannah [Pickles]",
+    "side": "emerson",
+    "year": 1843,
+    "type": "birth",
+    "placeText": "She was born about 1843 at Warley, near Halifax.",
+    "town": "Warley",
+    "source": "She was born about 1843 at Warley, near Halifax."
+  },
+  {
+    "personId": "hannah_pickles",
+    "name": "Hannah [Pickles]",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "In the 1891 census, aged 48, she was living at 13 Vickerman Street, St Paul's, Halifax, with William and their children Fred, Mary H., Frank and Schofield.",
+    "town": "Halifax",
+    "source": "In the 1891 census, aged 48, she was living at 13 Vickerman Street, St Paul's, Halifax, with William and their children Fred, Mary H., Frank and Schofield."
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Attercliffe, Sheffield",
+    "town": "Attercliffe",
+    "source": "places: Attercliffe, Sheffield \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Attercliffe, Sheffield",
+    "town": "Sheffield",
+    "source": "places: Attercliffe, Sheffield \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Thurgoland",
+    "town": "Thurgoland",
+    "source": "places: Attercliffe, Sheffield \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford",
+    "town": "Bradford",
+    "source": "places: Attercliffe, Sheffield \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": 1825,
+    "type": "birth",
+    "placeText": "James Hartley was born about 1825\u201326 at Attercliffe, Sheffield.",
+    "town": "Attercliffe",
+    "source": "James Hartley was born about 1825\u201326 at Attercliffe, Sheffield."
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": 1847,
+    "type": "marriage",
+    "placeText": "Harriet Challiner in the Rotherham district in the last quarter of 1847 (GRO 22/453).",
+    "town": "Rotherham",
+    "source": "He married Harriet Challiner in the Rotherham district in the last quarter of 1847 (GRO 22/453)."
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": 1861,
+    "type": "residence",
+    "placeText": "In the 1861 census the family lived at Sharpford Bridge, Silkstone/Cawthorne, near Thurgoland, and James was recorded as an iron puddler and a Primitive Methodist local preacher.",
+    "town": "Thurgoland",
+    "source": "In the 1861 census the family lived at Sharpford Bridge, Silkstone/Cawthorne, near Thurgoland, and James was recorded as an iron puddler and a Primitive Methodist local preacher."
+  },
+  {
+    "personId": "james_hartley",
+    "name": "James Hartley",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "1871: His widow Harriet at Great Horton with children Elizabeth, Samuel John E, James T, Joseph, Benjamin W, Albert George and Luther.",
+    "town": "Great Horton",
+    "source": "1871: His widow Harriet at Great Horton with children Elizabeth, Samuel John E, James T, Joseph, Benjamin W, Albert George and Luther."
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Tinsley, Rotherham",
+    "town": "Rotherham",
+    "source": "places: Tinsley, Rotherham \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Tinsley, Rotherham",
+    "town": "Tinsley",
+    "source": "places: Tinsley, Rotherham \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Thurgoland",
+    "town": "Thurgoland",
+    "source": "places: Tinsley, Rotherham \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford",
+    "town": "Bradford",
+    "source": "places: Tinsley, Rotherham \u2192 Thurgoland \u2192 Bradford"
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": 1827,
+    "type": "birth",
+    "placeText": "Harriet Challiner was born about 1827\u201328 at Tinsley, near Rotherham.",
+    "town": "Tinsley",
+    "source": "Harriet Challiner was born about 1827\u201328 at Tinsley, near Rotherham."
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": 1847,
+    "type": "marriage",
+    "placeText": "James Hartley in the Rotherham district in the last quarter of 1847 (GRO 22/453).",
+    "town": "Rotherham",
+    "source": "She married James Hartley in the Rotherham district in the last quarter of 1847 (GRO 22/453)."
+  },
+  {
+    "personId": "harriet_challiner",
+    "name": "Harriet Challiner",
+    "side": "emerson",
+    "year": 1869,
+    "type": "death",
+    "placeText": "in Bradford in 1869.",
+    "town": "Bradford",
+    "source": "James died in Bradford in 1869."
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bolton",
+    "town": "Bolton",
+    "source": "places: Bolton; Rose Hill, Idle (1852); Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": 1852,
+    "type": "residence",
+    "placeText": "Rose Hill, Idle (1852)",
+    "town": "Idle",
+    "source": "places: Bolton; Rose Hill, Idle (1852); Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill, Bradford",
+    "town": "Eccleshill",
+    "source": "places: Bolton; Rose Hill, Idle (1852); Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill, Bradford",
+    "town": "Bradford",
+    "source": "places: Bolton; Rose Hill, Idle (1852); Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": 1828,
+    "type": "baptism",
+    "placeText": "8 June 1828 at Mount St Marie Roman Catholic church, Bradford, son of William Westwood an",
+    "town": "Bradford",
+    "source": "29 May 1828: Born; christened 8 June 1828 at Mount St Marie Roman Catholic church, Bradford, son of William Westwood and Elizabeth Laycock."
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": 1828,
+    "type": "birth",
+    "placeText": "William Westwood was born about 1828\u201329 at Bolton, a township on the edge of Bradford, West Yorkshire.",
+    "town": "Bolton",
+    "source": "William Westwood was born about 1828\u201329 at Bolton, a township on the edge of Bradford, West Yorkshire."
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": 1852,
+    "type": "marriage",
+    "placeText": "the Catholic Chapel, Bradford, by the Rev. Michael Drea",
+    "town": "Bradford",
+    "source": "1852 (probably 22 April): Married Mary Crowther at the Catholic Chapel, Bradford, by the Rev. Michael Drea; he was then a butcher of Rose Hill, Idle, and she was of Eccleshill (GRO 9b/198; Bradford Observer, 29 April 1852)."
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census William, aged 42, was an engine driver at a coal pit, living at 7 Bradford Road, Eccleshill, Bradford, with Mary and their five children: Hannah (about 1855), Jo",
+    "town": "Eccleshill",
+    "source": "In the 1871 census William, aged 42, was an engine driver at a coal pit, living at 7 Bradford Road, Eccleshill, Bradford, with Mary and their five children: Hannah (about 1855), Joseph (about 1857), Elizabeth (about 1866), Alice (about 1868) and Mary E. (about 1870)."
+  },
+  {
+    "personId": "william_westwood",
+    "name": "William Westwood",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census William, aged 42, was an engine driver at a coal pit, living at 7 Bradford Road, Eccleshill, Bradford, with Mary and their five children: Hannah (about 1855), Jo",
+    "town": "Bradford",
+    "source": "In the 1871 census William, aged 42, was an engine driver at a coal pit, living at 7 Bradford Road, Eccleshill, Bradford, with Mary and their five children: Hannah (about 1855), Joseph (about 1857), Elizabeth (about 1866), Alice (about 1868) and Mary E. (about 1870)."
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bolton & Eccleshill, Bradford",
+    "town": "Eccleshill",
+    "source": "places: Bolton & Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bolton & Eccleshill, Bradford",
+    "town": "Bradford",
+    "source": "places: Bolton & Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bolton & Eccleshill, Bradford",
+    "town": "Bolton",
+    "source": "places: Bolton & Eccleshill, Bradford; Gate House Farm, Eccleshill (death, probable)"
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": 1828,
+    "type": "birth",
+    "placeText": "Mary Crowther was born about 1828\u201329 at Bolton, Bradford.",
+    "town": "Bolton",
+    "source": "Mary Crowther was born about 1828\u201329 at Bolton, Bradford."
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": 1852,
+    "type": "marriage",
+    "placeText": "the Catholic Chapel, Bradford, by the Rev. Michael Drea (GRO 9b/198",
+    "town": "Bradford",
+    "source": "1852 (probably 22 April): As Miss Mary Crowther of Eccleshill, married William Westwood, butcher, of Rose Hill, Idle, at the Catholic Chapel, Bradford, by the Rev. Michael Drea (GRO 9b/198; Bradford Observer, 29 April 1852)."
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census she and William lived at 7 Bradford Road, Eccleshill, with their children, including Elizabeth, who later married Albert George Hartley.",
+    "town": "Eccleshill",
+    "source": "In the 1871 census she and William lived at 7 Bradford Road, Eccleshill, with their children, including Elizabeth, who later married Albert George Hartley."
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census she and William lived at 7 Bradford Road, Eccleshill, with their children, including Elizabeth, who later married Albert George Hartley.",
+    "town": "Bradford",
+    "source": "In the 1871 census she and William lived at 7 Bradford Road, Eccleshill, with their children, including Elizabeth, who later married Albert George Hartley."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Farley Lynches, Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Farley Lynches, Luton, Bedfordshire"
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1855,
+    "type": "birth",
+    "placeText": "15 December 1855: Born in Luton, only son of Evan Owen Williams and Emma Waters.",
+    "town": "Luton",
+    "source": "15 December 1855: Born in Luton, only son of Evan Owen Williams and Emma Waters."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1856,
+    "type": "baptism",
+    "placeText": "at St Mary's, Luton.",
+    "town": "Luton",
+    "source": "6 February 1856: Baptised at St Mary's, Luton."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1876,
+    "type": "residence",
+    "placeText": "Brighton",
+    "town": "Brighton",
+    "source": "By about 1876: Entered his father's business after attending a private school in Brighton; assisted him for ten years before 1886."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "1891: Timber merchant, living on Manchester Street, Luton (census).",
+    "town": "Luton",
+    "source": "1891: Timber merchant, living on Manchester Street, Luton (census)."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1895,
+    "type": "residence",
+    "placeText": "1895: Elected to Luton Town Council for the East Ward; later a senior member (Biggleswade Chronicle, 22 May 1931).",
+    "town": "Luton",
+    "source": "1895: Elected to Luton Town Council for the East Ward; later a senior member (Biggleswade Chronicle, 22 May 1931)."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "residence",
+    "placeText": "1919: As Chairman of the Modern School governors, led the purchase of army huts for a temporary girls' school (Luton Reporter, 8 April 1919); presided at its opening on 30 Septembe",
+    "town": "Luton",
+    "source": "1919: As Chairman of the Modern School governors, led the purchase of army huts for a temporary girls' school (Luton Reporter, 8 April 1919); presided at its opening on 30 September 1919 (Luton News, 2 October 1919)."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1931,
+    "type": "death",
+    "placeText": "in his sleep early that morning at Farley Lynches, Luton, survived by Gwynne and three da",
+    "town": "Luton",
+    "source": "19 May 1931: Died in his sleep early that morning at Farley Lynches, Luton, survived by Gwynne and three daughters; Edith died 40 days later. Probate estate \u00a311,671."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1931,
+    "type": "burial",
+    "placeText": "at the Church Cemetery, Luton (Beds and Herts Pictorial, 26 May 1931).",
+    "town": "Luton",
+    "source": "23 May 1931: Funeral service at Luton Parish Church, attended by the Mayors of Luton and Dunstable; buried at the Church Cemetery, Luton (Beds and Herts Pictorial, 26 May 1931)."
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Brecon, Brecknockshire",
+    "town": "Brecon",
+    "source": "places: Brecon, Brecknockshire \u2192 Wimbledon \u2192 Luton"
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Wimbledon",
+    "town": "Wimbledon",
+    "source": "places: Brecon, Brecknockshire \u2192 Wimbledon \u2192 Luton"
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Brecon, Brecknockshire \u2192 Wimbledon \u2192 Luton"
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": 1857,
+    "type": "birth",
+    "placeText": "Edith Jane Edwards was born on 25 February 1857 in Brecon, Brecknockshire, the younger daughter of Robert Edwards and Jane Williams.",
+    "town": "Brecon",
+    "source": "Edith Jane Edwards was born on 25 February 1857 in Brecon, Brecknockshire, the younger daughter of Robert Edwards and Jane Williams."
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "Wimbledon, Surrey,",
+    "town": "Wimbledon",
+    "source": "In the 1871 census, aged 14, she was a boarder at Somerset Villa school in Wimbledon, Surrey, while her mother and sister Frances were visiting Evan Owen Williams in Luton."
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax",
+    "town": "Halifax",
+    "source": "places: Halifax \u2192 Eccleshill, North Bierley, West Yorkshire"
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill, North Bierley, West Yorkshire",
+    "town": "North Bierley",
+    "source": "places: Halifax \u2192 Eccleshill, North Bierley, West Yorkshire"
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill, North Bierley, West Yorkshire",
+    "town": "Eccleshill",
+    "source": "places: Halifax \u2192 Eccleshill, North Bierley, West Yorkshire"
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "George Edward Emerson was born in Halifax, West Yorkshire, in the last quarter of 1870 (GRO 9a/432), the eldest son of Thomas Simpson Emerson and Christiana Millward.",
+    "town": "Halifax",
+    "source": "George Edward Emerson was born in Halifax, West Yorkshire, in the last quarter of 1870 (GRO 9a/432), the eldest son of Thomas Simpson Emerson and Christiana Millward."
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census, aged four months, he was at 16 North Castle Street, Halifax, and in 1891, aged 20, he was a broker's assistant living with his parents at 9 Brunswick Street.",
+    "town": "Halifax",
+    "source": "In the 1871 census, aged four months, he was at 16 North Castle Street, Halifax, and in 1891, aged 20, he was a broker's assistant living with his parents at 9 Brunswick Street."
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": 1895,
+    "type": "marriage",
+    "placeText": "Mary Hannah Pickles in Halifax in the second quarter of 1895 (GRO 9a/877).",
+    "town": "Halifax",
+    "source": "He married Mary Hannah Pickles in Halifax in the second quarter of 1895 (GRO 9a/877)."
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": 1914,
+    "type": "death",
+    "placeText": "at Eccleshill, in the North Bierley district, after a long illness, aged 43",
+    "town": "North Bierley",
+    "source": "17 January 1914: Died at Eccleshill, in the North Bierley district, after a long illness, aged 43 (GRO 9b/85); named as the eldest son of the late T. S. Emerson."
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": 1914,
+    "type": "death",
+    "placeText": "at Eccleshill, in the North Bierley district, after a long illness, aged 43",
+    "town": "Eccleshill",
+    "source": "17 January 1914: Died at Eccleshill, in the North Bierley district, after a long illness, aged 43 (GRO 9b/85); named as the eldest son of the late T. S. Emerson."
+  },
+  {
+    "personId": "george_edward_emerson",
+    "name": "George Edward Emerson",
+    "side": "emerson",
+    "year": 1914,
+    "type": "burial",
+    "placeText": "at All Saints', Salterhebble.",
+    "town": "Halifax",
+    "source": "21 January 1914: Buried at All Saints', Salterhebble."
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Warley & Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Warley & Halifax, West Yorkshire \u2192 Eccleshill; d. Blackpool"
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Warley & Halifax, West Yorkshire",
+    "town": "Warley",
+    "source": "places: Warley & Halifax, West Yorkshire \u2192 Eccleshill; d. Blackpool"
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill",
+    "town": "Eccleshill",
+    "source": "places: Warley & Halifax, West Yorkshire \u2192 Eccleshill; d. Blackpool"
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": 1943,
+    "type": "death",
+    "placeText": "d. Blackpool",
+    "town": "Blackpool",
+    "source": "places: Warley & Halifax, West Yorkshire \u2192 Eccleshill; d. Blackpool"
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "In the 1891 census a Mary H. Pickles, aged 21, born at Warley, was a coating weaver living with her parents at 13 Vickerman Street, Halifax.",
+    "town": "Warley",
+    "source": "In the 1891 census a Mary H. Pickles, aged 21, born at Warley, was a coating weaver living with her parents at 13 Vickerman Street, Halifax."
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "In the 1891 census a Mary H. Pickles, aged 21, born at Warley, was a coating weaver living with her parents at 13 Vickerman Street, Halifax.",
+    "town": "Halifax",
+    "source": "In the 1891 census a Mary H. Pickles, aged 21, born at Warley, was a coating weaver living with her parents at 13 Vickerman Street, Halifax."
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": 1895,
+    "type": "marriage",
+    "placeText": "George Edward Emerson in Halifax in the second quarter of 1895 (GRO 9a/877).",
+    "town": "Halifax",
+    "source": "Mary Hannah Pickles married George Edward Emerson in Halifax in the second quarter of 1895 (GRO 9a/877)."
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Thurgoland (Wortley)",
+    "town": "Thurgoland",
+    "source": "places: Thurgoland (Wortley) \u2192 Eccleshill & Idle, Bradford \u2192 Lake View, Park Road, Low Moor"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Thurgoland (Wortley)",
+    "town": "Wortley",
+    "source": "places: Thurgoland (Wortley) \u2192 Eccleshill & Idle, Bradford \u2192 Lake View, Park Road, Low Moor"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill & Idle, Bradford",
+    "town": "Eccleshill",
+    "source": "places: Thurgoland (Wortley) \u2192 Eccleshill & Idle, Bradford \u2192 Lake View, Park Road, Low Moor"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill & Idle, Bradford",
+    "town": "Bradford",
+    "source": "places: Thurgoland (Wortley) \u2192 Eccleshill & Idle, Bradford \u2192 Lake View, Park Road, Low Moor"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill & Idle, Bradford",
+    "town": "Idle",
+    "source": "places: Thurgoland (Wortley) \u2192 Eccleshill & Idle, Bradford \u2192 Lake View, Park Road, Low Moor"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Lake View, Park Road, Low Moor",
+    "town": "Low Moor",
+    "source": "places: Thurgoland (Wortley) \u2192 Eccleshill & Idle, Bradford \u2192 Lake View, Park Road, Low Moor"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "Albert George Hartley was born at Thurgoland, in the Wortley district of the West Riding, in the last quarter of 1863 (GRO 9c/168), the youngest son of James Hartley, an iron puddl",
+    "town": "Thurgoland",
+    "source": "Albert George Hartley was born at Thurgoland, in the Wortley district of the West Riding, in the last quarter of 1863 (GRO 9c/168), the youngest son of James Hartley, an iron puddler and Primitive Methodist local preacher, and Harriet Challiner."
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1890,
+    "type": "marriage",
+    "placeText": "Elizabeth Westwood in Bradford in the first quarter of 1890 (GRO 9b/231).",
+    "town": "Bradford",
+    "source": "He married Elizabeth Westwood in Bradford in the first quarter of 1890 (GRO 9b/231)."
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "In the 1891 census the newlyweds lived at 5 Crowther's Buildings, Eccleshill, next to Elizabeth's parents, and Albert was a wholesale fish and game salesman.",
+    "town": "Eccleshill",
+    "source": "In the 1891 census the newlyweds lived at 5 Crowther's Buildings, Eccleshill, next to Elizabeth's parents, and Albert was a wholesale fish and game salesman."
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1942,
+    "type": "death",
+    "placeText": "in Bradford in the first quarter of 1942, aged 78",
+    "town": "Bradford",
+    "source": "Albert died in Bradford in the first quarter of 1942, aged 78 (GRO 9b/262)."
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1942,
+    "type": "death",
+    "placeText": "at Lake View, Park Road, Low Moor, aged 78",
+    "town": "Low Moor",
+    "source": "9 March 1942: Died at Lake View, Park Road, Low Moor, aged 78 (Bradford Observer, 11 March 1942; corrected from an earlier reading of 8 March 1942)."
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Aged 47, wholesale game and poultry salesman, Bradford, with wife Elizabeth and children Luther and Gladys Mary.",
+    "town": "Bradford",
+    "source": "1911: Aged 47, wholesale game and poultry salesman, Bradford, with wife Elizabeth and children Luther and Gladys Mary."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill & Idle, Bradford, West Yorkshire",
+    "town": "Eccleshill",
+    "source": "places: Eccleshill & Idle, Bradford, West Yorkshire \u2192 Undercliffe; Creskeld, Moss Lane, Pinner, Middlesex"
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill & Idle, Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Eccleshill & Idle, Bradford, West Yorkshire \u2192 Undercliffe; Creskeld, Moss Lane, Pinner, Middlesex"
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill & Idle, Bradford, West Yorkshire",
+    "town": "Idle",
+    "source": "places: Eccleshill & Idle, Bradford, West Yorkshire \u2192 Undercliffe; Creskeld, Moss Lane, Pinner, Middlesex"
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Undercliffe",
+    "town": "Undercliffe",
+    "source": "places: Eccleshill & Idle, Bradford, West Yorkshire \u2192 Undercliffe; Creskeld, Moss Lane, Pinner, Middlesex"
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Creskeld, Moss Lane, Pinner, Middlesex",
+    "town": "Pinner",
+    "source": "places: Eccleshill & Idle, Bradford, West Yorkshire \u2192 Undercliffe; Creskeld, Moss Lane, Pinner, Middlesex"
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1865,
+    "type": "birth",
+    "placeText": "Elizabeth Westwood was born about 1865\u201366 at Eccleshill, Bradford, the daughter of William Westwood, a coal-pit engine driver, and Mary Crowther.",
+    "town": "Eccleshill",
+    "source": "Elizabeth Westwood was born about 1865\u201366 at Eccleshill, Bradford, the daughter of William Westwood, a coal-pit engine driver, and Mary Crowther."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census, aged 5, she was living with her parents and siblings at 7 Bradford Road, Eccleshill.",
+    "town": "Eccleshill",
+    "source": "In the 1871 census, aged 5, she was living with her parents and siblings at 7 Bradford Road, Eccleshill."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "In the 1871 census, aged 5, she was living with her parents and siblings at 7 Bradford Road, Eccleshill.",
+    "town": "Bradford",
+    "source": "In the 1871 census, aged 5, she was living with her parents and siblings at 7 Bradford Road, Eccleshill."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1890,
+    "type": "marriage",
+    "placeText": "Albert George Hartley in Bradford in the first quarter of 1890 (GRO 9b/231).",
+    "town": "Bradford",
+    "source": "She married Albert George Hartley in Bradford in the first quarter of 1890 (GRO 9b/231)."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1937,
+    "type": "death",
+    "placeText": "at Creskeld, Moss Lane, Pinner, Middlesex; formerly of Undercliffe",
+    "town": "Undercliffe",
+    "source": "5 March 1937: Elizabeth, wife of Albert George Hartley, died at Creskeld, Moss Lane, Pinner, Middlesex; formerly of Undercliffe (Bradford Observer, 9 March 1937)."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1937,
+    "type": "death",
+    "placeText": "at Creskeld, Moss Lane, Pinner, Middlesex; formerly of Undercliffe",
+    "town": "Pinner",
+    "source": "5 March 1937: Elizabeth, wife of Albert George Hartley, died at Creskeld, Moss Lane, Pinner, Middlesex; formerly of Undercliffe (Bradford Observer, 9 March 1937)."
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1866,
+    "type": "baptism",
+    "placeText": "at Eccleshill, daughter of William and Mary Westwood.",
+    "town": "Eccleshill",
+    "source": "1 April 1866: Christened at Eccleshill, daughter of William and Mary Westwood."
+  },
+  {
+    "personId": "vaughan_williams",
+    "name": "Vaughan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Luton, Bedfordshire"
+  },
+  {
+    "personId": "vaughan_williams",
+    "name": "Vaughan Owen Williams",
+    "side": "williams",
+    "year": 1878,
+    "type": "marriage",
+    "placeText": "in Kensington in October 1878.",
+    "town": "Kensington",
+    "source": "Vaughan Owen Williams was the firstborn child of Herbert Owen Williams and Edith Jane Edwards, who had married in Kensington in October 1878."
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton",
+    "town": "Luton",
+    "source": "places: Luton \u2192 Park Square West & UCH, London \u2192 The Old Cottage, Kimpton, Herts"
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Park Square West & UCH, London",
+    "town": "London",
+    "source": "places: Luton \u2192 Park Square West & UCH, London \u2192 The Old Cottage, Kimpton, Herts"
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "The Old Cottage, Kimpton, Herts",
+    "town": "Kimpton",
+    "source": "places: Luton \u2192 Park Square West & UCH, London \u2192 The Old Cottage, Kimpton, Herts"
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "birth",
+    "placeText": "21 May 1881: Born in Luton (gravestone and BMJ obituary; Great War Stories gives April 1881).",
+    "town": "Luton",
+    "source": "21 May 1881: Born in Luton (gravestone and BMJ obituary; Great War Stories gives April 1881)."
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Medical student living in St Pancras, London (census).",
+    "town": "St Pancras",
+    "source": "1911: Medical student living in St Pancras, London (census)."
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": 1914,
+    "type": "marriage",
+    "placeText": "Marylebone Parish Church, by the Rev. Conyers Morrell",
+    "town": "Marylebone",
+    "source": "1 September 1914: Married Cecily Mary Innes at Marylebone Parish Church, by the Rev. Conyers Morrell; a quiet wedding because of the war."
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "death",
+    "placeText": "suddenly at University College Hospital, London, aged 76; then of The Old Cottage, Kimpto",
+    "town": "London",
+    "source": "3 February 1958: Died suddenly at University College Hospital, London, aged 76; then of The Old Cottage, Kimpton, Herts."
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Ballifeary, Inverness, Scotland",
+    "town": "Inverness",
+    "source": "places: Ballifeary, Inverness, Scotland \u2192 London; Kimpton, Herts"
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: Ballifeary, Inverness, Scotland \u2192 London; Kimpton, Herts"
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Kimpton, Herts",
+    "town": "Kimpton",
+    "source": "places: Ballifeary, Inverness, Scotland \u2192 London; Kimpton, Herts"
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": 1914,
+    "type": "marriage",
+    "placeText": "Marylebone Parish Church, London, by the Rev. Conyers Morrell.",
+    "town": "Marylebone",
+    "source": "1 September 1914: Married Gwynne Evan Owen Williams at Marylebone Parish Church, London, by the Rev. Conyers Morrell."
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": null,
+    "type": "birth",
+    "placeText": "1901: Cicely Innes, 17, born Inverness, boarding at Kensington with Constance Innes, 46, and Maud, Violet and Maipricio Innes.",
+    "town": "Inverness",
+    "source": "1901: Cicely Innes, 17, born Inverness, boarding at Kensington with Constance Innes, 46, and Maud, Violet and Maipricio Innes."
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": 1901,
+    "type": "residence",
+    "placeText": "1901: Cicely Innes, 17, born Inverness, boarding at Kensington with Constance Innes, 46, and Maud, Violet and Maipricio Innes.",
+    "town": "Kensington",
+    "source": "1901: Cicely Innes, 17, born Inverness, boarding at Kensington with Constance Innes, 46, and Maud, Violet and Maipricio Innes."
+  },
+  {
+    "personId": "cecily_innes",
+    "name": "Cecily Mary Innes",
+    "side": "williams",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Nurse, 26, at University College Hospital, St Pancras.",
+    "town": "St Pancras",
+    "source": "1911: Nurse, 26, at University College Hospital, St Pancras."
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Luton, Bedfordshire; d. Hitchin district, Herts"
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1968,
+    "type": "death",
+    "placeText": "d. Hitchin district, Herts",
+    "town": "Hitchin",
+    "source": "places: Luton, Bedfordshire; d. Hitchin district, Herts"
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1883,
+    "type": "birth",
+    "placeText": "13 June 1883: Born in Luton, eldest daughter of Herbert Owen Williams and Edith Jane Edwards.",
+    "town": "Luton",
+    "source": "13 June 1883: Born in Luton, eldest daughter of Herbert Owen Williams and Edith Jane Edwards."
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "1891: Aged 7, at home on Manchester Street, Luton (census).",
+    "town": "Luton",
+    "source": "1891: Aged 7, at home on Manchester Street, Luton (census)."
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Aged 27, at home at Farley Lynches (census).",
+    "town": "Luton",
+    "source": "1911: Aged 27, at home at Farley Lynches (census)."
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "6 February 1958: An unnamed sister of Gwynne Williams was living at Harpenden; it may have been Dorothy, Gladys or Judith.",
+    "town": "Harpenden",
+    "source": "6 February 1958: An unnamed sister of Gwynne Williams was living at Harpenden; it may have been Dorothy, Gladys or Judith."
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Luton, Bedfordshire; d. St Albans district, Herts"
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1971,
+    "type": "death",
+    "placeText": "d. St Albans district, Herts",
+    "town": "St Albans",
+    "source": "places: Luton, Bedfordshire; d. St Albans district, Herts"
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1885,
+    "type": "birth",
+    "placeText": "29 September 1885: Born in Luton.",
+    "town": "Luton",
+    "source": "29 September 1885: Born in Luton."
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "1891: Aged 5, at home on Manchester Street, Luton (census).",
+    "town": "Luton",
+    "source": "1891: Aged 5, at home on Manchester Street, Luton (census)."
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Aged 25, at home at Farley Lynches (census).",
+    "town": "Luton",
+    "source": "1911: Aged 25, at home at Farley Lynches (census)."
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "6 February 1958: An unnamed sister of Gwynne Williams was living at Harpenden; it may have been Dorothy, Gladys or Judith.",
+    "town": "Harpenden",
+    "source": "6 February 1958: An unnamed sister of Gwynne Williams was living at Harpenden; it may have been Dorothy, Gladys or Judith."
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire",
+    "town": "Luton",
+    "source": "places: Luton, Bedfordshire; d. Hampstead, London"
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1975,
+    "type": "death",
+    "placeText": "d. Hampstead, London",
+    "town": "Hampstead",
+    "source": "places: Luton, Bedfordshire; d. Hampstead, London"
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1891,
+    "type": "birth",
+    "placeText": "19 February 1891: Born in Luton.",
+    "town": "Luton",
+    "source": "19 February 1891: Born in Luton."
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "1891: Baby in the family home on Manchester Street, Luton (census).",
+    "town": "Luton",
+    "source": "1891: Baby in the family home on Manchester Street, Luton (census)."
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Aged 20, at home at Farley Lynches (census).",
+    "town": "Luton",
+    "source": "1911: Aged 20, at home at Farley Lynches (census)."
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "6 February 1958: An unnamed sister of Gwynne Williams was living at Harpenden; it may have been Dorothy, Gladys or Judith.",
+    "town": "Harpenden",
+    "source": "6 February 1958: An unnamed sister of Gwynne Williams was living at Harpenden; it may have been Dorothy, Gladys or Judith."
+  },
+  {
+    "personId": "meredyth_williams",
+    "name": "2nd Lt Meredyth Robert Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Farley Lynches, Luton",
+    "town": "Luton",
+    "source": "places: Farley Lynches, Luton; killed in France; buried Arras"
+  },
+  {
+    "personId": "meredyth_williams",
+    "name": "2nd Lt Meredyth Robert Owen Williams",
+    "side": "williams",
+    "year": 1917,
+    "type": "burial",
+    "placeText": "buried Arras",
+    "town": "Arras",
+    "source": "places: Farley Lynches, Luton; killed in France; buried Arras"
+  },
+  {
+    "personId": "meredyth_williams",
+    "name": "2nd Lt Meredyth Robert Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "birth",
+    "placeText": "April 1894: Born in Luton, youngest son of Herbert Owen Williams and Edith Jane Edwards.",
+    "town": "Luton",
+    "source": "April 1894: Born in Luton, youngest son of Herbert Owen Williams and Edith Jane Edwards."
+  },
+  {
+    "personId": "meredyth_williams",
+    "name": "2nd Lt Meredyth Robert Owen Williams",
+    "side": "williams",
+    "year": 1911,
+    "type": "residence",
+    "placeText": "1911: Schoolboy aged 16, living at Farley Lynches (census).",
+    "town": "Luton",
+    "source": "1911: Schoolboy aged 16, living at Farley Lynches (census)."
+  },
+  {
+    "personId": "meredyth_williams",
+    "name": "2nd Lt Meredyth Robert Owen Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "burial",
+    "placeText": "at Arras.",
+    "town": "Arras",
+    "source": "23 August 1919: Beds & Herts Saturday Telegraph mentioned his grave at Arras."
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax",
+    "town": "Halifax",
+    "source": "places: Halifax \u2192 North Bierley; 12 Acre Lane, Eccleshill (1917); Bradford \u2192 Herford, B.A.O.R. (1953) \u2192 Hatfield, Herts"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "North Bierley",
+    "town": "North Bierley",
+    "source": "places: Halifax \u2192 North Bierley; 12 Acre Lane, Eccleshill (1917); Bradford \u2192 Herford, B.A.O.R. (1953) \u2192 Hatfield, Herts"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1917,
+    "type": "residence",
+    "placeText": "12 Acre Lane, Eccleshill (1917)",
+    "town": "Eccleshill",
+    "source": "places: Halifax \u2192 North Bierley; 12 Acre Lane, Eccleshill (1917); Bradford \u2192 Herford, B.A.O.R. (1953) \u2192 Hatfield, Herts"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford",
+    "town": "Bradford",
+    "source": "places: Halifax \u2192 North Bierley; 12 Acre Lane, Eccleshill (1917); Bradford \u2192 Herford, B.A.O.R. (1953) \u2192 Hatfield, Herts"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1953,
+    "type": "residence",
+    "placeText": "Herford, B.A.O.R. (1953)",
+    "town": "Herford",
+    "source": "places: Halifax \u2192 North Bierley; 12 Acre Lane, Eccleshill (1917); Bradford \u2192 Herford, B.A.O.R. (1953) \u2192 Hatfield, Herts"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Hatfield, Herts",
+    "town": "Hatfield",
+    "source": "places: Halifax \u2192 North Bierley; 12 Acre Lane, Eccleshill (1917); Bradford \u2192 Herford, B.A.O.R. (1953) \u2192 Hatfield, Herts"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "May 1896: Born in Halifax, West Yorkshire, the son of George Edward Emerson and Mary Hannah Pickles; birth registered in the second quarter of 1896 (GRO 9a/479).",
+    "town": "Halifax",
+    "source": "May 1896: Born in Halifax, West Yorkshire, the son of George Edward Emerson and Mary Hannah Pickles; birth registered in the second quarter of 1896 (GRO 9a/479)."
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1927,
+    "type": "marriage",
+    "placeText": "Gladys Mary Hartley in the North Bierley district in the third quarter of 1927, and their daughter Jean Constance Emerson was born there in",
+    "town": "North Bierley",
+    "source": "He married Gladys Mary Hartley in the North Bierley district in the third quarter of 1927, and their daughter Jean Constance Emerson was born there in 1928."
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1953,
+    "type": "residence",
+    "placeText": "8 May 1953: With his wife, named as living at Herford, B.A.O.R., formerly of Bradford, in their only daughter Jean Constance's engagement notice (Yorkshire Post and Leeds Intellige",
+    "town": "Bradford",
+    "source": "8 May 1953: With his wife, named as living at Herford, B.A.O.R., formerly of Bradford, in their only daughter Jean Constance's engagement notice (Yorkshire Post and Leeds Intelligencer)."
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1962,
+    "type": "death",
+    "placeText": "at 40 Kirklands, Welwyn Garden City; death",
+    "town": "Welwyn Garden City",
+    "source": "2 April 1962: Died at 40 Kirklands, Welwyn Garden City; death registered in the Hatfield district in the second quarter of 1962, aged 65 (GRO 4b/35). Probate granted at Wakefield on 20 June 1962 to his widow Gladys Mary Emerson; effects \u00a31,611 14s 10d."
+  },
+  {
+    "personId": "gladys_mary_hartley",
+    "name": "Gladys Mary Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Idle, North Bierley (Bradford), West Yorkshire",
+    "town": "North Bierley",
+    "source": "places: Idle, North Bierley (Bradford), West Yorkshire"
+  },
+  {
+    "personId": "gladys_mary_hartley",
+    "name": "Gladys Mary Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Idle, North Bierley (Bradford), West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Idle, North Bierley (Bradford), West Yorkshire"
+  },
+  {
+    "personId": "gladys_mary_hartley",
+    "name": "Gladys Mary Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Idle, North Bierley (Bradford), West Yorkshire",
+    "town": "Idle",
+    "source": "places: Idle, North Bierley (Bradford), West Yorkshire"
+  },
+  {
+    "personId": "gladys_mary_hartley",
+    "name": "Gladys Mary Hartley",
+    "side": "emerson",
+    "year": 1895,
+    "type": "birth",
+    "placeText": "Gladys Mary Hartley was born in Idle, Bradford, in the second quarter of 1895 (GRO 9b/216; YorkshireBMD IDLE/68/70), the daughter of Albert George Hartley and Elizabeth Westwood.",
+    "town": "Idle",
+    "source": "Gladys Mary Hartley was born in Idle, Bradford, in the second quarter of 1895 (GRO 9b/216; YorkshireBMD IDLE/68/70), the daughter of Albert George Hartley and Elizabeth Westwood."
+  },
+  {
+    "personId": "gladys_mary_hartley",
+    "name": "Gladys Mary Hartley",
+    "side": "emerson",
+    "year": 1927,
+    "type": "marriage",
+    "placeText": "John Harold Emerson, MM, in the North Bierley district in the third quarter of 1927 (GRO 9b/41).",
+    "town": "North Bierley",
+    "source": "She married John Harold Emerson, MM, in the North Bierley district in the third quarter of 1927 (GRO 9b/41)."
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Idle, Bradford",
+    "town": "Bradford",
+    "source": "places: Idle, Bradford \u2192 Shipley (45 Moorhead Crescent), West Yorkshire"
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Idle, Bradford",
+    "town": "Idle",
+    "source": "places: Idle, Bradford \u2192 Shipley (45 Moorhead Crescent), West Yorkshire"
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Shipley (45 Moorhead Crescent), West Yorkshire",
+    "town": "Shipley",
+    "source": "places: Idle, Bradford \u2192 Shipley (45 Moorhead Crescent), West Yorkshire"
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "Luther Hartley was born in Idle, Bradford, in the last quarter of 1892 (GRO 9b/221; YorkshireBMD IDLE/65/74), the son of Albert George Hartley and Elizabeth Westwood and elder brot",
+    "town": "Idle",
+    "source": "Luther Hartley was born in Idle, Bradford, in the last quarter of 1892 (GRO 9b/221; YorkshireBMD IDLE/65/74), the son of Albert George Hartley and Elizabeth Westwood and elder brother of Gladys Mary Hartley."
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": 1949,
+    "type": "residence",
+    "placeText": "1949: Captain of Northcliffe Golf Club, Shipley; golf handicap of five.",
+    "town": "Shipley",
+    "source": "1949: Captain of Northcliffe Golf Club, Shipley; golf handicap of five."
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": 1950,
+    "type": "death",
+    "placeText": "in his office at Saltaire Mills, aged 58; home at 45 Moorhead Crescent, Shipley. The coro",
+    "town": "Saltaire",
+    "source": "9 November 1950: Collapsed and died in his office at Saltaire Mills, aged 58; home at 45 Moorhead Crescent, Shipley. The coroner was informed and a post-mortem examination was held."
+  },
+  {
+    "personId": "luther_hartley",
+    "name": "Luther Hartley",
+    "side": "emerson",
+    "year": 1950,
+    "type": "death",
+    "placeText": "in his office at Saltaire Mills, aged 58; home at 45 Moorhead Crescent, Shipley. The coro",
+    "town": "Shipley",
+    "source": "9 November 1950: Collapsed and died in his office at Saltaire Mills, aged 58; home at 45 Moorhead Crescent, Shipley. The coroner was informed and a post-mortem examination was held."
+  },
+  {
+    "personId": "doris_oddy",
+    "name": "Doris Oddy",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Wharfedale / Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Wharfedale / Bradford, West Yorkshire"
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London; Brampton Grove, London N.W.4 (1958); d. Dorchester, Dorset"
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "Brampton Grove, London N.W.4 (1958)",
+    "town": "Hampstead",
+    "source": "places: London; Brampton Grove, London N.W.4 (1958); d. Dorchester, Dorset"
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": 2003,
+    "type": "death",
+    "placeText": "d. Dorchester, Dorset",
+    "town": "Dorchester",
+    "source": "places: London; Brampton Grove, London N.W.4 (1958); d. Dorchester, Dorset"
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": 1916,
+    "type": "birth",
+    "placeText": "30 June 1916: Born in London, eldest son of Gwynne Evan Owen Williams and Cecily Mary Innes.",
+    "town": "London",
+    "source": "30 June 1916: Born in London, eldest son of Gwynne Evan Owen Williams and Cecily Mary Innes."
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": 1937,
+    "type": "residence",
+    "placeText": "1937: BSc, first-class honours in physiology, University College London.",
+    "town": "London",
+    "source": "1937: BSc, first-class honours in physiology, University College London."
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": 1944,
+    "type": "marriage",
+    "placeText": "Margaret 'Peggy' Lumsden in Birmingham.",
+    "town": "Birmingham",
+    "source": "1944: Married Margaret 'Peggy' Lumsden in Birmingham."
+  },
+  {
+    "personId": "sir_robert_williams",
+    "name": "Sir Robert Evan Owen Williams",
+    "side": "williams",
+    "year": 1944,
+    "type": "residence",
+    "placeText": "1944: Married Margaret 'Peggy' Lumsden in Birmingham.",
+    "town": "Birmingham",
+    "source": "1944: Married Margaret 'Peggy' Lumsden in Birmingham."
+  },
+  {
+    "personId": "peggy_lumsden",
+    "name": "Margaret 'Peggy' Lumsden",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Birmingham",
+    "town": "Birmingham",
+    "source": "places: Birmingham \u2192 London"
+  },
+  {
+    "personId": "peggy_lumsden",
+    "name": "Margaret 'Peggy' Lumsden",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: Birmingham \u2192 London"
+  },
+  {
+    "personId": "sir_david_williams",
+    "name": "Sir David Innes Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London; Harley House, Marylebone Road, London N.W.1 (1958)"
+  },
+  {
+    "personId": "sir_david_williams",
+    "name": "Sir David Innes Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "Harley House, Marylebone Road, London N.W.1 (1958)",
+    "town": "Marylebone",
+    "source": "places: London; Harley House, Marylebone Road, London N.W.1 (1958)"
+  },
+  {
+    "personId": "sir_david_williams",
+    "name": "Sir David Innes Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "birth",
+    "placeText": "12 June 1919: Born in London.",
+    "town": "London",
+    "source": "12 June 1919: Born in London."
+  },
+  {
+    "personId": "margaret_harding",
+    "name": "Margaret E. Harding",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London"
+  },
+  {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958)"
+  },
+  {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": 1950,
+    "type": "residence",
+    "placeText": "Calcutta, India (c. 1950\u201351)",
+    "town": "Calcutta",
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958)"
+  },
+  {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "Welwyn Garden City, Herts (1958)",
+    "town": "Welwyn Garden City",
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958)"
+  },
+  {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": 1953,
+    "type": "marriage",
+    "placeText": "Jean Constance Emerson in the last quarter of 1953 in Marylebone, London, joining the Williams and Emerson\u2013Hartley families.",
+    "town": "Marylebone",
+    "source": "He married Jean Constance Emerson in the last quarter of 1953 in Marylebone, London, joining the Williams and Emerson\u2013Hartley families."
+  },
+  {
+    "personId": "jean_constance_emerson",
+    "name": "Jean Constance Emerson",
+    "side": "joined",
+    "year": null,
+    "type": "residence",
+    "placeText": "North Bierley, West Yorkshire",
+    "town": "North Bierley",
+    "source": "places: North Bierley, West Yorkshire \u2192 London"
+  },
+  {
+    "personId": "jean_constance_emerson",
+    "name": "Jean Constance Emerson",
+    "side": "joined",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: North Bierley, West Yorkshire \u2192 London"
+  },
+  {
+    "personId": "jean_constance_emerson",
+    "name": "Jean Constance Emerson",
+    "side": "joined",
+    "year": 1953,
+    "type": "marriage",
+    "placeText": "John Meredith Williams in the last quarter of 1953 in Marylebone, London (GRO 5d/513), joining the Emerson\u2013Hartley line of Yorkshire with t",
+    "town": "Marylebone",
+    "source": "She married John Meredith Williams in the last quarter of 1953 in Marylebone, London (GRO 5d/513), joining the Emerson\u2013Hartley line of Yorkshire with the Williams line of Luton and London."
+  },
+  {
+    "personId": "betty_hartley",
+    "name": "Betty Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Bradford, West Yorkshire"
+  },
+  {
+    "personId": "betty_hartley",
+    "name": "Betty Hartley",
+    "side": "emerson",
+    "year": 1920,
+    "type": "birth",
+    "placeText": "Betty Hartley was born in Bradford in the second quarter of 1920 (GRO 9b/266), the elder daughter of Luther Hartley and Doris Oddy.",
+    "town": "Bradford",
+    "source": "Betty Hartley was born in Bradford in the second quarter of 1920 (GRO 9b/266), the elder daughter of Luther Hartley and Doris Oddy."
+  },
+  {
+    "personId": "betty_hartley",
+    "name": "Betty Hartley",
+    "side": "emerson",
+    "year": 1942,
+    "type": "marriage",
+    "placeText": "Raymond Kinsey in Bradford in the first quarter of 1942 (GRO 9b/193).",
+    "town": "Bradford",
+    "source": "She married Raymond Kinsey in Bradford in the first quarter of 1942 (GRO 9b/193)."
+  },
+  {
+    "personId": "raymond_kinsey",
+    "name": "Raymond Kinsey",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Bradford, West Yorkshire"
+  },
+  {
+    "personId": "raymond_kinsey",
+    "name": "Raymond Kinsey",
+    "side": "emerson",
+    "year": 1942,
+    "type": "marriage",
+    "placeText": "Betty Hartley in Bradford in the first quarter of 1942 (GRO 9b/193).",
+    "town": "Bradford",
+    "source": "Raymond Kinsey married Betty Hartley in Bradford in the first quarter of 1942 (GRO 9b/193)."
+  },
+  {
+    "personId": "joyce_hartley",
+    "name": "Joyce Hartley",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford",
+    "town": "Bradford",
+    "source": "places: Bradford \u2192 Worth Valley, West Yorkshire"
+  },
+  {
+    "personId": "joyce_hartley",
+    "name": "Joyce Hartley",
+    "side": "emerson",
+    "year": 1922,
+    "type": "birth",
+    "placeText": "Joyce Hartley was born in Bradford in the third quarter of 1922 (GRO 9b/177), the younger daughter of Luther Hartley and Doris Oddy and sister of Betty.",
+    "town": "Bradford",
+    "source": "Joyce Hartley was born in Bradford in the third quarter of 1922 (GRO 9b/177), the younger daughter of Luther Hartley and Doris Oddy and sister of Betty."
+  },
+  {
+    "personId": "martin_williams",
+    "name": "Martin Gwynne Williams",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London"
+  },
+  {
+    "personId": "mark_williams",
+    "name": "Mark J. Williams",
+    "side": "joined",
+    "year": null,
+    "type": "residence",
+    "placeText": "St Pancras, London",
+    "town": "St Pancras",
+    "source": "places: St Pancras, London"
+  },
+  {
+    "personId": "cecily_hennessy",
+    "name": "Cecily Jane Hennessy",
+    "side": "joined",
+    "year": null,
+    "type": "residence",
+    "placeText": "London",
+    "town": "London",
+    "source": "places: London"
+  },
+  {
+    "personId": "louis_emerson",
+    "name": "Louis Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Leicester Terrace, Manor Drive, Halifax",
+    "town": "Halifax",
+    "source": "places: Leicester Terrace, Manor Drive, Halifax \u2192 6 Parkside, Manor Heath Road, Halifax"
+  },
+  {
+    "personId": "louis_emerson",
+    "name": "Louis Emerson",
+    "side": "emerson",
+    "year": 1879,
+    "type": "baptism",
+    "placeText": "at Halifax.",
+    "town": "Halifax",
+    "source": "5 January 1879: Christened at Halifax."
+  },
+  {
+    "personId": "helen_fleming",
+    "name": "Helen Fleming",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Craigie Lea, Ovenden",
+    "town": "Ovenden",
+    "source": "places: Craigie Lea, Ovenden \u2192 6 Parkside, Manor Heath Road, Halifax; d. Harrogate"
+  },
+  {
+    "personId": "helen_fleming",
+    "name": "Helen Fleming",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "6 Parkside, Manor Heath Road, Halifax",
+    "town": "Halifax",
+    "source": "places: Craigie Lea, Ovenden \u2192 6 Parkside, Manor Heath Road, Halifax; d. Harrogate"
+  },
+  {
+    "personId": "helen_fleming",
+    "name": "Helen Fleming",
+    "side": "emerson",
+    "year": null,
+    "type": "death",
+    "placeText": "d. Harrogate",
+    "town": "Harrogate",
+    "source": "places: Craigie Lea, Ovenden \u2192 6 Parkside, Manor Heath Road, Halifax; d. Harrogate"
+  },
+  {
+    "personId": "helen_fleming",
+    "name": "Helen Fleming",
+    "side": "emerson",
+    "year": 1954,
+    "type": "death",
+    "placeText": "in a nursing home in Harrogate after a long illness, leaving two daughters.",
+    "town": "Harrogate",
+    "source": "5 December 1954: Died in a nursing home in Harrogate after a long illness, leaving two daughters."
+  },
+  {
+    "personId": "jean_emerson_louis",
+    "name": "Jean Emerson (daughter of Louis Emerson)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax, West Yorkshire (6 Parkside, Manor Heath Road)",
+    "town": "Halifax",
+    "source": "places: Halifax, West Yorkshire (6 Parkside, Manor Heath Road)"
+  },
+  {
+    "personId": "emerson_daughter_unnamed",
+    "name": "Unnamed daughter of Louis and Helen Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "6 Parkside, Manor Heath Road, Halifax",
+    "town": "Halifax",
+    "source": "places: 6 Parkside, Manor Heath Road, Halifax"
+  },
+  {
+    "personId": "annie_emerson",
+    "name": "Annie (Anne) Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "6 Leicester Terrace, Manor Drive, Halifax",
+    "town": "Halifax",
+    "source": "places: 6 Leicester Terrace, Manor Drive, Halifax"
+  },
+  {
+    "personId": "annie_emerson",
+    "name": "Annie (Anne) Emerson",
+    "side": "emerson",
+    "year": 1885,
+    "type": "baptism",
+    "placeText": "at Halifax.",
+    "town": "Halifax",
+    "source": "26 April 1885: Christened at Halifax."
+  },
+  {
+    "personId": "thomas_emerson_ls",
+    "name": "Thomas Emerson",
+    "side": "emerson",
+    "year": 1784,
+    "type": "birth",
+    "placeText": "West Ashby, Lincolnshire (birthplace)",
+    "town": "West Ashby",
+    "source": "places: West Ashby, Lincolnshire (birthplace) \u2192 Little Steeping, Lincolnshire"
+  },
+  {
+    "personId": "thomas_emerson_ls",
+    "name": "Thomas Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Little Steeping, Lincolnshire",
+    "town": "Little Steeping",
+    "source": "places: West Ashby, Lincolnshire (birthplace) \u2192 Little Steeping, Lincolnshire"
+  },
+  {
+    "personId": "thomas_emerson_ls",
+    "name": "Thomas Emerson",
+    "side": "emerson",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "1841: Thomas Emerson, 55, and Ellen, 45, at Little Steeping with Mary, 30, George, 15, and Thomas, 12.",
+    "town": "Little Steeping",
+    "source": "1841: Thomas Emerson, 55, and Ellen, 45, at Little Steeping with Mary, 30, George, 15, and Thomas, 12."
+  },
+  {
+    "personId": "thomas_emerson_ls",
+    "name": "Thomas Emerson",
+    "side": "emerson",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "1851: Thomas Emerson, 67, cottager, and Elenor, 60, at Little Steeping with grandson Thomas S Emerson, 7, born Sheffield, and George Emerson, 20.",
+    "town": "Little Steeping",
+    "source": "1851: Thomas Emerson, 67, cottager, and Elenor, 60, at Little Steeping with grandson Thomas S Emerson, 7, born Sheffield, and George Emerson, 20."
+  },
+  {
+    "personId": "eleanor_emerson",
+    "name": "Eleanor (Elenor) Emerson",
+    "side": "emerson",
+    "year": 1791,
+    "type": "birth",
+    "placeText": "Fulletby, Lincolnshire (birthplace)",
+    "town": "Fulletby",
+    "source": "places: Fulletby, Lincolnshire (birthplace) \u2192 Little Steeping, Lincolnshire"
+  },
+  {
+    "personId": "eleanor_emerson",
+    "name": "Eleanor (Elenor) Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Little Steeping, Lincolnshire",
+    "town": "Little Steeping",
+    "source": "places: Fulletby, Lincolnshire (birthplace) \u2192 Little Steeping, Lincolnshire"
+  },
+  {
+    "personId": "eleanor_emerson",
+    "name": "Eleanor (Elenor) Emerson",
+    "side": "emerson",
+    "year": 1841,
+    "type": "residence",
+    "placeText": "1841: Ellen Emerson, 45, at Little Steeping.",
+    "town": "Little Steeping",
+    "source": "1841: Ellen Emerson, 45, at Little Steeping."
+  },
+  {
+    "personId": "eleanor_emerson",
+    "name": "Eleanor (Elenor) Emerson",
+    "side": "emerson",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "1851: Elenor Emerson, 60, at Little Steeping with her husband Thomas and grandson Thomas S Emerson.",
+    "town": "Little Steeping",
+    "source": "1851: Elenor Emerson, 60, at Little Steeping with her husband Thomas and grandson Thomas S Emerson."
+  },
+  {
+    "personId": "mary_emerson",
+    "name": "Mary Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Little Steeping, Lincolnshire",
+    "town": "Little Steeping",
+    "source": "places: Little Steeping, Lincolnshire; Sheffield (1843)"
+  },
+  {
+    "personId": "mary_emerson",
+    "name": "Mary Emerson",
+    "side": "emerson",
+    "year": 1843,
+    "type": "residence",
+    "placeText": "Sheffield (1843)",
+    "town": "Sheffield",
+    "source": "places: Little Steeping, Lincolnshire; Sheffield (1843)"
+  },
+  {
+    "personId": "edward_millward",
+    "name": "Edward Millward (Milward)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Kidderminster, Worcestershire",
+    "town": "Kidderminster",
+    "source": "places: Kidderminster, Worcestershire \u2192 Halifax, West Yorkshire"
+  },
+  {
+    "personId": "edward_millward",
+    "name": "Edward Millward (Milward)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Kidderminster, Worcestershire \u2192 Halifax, West Yorkshire"
+  },
+  {
+    "personId": "edward_millward",
+    "name": "Edward Millward (Milward)",
+    "side": "emerson",
+    "year": 1829,
+    "type": "marriage",
+    "placeText": "Harvington, Worcestershire (Roman Catholic).",
+    "town": "Harvington",
+    "source": "26 February 1829: Married Jane Cronan at Harvington, Worcestershire (Roman Catholic)."
+  },
+  {
+    "personId": "edward_millward",
+    "name": "Edward Millward (Milward)",
+    "side": "emerson",
+    "year": null,
+    "type": "birth",
+    "placeText": "1851: Carpet weaver, 44, born Kidderminster, living in Halifax with wife Jane and children including Christianna, 7.",
+    "town": "Kidderminster",
+    "source": "1851: Carpet weaver, 44, born Kidderminster, living in Halifax with wife Jane and children including Christianna, 7."
+  },
+  {
+    "personId": "edward_millward",
+    "name": "Edward Millward (Milward)",
+    "side": "emerson",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "1851: Carpet weaver, 44, born Kidderminster, living in Halifax with wife Jane and children including Christianna, 7.",
+    "town": "Halifax",
+    "source": "1851: Carpet weaver, 44, born Kidderminster, living in Halifax with wife Jane and children including Christianna, 7."
+  },
+  {
+    "personId": "edward_millward",
+    "name": "Edward Millward (Milward)",
+    "side": "emerson",
+    "year": 1882,
+    "type": "burial",
+    "placeText": "23 May 1882 at Halifax General Cemetery; carpet weaver.",
+    "town": "Halifax",
+    "source": "21 May 1882: Died aged 77; buried 23 May 1882 at Halifax General Cemetery; carpet weaver."
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Limerick, Ireland",
+    "town": "Limerick",
+    "source": "places: Limerick, Ireland \u2192 Harvington and Kidderminster, Worcestershire \u2192 Halifax, West Yorkshire"
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Harvington and Kidderminster, Worcestershire",
+    "town": "Kidderminster",
+    "source": "places: Limerick, Ireland \u2192 Harvington and Kidderminster, Worcestershire \u2192 Halifax, West Yorkshire"
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Harvington and Kidderminster, Worcestershire",
+    "town": "Harvington",
+    "source": "places: Limerick, Ireland \u2192 Harvington and Kidderminster, Worcestershire \u2192 Halifax, West Yorkshire"
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Limerick, Ireland \u2192 Harvington and Kidderminster, Worcestershire \u2192 Halifax, West Yorkshire"
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": 1803,
+    "type": "birth",
+    "placeText": "Born in Limerick, Ireland.",
+    "town": "Limerick",
+    "source": "Born in Limerick, Ireland."
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": 1829,
+    "type": "marriage",
+    "placeText": "Harvington, Worcestershire.",
+    "town": "Harvington",
+    "source": "26 February 1829: Married Edward Millward at Harvington, Worcestershire."
+  },
+  {
+    "personId": "jane_cronin",
+    "name": "Jane Cronin (Cronan)",
+    "side": "emerson",
+    "year": 1851,
+    "type": "residence",
+    "placeText": "1851: Jane Millward, 48, born Limerick, in Halifax.",
+    "town": "Halifax",
+    "source": "1851: Jane Millward, 48, born Limerick, in Halifax."
+  },
+  {
+    "personId": "joseph_emerson_s",
+    "name": "Joseph Emerson",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Halifax, West Yorkshire"
+  },
+  {
+    "personId": "joseph_emerson_s",
+    "name": "Joseph Emerson",
+    "side": "emerson",
+    "year": 1873,
+    "type": "birth",
+    "placeText": "Born about 1873\u201374 in Halifax.",
+    "town": "Halifax",
+    "source": "Born about 1873\u201374 in Halifax."
+  },
+  {
+    "personId": "joseph_emerson_s",
+    "name": "Joseph Emerson",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "1891: Merchant's assistant, aged 17, at 9 Brunswick Street, Halifax.",
+    "town": "Halifax",
+    "source": "1891: Merchant's assistant, aged 17, at 9 Brunswick Street, Halifax."
+  },
+  {
+    "personId": "joseph_emerson_s",
+    "name": "Joseph Emerson",
+    "side": "emerson",
+    "year": 1901,
+    "type": "residence",
+    "placeText": "1901: Aged 27, living with his parents in Halifax.",
+    "town": "Halifax",
+    "source": "1901: Aged 27, living with his parents in Halifax."
+  },
+  {
+    "personId": "thomas_emerson_jr",
+    "name": "Thomas Emerson (son of Thomas Simpson Emerson)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Halifax, West Yorkshire",
+    "town": "Halifax",
+    "source": "places: Halifax, West Yorkshire"
+  },
+  {
+    "personId": "thomas_emerson_jr",
+    "name": "Thomas Emerson (son of Thomas Simpson Emerson)",
+    "side": "emerson",
+    "year": 1878,
+    "type": "birth",
+    "placeText": "Born about 1878 in Halifax.",
+    "town": "Halifax",
+    "source": "Born about 1878 in Halifax."
+  },
+  {
+    "personId": "thomas_emerson_jr",
+    "name": "Thomas Emerson (son of Thomas Simpson Emerson)",
+    "side": "emerson",
+    "year": 1891,
+    "type": "residence",
+    "placeText": "1891: Aged 13, living with his parents in Halifax.",
+    "town": "Halifax",
+    "source": "1891: Aged 13, living with his parents in Halifax."
+  },
+  {
+    "personId": "william_westwood_sr",
+    "name": "William Westwood (senior)",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Bradford, West Yorkshire; possibly Rylstone, Yorkshire"
+  },
+  {
+    "personId": "william_westwood_sr",
+    "name": "William Westwood (senior)",
+    "side": "emerson",
+    "year": 1814,
+    "type": "marriage",
+    "placeText": "Gargrave, Yorkshire.",
+    "town": "Gargrave",
+    "source": "4 May 1814: William Westwood married Elizabeth Laycock at Gargrave, Yorkshire."
+  },
+  {
+    "personId": "elizabeth_laycock",
+    "name": "Elizabeth Laycock",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Gargrave, Yorkshire",
+    "town": "Gargrave",
+    "source": "places: Gargrave, Yorkshire \u2192 Bradford, West Yorkshire"
+  },
+  {
+    "personId": "elizabeth_laycock",
+    "name": "Elizabeth Laycock",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Gargrave, Yorkshire \u2192 Bradford, West Yorkshire"
+  },
+  {
+    "personId": "elizabeth_laycock",
+    "name": "Elizabeth Laycock",
+    "side": "emerson",
+    "year": 1814,
+    "type": "marriage",
+    "placeText": "Gargrave.",
+    "town": "Gargrave",
+    "source": "4 May 1814: Married William Westwood at Gargrave."
+  },
+  {
+    "personId": "hannah_crowther",
+    "name": "Hannah Crowther",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill, Bradford, West Yorkshire",
+    "town": "Eccleshill",
+    "source": "places: Eccleshill, Bradford, West Yorkshire"
+  },
+  {
+    "personId": "hannah_crowther",
+    "name": "Hannah Crowther",
+    "side": "emerson",
+    "year": null,
+    "type": "residence",
+    "placeText": "Eccleshill, Bradford, West Yorkshire",
+    "town": "Bradford",
+    "source": "places: Eccleshill, Bradford, West Yorkshire"
+  },
+  {
+    "personId": "frances_edwards",
+    "name": "Frances J. Edwards",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Brecon, Brecknockshire",
+    "town": "Brecon",
+    "source": "places: Brecon, Brecknockshire \u2192 Luton, Bedfordshire (1871, 1881)"
+  },
+  {
+    "personId": "frances_edwards",
+    "name": "Frances J. Edwards",
+    "side": "williams",
+    "year": 1871,
+    "type": "residence",
+    "placeText": "Luton, Bedfordshire (1871, 1881)",
+    "town": "Luton",
+    "source": "places: Brecon, Brecknockshire \u2192 Luton, Bedfordshire (1871, 1881)"
+  },
+  {
+    "personId": "frances_edwards",
+    "name": "Frances J. Edwards",
+    "side": "williams",
+    "year": 1851,
+    "type": "birth",
+    "placeText": "1851: Born in Brecon; birth registered in the third quarter of 1851. Probably baptised 19 September 1851.",
+    "town": "Brecon",
+    "source": "1851: Born in Brecon; birth registered in the third quarter of 1851. Probably baptised 19 September 1851."
+  },
+  {
+    "personId": "frances_edwards",
+    "name": "Frances J. Edwards",
+    "side": "williams",
+    "year": 1861,
+    "type": "residence",
+    "placeText": "1861: Aged 9, on High Street, Brecon, with her parents and sisters Edith and Emily.",
+    "town": "Brecon",
+    "source": "1861: Aged 9, on High Street, Brecon, with her parents and sisters Edith and Emily."
+  },
+  {
+    "personId": "frances_edwards",
+    "name": "Frances J. Edwards",
+    "side": "williams",
+    "year": 1881,
+    "type": "residence",
+    "placeText": "1881: Aged 29, living with Evan Owen and Emma Williams in Luton, recorded as a cousin.",
+    "town": "Luton",
+    "source": "1881: Aged 29, living with Evan Owen and Emma Williams in Luton, recorded as a cousin."
+  },
+  {
+    "personId": "emily_edwards",
+    "name": "Emily J. Edwards",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Brecon, Brecknockshire",
+    "town": "Brecon",
+    "source": "places: Brecon, Brecknockshire"
+  },
+  {
+    "personId": "emily_edwards",
+    "name": "Emily J. Edwards",
+    "side": "williams",
+    "year": 1857,
+    "type": "birth",
+    "placeText": "Born about 1857 in Brecon.",
+    "town": "Brecon",
+    "source": "Born about 1857 in Brecon."
+  },
+  {
+    "personId": "emily_edwards",
+    "name": "Emily J. Edwards",
+    "side": "williams",
+    "year": 1861,
+    "type": "residence",
+    "placeText": "1861: Aged 4, on High Street, Brecon, with her parents and sisters Frances and Edith.",
+    "town": "Brecon",
+    "source": "1861: Aged 4, on High Street, Brecon, with her parents and sisters Frances and Edith."
+  },
+  {
+    "personId": "charles_innes",
+    "name": "Charles Innes",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Ballifeary, Inverness, Scotland",
+    "town": "Inverness",
+    "source": "places: Ballifeary, Inverness, Scotland"
+  },
+  {
+    "personId": "constance_jane_andrew",
+    "name": "Constance Jane Andrew (Innes)",
+    "side": "williams",
+    "year": 1855,
+    "type": "birth",
+    "placeText": "Deptford, London (birthplace)",
+    "town": "Deptford",
+    "source": "places: Deptford, London (birthplace) \u2192 Inverness, Scotland \u2192 Kensington, London (1901)"
+  },
+  {
+    "personId": "constance_jane_andrew",
+    "name": "Constance Jane Andrew (Innes)",
+    "side": "williams",
+    "year": null,
+    "type": "residence",
+    "placeText": "Inverness, Scotland",
+    "town": "Inverness",
+    "source": "places: Deptford, London (birthplace) \u2192 Inverness, Scotland \u2192 Kensington, London (1901)"
+  },
+  {
+    "personId": "constance_jane_andrew",
+    "name": "Constance Jane Andrew (Innes)",
+    "side": "williams",
+    "year": 1901,
+    "type": "residence",
+    "placeText": "Kensington, London (1901)",
+    "town": "Kensington",
+    "source": "places: Deptford, London (birthplace) \u2192 Inverness, Scotland \u2192 Kensington, London (1901)"
+  },
+  {
+    "personId": "robert_edwards",
+    "name": "Robert Edwards",
+    "side": "williams",
+    "year": 1864,
+    "type": "probate",
+    "placeText": "the Town of Brecon",
+    "town": "Brecon",
+    "source": "- Robert Edwards, draper, of the Town of Brecon, died 14 September 1864 at Brecon. Administration 5 December 1864, granted at Hereford to Jane Edwards of Brecon, widow, the relict. Effects under \u00a37,000. (pages 001990/001991, read from the page image)"
+  },
+  {
+    "personId": "jane_williams_edwards",
+    "name": "Jane Williams",
+    "side": "williams",
+    "year": 1873,
+    "type": "probate",
+    "placeText": "Brecon, widow",
+    "town": "Brecon",
+    "source": "- Jane Edwards of Brecon, widow, died 20 July 1873. Will proved at the Principal Registry 5 December 1873 by Evan Owen Williams of Luton, builder, one of the executors according to the tenor. Effects under \u00a34,000. (001382)"
+  },
+  {
+    "personId": "jane_williams_edwards",
+    "name": "Jane Williams",
+    "side": "williams",
+    "year": 1873,
+    "type": "residence",
+    "placeText": "Brecon, widow",
+    "town": "Brecon",
+    "source": "- Jane Edwards of Brecon, widow, died 20 July 1873. Will proved at the Principal Registry 5 December 1873 by Evan Owen Williams of Luton, builder, one of the executors according to the tenor. Effects under \u00a34,000. (001382)"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1873,
+    "type": "residence",
+    "placeText": "Luton, builder",
+    "town": "Luton",
+    "source": "- Jane Edwards of Brecon, widow, died 20 July 1873. Will proved at the Principal Registry 5 December 1873 by Evan Owen Williams of Luton, builder, one of the executors according to the tenor. Effects under \u00a34,000. (001382)"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1886,
+    "type": "probate",
+    "placeText": "Luton, builder's merchant, late of St Mary's Villa, Villa Road, St Leonard's, Sussex",
+    "town": "St Leonards-on-Sea",
+    "source": "- Evan Owen Williams, formerly of Luton, builder's merchant, late of St Mary's Villa, Villa Road, St Leonard's, Sussex, died 16 December 1886 at St Leonard's. Will proved 18 January 1887 at the Principal Registry by Herbert Owen Williams of New Bedford Road, Luton, builder's merc"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1886,
+    "type": "probate",
+    "placeText": "Luton, builder's merchant, late of St Mary's Villa, Villa Road, St Leonard's, Sussex",
+    "town": "Luton",
+    "source": "- Evan Owen Williams, formerly of Luton, builder's merchant, late of St Mary's Villa, Villa Road, St Leonard's, Sussex, died 16 December 1886 at St Leonard's. Will proved 18 January 1887 at the Principal Registry by Herbert Owen Williams of New Bedford Road, Luton, builder's merc"
+  },
+  {
+    "personId": "evan_owen_williams",
+    "name": "Evan Owen Williams",
+    "side": "williams",
+    "year": 1886,
+    "type": "death",
+    "placeText": "St Leonard's",
+    "town": "St Leonards-on-Sea",
+    "source": "- Evan Owen Williams, formerly of Luton, builder's merchant, late of St Mary's Villa, Villa Road, St Leonard's, Sussex, died 16 December 1886 at St Leonard's. Will proved 18 January 1887 at the Principal Registry by Herbert Owen Williams of New Bedford Road, Luton, builder's merc"
+  },
+  {
+    "personId": "alfred_williams_1832",
+    "name": "Alfred Williams",
+    "side": "williams",
+    "year": 1886,
+    "type": "residence",
+    "placeText": "17 Onslow Gardens, South Kensington",
+    "town": "Kensington",
+    "source": "- Evan Owen Williams, formerly of Luton, builder's merchant, late of St Mary's Villa, Villa Road, St Leonard's, Sussex, died 16 December 1886 at St Leonard's. Will proved 18 January 1887 at the Principal Registry by Herbert Owen Williams of New Bedford Road, Luton, builder's merc"
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": 1890,
+    "type": "probate",
+    "placeText": "29 Park Street West, Luton, widow",
+    "town": "Luton",
+    "source": "- Emma Williams of 29 Park Street West, Luton, widow, died 2 May 1890. Administration Northampton 13 June 1890 to Herbert Owen Williams of New Bedford Road, Luton, builder's merchant, the son and only next of kin. Effects \u00a3805 4s. (007242)"
+  },
+  {
+    "personId": "emma_waters",
+    "name": "Emma Waters",
+    "side": "williams",
+    "year": 1890,
+    "type": "residence",
+    "placeText": "29 Park Street West, Luton",
+    "town": "Luton",
+    "source": "- Emma Williams of 29 Park Street West, Luton, widow, died 2 May 1890. Administration Northampton 13 June 1890 to Herbert Owen Williams of New Bedford Road, Luton, builder's merchant, the son and only next of kin. Effects \u00a3805 4s. (007242)"
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1890,
+    "type": "residence",
+    "placeText": "New Bedford Road, Luton",
+    "town": "Luton",
+    "source": "- Emma Williams of 29 Park Street West, Luton, widow, died 2 May 1890. Administration Northampton 13 June 1890 to Herbert Owen Williams of New Bedford Road, Luton, builder's merchant, the son and only next of kin. Effects \u00a3805 4s. (007242)"
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "probate",
+    "placeText": "1 Holland Villas Road, Kensington, spinster",
+    "town": "Kensington",
+    "source": "- Cecilia Williams of 1 Holland Villas Road, Kensington, spinster, died 29 July 1919. Probate London 2 January 1920 to Owen Wyatt Williams, chartered accountant, and Henry Owen Williams OBE, retired civil servant. (002915)"
+  },
+  {
+    "personId": "cecilia_williams_1829",
+    "name": "Cecilia Williams",
+    "side": "williams",
+    "year": 1919,
+    "type": "residence",
+    "placeText": "1 Holland Villas Road, Kensington",
+    "town": "Kensington",
+    "source": "- Cecilia Williams of 1 Holland Villas Road, Kensington, spinster, died 29 July 1919. Probate London 2 January 1920 to Owen Wyatt Williams, chartered accountant, and Henry Owen Williams OBE, retired civil servant. (002915)"
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1931,
+    "type": "probate",
+    "placeText": "Farley Lynches, Farley Hill, Luton",
+    "town": "Luton",
+    "source": "- Herbert Owen Williams of Farley Lynches, Farley Hill, Luton, died 19 May 1931. Probate London 11 December 1931 to Gwynne Evan Owen Williams, surgeon. Effects \u00a3117,671 9s 5d."
+  },
+  {
+    "personId": "herbert_owen_williams",
+    "name": "Herbert Owen Williams",
+    "side": "williams",
+    "year": 1931,
+    "type": "residence",
+    "placeText": "Farley Lynches, Farley Hill",
+    "town": "Luton",
+    "source": "- Herbert Owen Williams of Farley Lynches, Farley Hill, Luton, died 19 May 1931. Probate London 11 December 1931 to Gwynne Evan Owen Williams, surgeon. Effects \u00a3117,671 9s 5d."
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": 1931,
+    "type": "probate",
+    "placeText": "Farley Lynches, Farley Hill, Luton, widow",
+    "town": "Luton",
+    "source": "- Edith Jane Williams of Farley Lynches, Farley Hill, Luton, widow, died 28 June 1931. Probate London 11 December 1931 to Gwynne Evan Owen Williams and Dorothy Frances Williams, spinster. Effects \u00a35,806 17s. (003906, read from the page image)"
+  },
+  {
+    "personId": "edith_jane_edwards",
+    "name": "Edith Jane Edwards",
+    "side": "williams",
+    "year": 1931,
+    "type": "residence",
+    "placeText": "Farley Lynches, Farley Hill",
+    "town": "Luton",
+    "source": "- Edith Jane Williams of Farley Lynches, Farley Hill, Luton, widow, died 28 June 1931. Probate London 11 December 1931 to Gwynne Evan Owen Williams and Dorothy Frances Williams, spinster. Effects \u00a35,806 17s. (003906, read from the page image)"
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "probate",
+    "placeText": "The Old Cottage, Kimpton, Hitchin",
+    "town": "Hitchin",
+    "source": "- Gwynne Evan Owen Williams of The Old Cottage, Kimpton, Hitchin, died 3 February 1958 at University College Hospital. Probate Oxford 15 August 1958 to Robert Evan Owen Williams. (009360)"
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "probate",
+    "placeText": "The Old Cottage, Kimpton, Hitchin",
+    "town": "Kimpton",
+    "source": "- Gwynne Evan Owen Williams of The Old Cottage, Kimpton, Hitchin, died 3 February 1958 at University College Hospital. Probate Oxford 15 August 1958 to Robert Evan Owen Williams. (009360)"
+  },
+  {
+    "personId": "gwynne_williams",
+    "name": "Gwynne Evan Owen Williams",
+    "side": "williams",
+    "year": 1958,
+    "type": "residence",
+    "placeText": "The Old Cottage, Kimpton",
+    "town": "Kimpton",
+    "source": "- Gwynne Evan Owen Williams of The Old Cottage, Kimpton, Hitchin, died 3 February 1958 at University College Hospital. Probate Oxford 15 August 1958 to Robert Evan Owen Williams. (009360)"
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1968,
+    "type": "probate",
+    "placeText": "Benslow Nursing Home, Hitchin",
+    "town": "Hitchin",
+    "source": "- Dorothy Frances Williams of Benslow Nursing Home, Hitchin, died 13 March 1968. Probate Oxford 17 October 1968. (006792)"
+  },
+  {
+    "personId": "dorothy_frances_williams",
+    "name": "Dorothy Frances Williams",
+    "side": "williams",
+    "year": 1968,
+    "type": "residence",
+    "placeText": "Benslow Nursing Home, Hitchin",
+    "town": "Hitchin",
+    "source": "- Dorothy Frances Williams of Benslow Nursing Home, Hitchin, died 13 March 1968. Probate Oxford 17 October 1968. (006792)"
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1975,
+    "type": "probate",
+    "placeText": "4 Primrose Hill Studios, Fitzroy Road, St Pancras",
+    "town": "St Pancras",
+    "source": "- Judith Mary Owen Williams of 4 Primrose Hill Studios, Fitzroy Road, St Pancras, died 1 July 1975. Probate Oxford 1 October 1975. Effects \u00a3149,839. (009825)"
+  },
+  {
+    "personId": "judith_mary_owen_williams",
+    "name": "Judith Mary Owen Williams",
+    "side": "williams",
+    "year": 1975,
+    "type": "residence",
+    "placeText": "4 Primrose Hill Studios, Fitzroy Road",
+    "town": "St Pancras",
+    "source": "- Judith Mary Owen Williams of 4 Primrose Hill Studios, Fitzroy Road, St Pancras, died 1 July 1975. Probate Oxford 1 October 1975. Effects \u00a3149,839. (009825)"
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1908,
+    "type": "probate",
+    "placeText": "6 Leicester Terrace, Manor Drive, Halifax, gentleman",
+    "town": "Halifax",
+    "source": "- Thomas Simpson Emerson of 6 Leicester Terrace, Manor Drive, Halifax, gentleman, died 6 April 1908. Probate Wakefield 18 May 1908 to Christiana Emerson, widow, Joseph Emerson, post office clerk, and Thomas Emerson, colliery clerk. (000606)"
+  },
+  {
+    "personId": "thomas_s_emerson",
+    "name": "Thomas Simpson Emerson",
+    "side": "emerson",
+    "year": 1908,
+    "type": "residence",
+    "placeText": "6 Leicester Terrace, Manor Drive",
+    "town": "Halifax",
+    "source": "- Thomas Simpson Emerson of 6 Leicester Terrace, Manor Drive, Halifax, gentleman, died 6 April 1908. Probate Wakefield 18 May 1908 to Christiana Emerson, widow, Joseph Emerson, post office clerk, and Thomas Emerson, colliery clerk. (000606)"
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1925,
+    "type": "probate",
+    "placeText": "6 Leicester Terrace, widow",
+    "town": "Halifax",
+    "source": "- Christiana Emerson of 6 Leicester Terrace, widow, died 4 February 1925. Probate London 24 April 1925 to Anne Emerson, spinster, and Louis Emerson, manufacturer. Effects \u00a31,550 0s 8d. (000963)"
+  },
+  {
+    "personId": "christiana_millward",
+    "name": "Christiana Millward",
+    "side": "emerson",
+    "year": 1925,
+    "type": "residence",
+    "placeText": "6 Leicester Terrace, widow",
+    "town": "Halifax",
+    "source": "- Christiana Emerson of 6 Leicester Terrace, widow, died 4 February 1925. Probate London 24 April 1925 to Anne Emerson, spinster, and Louis Emerson, manufacturer. Effects \u00a31,550 0s 8d. (000963)"
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": 1943,
+    "type": "probate",
+    "placeText": "184 Bloomfield Road, Blackpool, widow",
+    "town": "Blackpool",
+    "source": "- Mary Hannah Emerson of 184 Bloomfield Road, Blackpool, widow, died 17 January 1943 at Victoria Hospital, Blackpool. Administration Llandudno 31 March 1943 to John Harold Emerson, flight lieutenant, RAF. Effects \u00a3212 5s 6d. (001493)"
+  },
+  {
+    "personId": "mary_hannah_pickles",
+    "name": "Mary Hannah Pickles",
+    "side": "emerson",
+    "year": 1943,
+    "type": "residence",
+    "placeText": "184 Bloomfield Road, Blackpool",
+    "town": "Blackpool",
+    "source": "- Mary Hannah Emerson of 184 Bloomfield Road, Blackpool, widow, died 17 January 1943 at Victoria Hospital, Blackpool. Administration Llandudno 31 March 1943 to John Harold Emerson, flight lieutenant, RAF. Effects \u00a3212 5s 6d. (001493)"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1962,
+    "type": "probate",
+    "placeText": "40 Kirklands, Welwyn Garden City",
+    "town": "Welwyn Garden City",
+    "source": "- John Harold Emerson of 40 Kirklands, Welwyn Garden City, died 2 April 1962. Probate Wakefield 20 June 1962 to Gladys Mary Emerson, widow. Effects \u00a31,611 14s 10d. (002910)"
+  },
+  {
+    "personId": "john_harold_emerson",
+    "name": "John Harold Emerson, M.M.",
+    "side": "emerson",
+    "year": 1962,
+    "type": "residence",
+    "placeText": "40 Kirklands, Welwyn Garden City",
+    "town": "Welwyn Garden City",
+    "source": "- John Harold Emerson of 40 Kirklands, Welwyn Garden City, died 2 April 1962. Probate Wakefield 20 June 1962 to Gladys Mary Emerson, widow. Effects \u00a31,611 14s 10d. (002910)"
+  },
+  {
+    "personId": "helen_fleming",
+    "name": "Helen Fleming",
+    "side": "emerson",
+    "year": 1954,
+    "type": "probate",
+    "placeText": "6 Parkside, Manor Heath Road, Halifax, wife of Louis Emerson",
+    "town": "Halifax",
+    "source": "- Helen Emerson of 6 Parkside, Manor Heath Road, Halifax, wife of Louis Emerson, died 5 December 1954 at Cavendish Nursing Home, Harrogate. Probate Wakefield 7 January 1955 to Helen Jean Fleming Emerson, spinster. Effects \u00a37,006 14s 7d. (002169)"
+  },
+  {
+    "personId": "helen_fleming",
+    "name": "Helen Fleming",
+    "side": "emerson",
+    "year": 1954,
+    "type": "residence",
+    "placeText": "6 Parkside, Manor Heath Road",
+    "town": "Halifax",
+    "source": "- Helen Emerson of 6 Parkside, Manor Heath Road, Halifax, wife of Louis Emerson, died 5 December 1954 at Cavendish Nursing Home, Harrogate. Probate Wakefield 7 January 1955 to Helen Jean Fleming Emerson, spinster. Effects \u00a37,006 14s 7d. (002169)"
+  },
+  {
+    "personId": "elizabeth_westwood",
+    "name": "Elizabeth Westwood",
+    "side": "emerson",
+    "year": 1937,
+    "type": "probate",
+    "placeText": "Creskeld, Moss Lane, Pinner, wife of Albert George Hartley",
+    "town": "Pinner",
+    "source": "- Elizabeth Hartley of Creskeld, Moss Lane, Pinner, wife of Albert George Hartley, died 5 March 1937. Probate London 13 April 1937 to Albert George Hartley, salesman. Effects \u00a3761 17s. (001864)"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1942,
+    "type": "probate",
+    "placeText": "80 Park Road, Low Moor, Bradford",
+    "town": "Bradford",
+    "source": "- Albert George Hartley of 80 Park Road, Low Moor, Bradford, died 9 March 1942. Probate Llandudno 1 June 1942 to Luther Hartley, dyer, and Gladys Mary Emerson (wife of John Harold Emerson). Effects \u00a34,085 16s 9d. (002113)"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1942,
+    "type": "probate",
+    "placeText": "80 Park Road, Low Moor, Bradford",
+    "town": "Low Moor",
+    "source": "- Albert George Hartley of 80 Park Road, Low Moor, Bradford, died 9 March 1942. Probate Llandudno 1 June 1942 to Luther Hartley, dyer, and Gladys Mary Emerson (wife of John Harold Emerson). Effects \u00a34,085 16s 9d. (002113)"
+  },
+  {
+    "personId": "albert_george_hartley",
+    "name": "Albert George Hartley",
+    "side": "emerson",
+    "year": 1942,
+    "type": "residence",
+    "placeText": "80 Park Road, Low Moor",
+    "town": "Low Moor",
+    "source": "- Albert George Hartley of 80 Park Road, Low Moor, Bradford, died 9 March 1942. Probate Llandudno 1 June 1942 to Luther Hartley, dyer, and Gladys Mary Emerson (wife of John Harold Emerson). Effects \u00a34,085 16s 9d. (002113)"
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": 1915,
+    "type": "probate",
+    "placeText": "Gate House, Bolton, Bradford, widow",
+    "town": "Bolton",
+    "source": "- Mary Westwood of Gate House, Bolton, Bradford, widow, died 2 June 1915. Probate London 8 November 1915 to Joseph Arthur Hopkinson, milk dealer, and Albert George Hartley, salesman. Effects \u00a3571 1s 8d (OCR reads \u00a357 1s 8d; the figure was not checked against the image). (002554)"
+  },
+  {
+    "personId": "mary_crowther",
+    "name": "Mary Crowther",
+    "side": "emerson",
+    "year": 1915,
+    "type": "residence",
+    "placeText": "Gate House, Bolton",
+    "town": "Bolton",
+    "source": "- Mary Westwood of Gate House, Bolton, Bradford, widow, died 2 June 1915. Probate London 8 November 1915 to Joseph Arthur Hopkinson, milk dealer, and Albert George Hartley, salesman. Effects \u00a3571 1s 8d (OCR reads \u00a357 1s 8d; the figure was not checked against the image). (002554)"
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1971,
+    "type": "probate",
+    "placeText": "4 Primrose Hill Studios, Fitzroy Road, St Pancras, London",
+    "town": "St Pancras",
+    "source": "- Gladys Myfanwy Williams of 4 Primrose Hill Studios, Fitzroy Road, St Pancras, London, died 24 November 1971. Probate Oxford 7 February 1972. Effects \u00a316,069 7s. (006691, read from the page image; the same address is given for her sister Judith in 1975)"
+  },
+  {
+    "personId": "gladys_myfanwy_williams",
+    "name": "Gladys Myfanwy Williams",
+    "side": "williams",
+    "year": 1971,
+    "type": "residence",
+    "placeText": "4 Primrose Hill Studios, Fitzroy Road",
+    "town": "St Pancras",
+    "source": "- Gladys Myfanwy Williams of 4 Primrose Hill Studios, Fitzroy Road, St Pancras, London, died 24 November 1971. Probate Oxford 7 February 1972. Effects \u00a316,069 7s. (006691, read from the page image; the same address is given for her sister Judith in 1975)"
+  }
+]

@@ -13,6 +13,7 @@ export function siteBar() {
   <div class="site-title">Williams – Emerson Family Tree</div>
   <nav>
     <a href="/">Tree</a>
+    <a href="/map">Map</a>
     <a href="/bios_deep.md">Download bios</a>
     <a href="/comments">Comments &amp; corrections</a>
   </nav>

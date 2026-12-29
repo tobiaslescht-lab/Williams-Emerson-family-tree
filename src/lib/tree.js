@@ -43,6 +43,7 @@ export async function renderTreePage() {
 <div id="site-bar">
   <div class="site-title">Williams – Emerson Family Tree</div>
   <nav>
+    <a href="/map">Map</a>
     <a href="/bios_deep.md">Download bios</a>
     <a href="/comments">Comments &amp; corrections</a>
   </nav>
@@ -57,6 +58,7 @@ export async function renderTreePage() {
 <script type="application/json" id="drive-articles">${driveLinksJson(drive.byPath)}</script>
 <script src="/drive-links.js"></script>
 <script src="/tree-comments.js"></script>
+<script src="/tree-map.js"></script>
 </body>`,
   );
   return html;

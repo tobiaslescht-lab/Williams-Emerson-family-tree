@@ -1,0 +1,38 @@
+body.map-page{min-height:100vh;display:flex;flex-direction:column}
+.map-main{flex:1;display:flex;flex-direction:column;min-height:0;padding:10px 12px 12px}
+.map-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.map-toolbar h1{font-family:Georgia,'Times New Roman',serif;font-size:1.25rem;margin:0}
+.map-toolbar button,.place-close{padding:7px 12px;border:1px solid #244775;background:#fff;color:#244775;border-radius:6px;font-size:.84rem}
+.map-filters{display:flex;flex-wrap:wrap;gap:10px 18px;margin:8px 0}
+.map-filters fieldset{border:1px solid #e1dbd0;background:#fff;margin:0;padding:8px 10px}
+.map-filters legend{font-size:.75rem;color:#5c6672;padding:0 4px}
+.map-filters label{display:inline-flex;align-items:center;gap:4px;margin:2px 8px 2px 0;font-size:.84rem}
+.year-filter label{display:flex;gap:8px;margin:4px 0}
+.year-filter input{width:160px}
+#yearLabel,.person-filter,.map-note{font-size:.8rem;color:#5c6672;margin:4px 0}
+.map-legend{display:flex;flex-wrap:wrap;gap:8px 12px;font-size:.78rem;margin:0 0 8px}
+.map-legend span{display:inline-flex;align-items:center;gap:5px}
+.map-legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.map-pin{background:transparent;border:0}
+.map-pin span{display:block;width:14px;height:14px;border-radius:50%;border:1px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+#map{flex:1;min-height:420px;border:1px solid #e1dbd0;background:#e7e2d8}
+.place-panel{position:relative;margin-top:8px;background:#fff;border:1px solid #e1dbd0;padding:12px 12px 8px;max-height:34vh;overflow:auto}
+.place-panel h2{font-family:Georgia,'Times New Roman',serif;font-size:1.05rem;margin:0 28px 8px 0}
+.place-panel ul{list-style:none;padding:0;margin:0}
+.place-panel li{padding:6px 0;border-top:1px solid #f0ece4;font-size:.88rem}
+.place-panel a,.map-note a,.person-filter a{color:#244775}
+.place-close{position:absolute;right:8px;top:8px}
+.unresolved-list{padding-left:18px}
+.unresolved-list li{margin:0 0 8px;line-height:1.4}
+@media(max-width:720px){
+  .map-toolbar button{display:inline-block}
+  .map-filters{display:none}
+  .map-filters.open{display:flex}
+  #map{min-height:58vh}
+  .place-panel{position:fixed;left:0;right:0;bottom:0;margin:0;max-height:46vh;border-radius:12px 12px 0 0;z-index:1200;box-shadow:0 -4px 16px rgba(0,0,0,.12)}
+  .year-filter input{width:100%}
+  .year-filter label{display:block}
+}
+@media(min-width:721px){
+  .map-toolbar button{display:none}
+}

@@ -1,0 +1,512 @@
+{
+  "Arras": {
+    "lat": 50.291048,
+    "lon": 2.7772211,
+    "label": "Arras, Pas-de-Calais, Hauts-de-France, France m\u00e9tropolitaine, 62000, France",
+    "query": "Arras, France"
+  },
+  "Attercliffe": {
+    "lat": 53.3944795,
+    "lon": -1.4315196,
+    "label": "Attercliffe, Sheffield, South Yorkshire, England, S9 3RE, United Kingdom",
+    "query": "Attercliffe, Sheffield, England"
+  },
+  "Berkhamsted": {
+    "lat": 51.7607271,
+    "lon": -0.5652554,
+    "label": "Berkhamsted, Northchurch, Dacorum, Hertfordshire, England, United Kingdom",
+    "query": "Berkhamsted, Hertfordshire, England"
+  },
+  "Birmingham": {
+    "lat": 52.4948994,
+    "lon": -1.8518439,
+    "label": "Birmingham, West Midlands, England, United Kingdom",
+    "query": "Birmingham, England"
+  },
+  "Blackpool": {
+    "lat": 53.8179442,
+    "lon": -3.0509812,
+    "label": "Blackpool, Lancashire, England, FY1 1DL, United Kingdom",
+    "query": "Blackpool, England"
+  },
+  "Bolton": {
+    "lat": 53.8139644,
+    "lon": -1.7471114,
+    "label": "Bolton, Wrose, Bradford, West Yorkshire, England, BD2 1EW, United Kingdom",
+    "query": "Bolton, Bradford, West Yorkshire, England"
+  },
+  "Bradford": {
+    "lat": 53.7944229,
+    "lon": -1.7519186,
+    "label": "Bradford, West Yorkshire, England, BD1 1PH, United Kingdom",
+    "query": "Bradford, West Yorkshire, England"
+  },
+  "Brechfa": {
+    "lat": 51.9523667,
+    "lon": -4.148751,
+    "label": "Brechfa, Sir Gaerfyrddin, Cymru / Wales, SA32 7QZ, United Kingdom",
+    "query": "Brechfa, Carmarthenshire, Wales"
+  },
+  "Brecon": {
+    "lat": 51.9472048,
+    "lon": -3.391696,
+    "label": "Brecon, Powys, Cymru / Wales, LD3 7DG, United Kingdom",
+    "query": "Brecon, Powys, Wales"
+  },
+  "Brighton": {
+    "lat": 50.8214626,
+    "lon": -0.1400561,
+    "label": "Brighton, Brighton and Hove, England, BN1 1HJ, United Kingdom",
+    "query": "Brighton, England"
+  },
+  "Brisbane": {
+    "lat": -27.4689623,
+    "lon": 153.0235009,
+    "label": "Brisbane, Queensland, Australia",
+    "query": "Brisbane, Queensland, Australia"
+  },
+  "Broadway": {
+    "lat": 50.9340922,
+    "lon": -2.9686965,
+    "label": "Broadway, Somerset, England, United Kingdom",
+    "query": "Broadway, Somerset, England"
+  },
+  "Caddington": {
+    "lat": 51.8656601,
+    "lon": -0.456191,
+    "label": "Caddington, Central Bedfordshire, England, United Kingdom",
+    "query": "Caddington, Bedfordshire, England"
+  },
+  "Calcutta": {
+    "lat": 22.5726459,
+    "lon": 88.3638953,
+    "label": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+    "query": "Kolkata, India"
+  },
+  "Cannock": {
+    "lat": 52.688227,
+    "lon": -2.0324197,
+    "label": "Cannock, Cannock Chase, Staffordshire, England, WS11 1AW, United Kingdom",
+    "query": "Cannock, Staffordshire, England"
+  },
+  "Cardiff": {
+    "lat": 51.4816546,
+    "lon": -3.1791934,
+    "label": "Cardiff, Cymru / Wales, CF10 2AF, United Kingdom",
+    "query": "Cardiff, Wales"
+  },
+  "Castleton": {
+    "lat": 50.949364,
+    "lon": -2.5038307,
+    "label": "Castleton, Dorset, England, United Kingdom",
+    "query": "Castleton, Dorset, England"
+  },
+  "Chaffcombe": {
+    "lat": 50.8874487,
+    "lon": -2.9222374,
+    "label": "Chaffcombe, Somerset, England, United Kingdom",
+    "query": "Chaffcombe, Somerset, England"
+  },
+  "Deptford": {
+    "lat": 51.4758453,
+    "lon": -0.0215164,
+    "label": "Deptford, London Borough of Lewisham, Greater London, England, SE10 8ND, United Kingdom",
+    "query": "Deptford, London, England"
+  },
+  "Dorchester": {
+    "lat": 50.7132064,
+    "lon": -2.4371229,
+    "label": "Dorchester, Dorset, England, United Kingdom",
+    "query": "Dorchester, Dorset, England"
+  },
+  "Dunstable": {
+    "lat": 51.8861316,
+    "lon": -0.5209341,
+    "label": "Dunstable, Central Bedfordshire, England, United Kingdom",
+    "query": "Dunstable, Bedfordshire, England"
+  },
+  "Eccleshill": {
+    "lat": 53.8207618,
+    "lon": -1.7263181,
+    "label": "Eccleshill, Wrose, Bradford, West Yorkshire, England, BD2 2HN, United Kingdom",
+    "query": "Eccleshill, Bradford, England"
+  },
+  "Evesham": {
+    "lat": 52.0940158,
+    "lon": -1.9483083,
+    "label": "Evesham, Wychavon, Worcestershire, England, United Kingdom",
+    "query": "Evesham, Worcestershire, England"
+  },
+  "Fulletby": {
+    "lat": 53.2406513,
+    "lon": -0.059986,
+    "label": "Fulletby, East Lindsey, Lincolnshire, Greater Lincolnshire, England, United Kingdom",
+    "query": "Fulletby, Lincolnshire, England"
+  },
+  "Gargrave": {
+    "lat": 53.9862692,
+    "lon": -2.1105185,
+    "label": "Gargrave, North Yorkshire, York and North Yorkshire, England, United Kingdom",
+    "query": "Gargrave, North Yorkshire, England"
+  },
+  "Geelong": {
+    "lat": -38.1493248,
+    "lon": 144.3598241,
+    "label": "Geelong, Victoria, 3220, Australia",
+    "query": "Geelong, Victoria, Australia"
+  },
+  "Great Horton": {
+    "lat": 53.7815872,
+    "lon": -1.7702672,
+    "label": "Great Horton, Bradford, West Yorkshire, England, BD5 0PX, United Kingdom",
+    "query": "Great Horton, Bradford, England"
+  },
+  "Halifax": {
+    "lat": 53.7229229,
+    "lon": -1.8604874,
+    "label": "Halifax, Calderdale, West Yorkshire, England, HX1 1TH, United Kingdom",
+    "query": "Halifax, West Yorkshire, England"
+  },
+  "Hampstead": {
+    "lat": 51.55653,
+    "lon": -0.1783011,
+    "label": "Hampstead, Greater London, England, NW3 1QG, United Kingdom",
+    "query": "Hampstead, London, England"
+  },
+  "Harpenden": {
+    "lat": 51.8145103,
+    "lon": -0.3549311,
+    "label": "Harpenden, St Albans, Hertfordshire, England, United Kingdom",
+    "query": "Harpenden, Hertfordshire, England"
+  },
+  "Harrogate": {
+    "lat": 53.9921491,
+    "lon": -1.5391039,
+    "label": "Harrogate, North Yorkshire, York and North Yorkshire, England, HG1 1QS, United Kingdom",
+    "query": "Harrogate, England"
+  },
+  "Harvington": {
+    "lat": 52.1386899,
+    "lon": -1.9197959,
+    "label": "Harvington, Wychavon, Worcestershire, England, United Kingdom",
+    "query": "Harvington, Worcestershire, England"
+  },
+  "Hastings": {
+    "lat": 50.8550976,
+    "lon": 0.5821779,
+    "label": "Hastings, East Sussex, England, United Kingdom",
+    "query": "Hastings, England"
+  },
+  "Hatfield": {
+    "lat": 51.7634675,
+    "lon": -0.2258741,
+    "label": "Hatfield, Welwyn Hatfield, Hertfordshire, England, United Kingdom",
+    "query": "Hatfield, Hertfordshire, England"
+  },
+  "Heptonstall": {
+    "lat": 53.748713,
+    "lon": -2.0209069,
+    "label": "Heptonstall, Mytholm, Calderdale, West Yorkshire, England, United Kingdom",
+    "query": "Heptonstall, West Yorkshire, England"
+  },
+  "Herford": {
+    "lat": 52.1152245,
+    "lon": 8.6711118,
+    "label": "Herford, Kreis Herford, Nordrhein-Westfalen, Deutschland",
+    "query": "Herford, Germany"
+  },
+  "Hitchin": {
+    "lat": 51.9486943,
+    "lon": -0.2779124,
+    "label": "Hitchin, North Hertfordshire, Hertfordshire, England, SG5 1HP, United Kingdom",
+    "query": "Hitchin, Hertfordshire, England"
+  },
+  "Houghton Regis": {
+    "lat": 51.904659,
+    "lon": -0.5198277,
+    "label": "Houghton Regis, Central Bedfordshire, England, United Kingdom",
+    "query": "Houghton Regis, Bedfordshire, England"
+  },
+  "Idle": {
+    "lat": 53.8352205,
+    "lon": -1.7304012,
+    "label": "Idle, Bradford, West Yorkshire, England, BD10 9PT, United Kingdom",
+    "query": "Idle, Bradford, England"
+  },
+  "Inverness": {
+    "lat": 57.4790124,
+    "lon": -4.225739,
+    "label": "Inverness, Highland, Alba / Scotland, IV1 1AN, United Kingdom",
+    "query": "Inverness, Scotland"
+  },
+  "Kensington": {
+    "lat": 51.4989948,
+    "lon": -0.1991229,
+    "label": "Kensington, Royal Borough of Kensington and Chelsea, Greater London, England, W8 6NB, United Kingdom",
+    "query": "Kensington, London, England"
+  },
+  "Kidderminster": {
+    "lat": 52.3880787,
+    "lon": -2.2478582,
+    "label": "Kidderminster, Larkhill, Wyre Forest, Worcestershire, England, United Kingdom",
+    "query": "Kidderminster, Worcestershire, England"
+  },
+  "Kimpton": {
+    "lat": 51.8526062,
+    "lon": -0.2968927,
+    "label": "Kimpton, North Hertfordshire, Hertfordshire, England, United Kingdom",
+    "query": "Kimpton, Hertfordshire, England"
+  },
+  "Limerick": {
+    "lat": 52.661252,
+    "lon": -8.6301239,
+    "label": "Limerick, County Limerick, Munster, \u00c9ire / Ireland",
+    "query": "Limerick, Ireland"
+  },
+  "Little Steeping": {
+    "lat": 53.1401835,
+    "lon": 0.1466641,
+    "label": "Little Steeping, East Lindsey, Lincolnshire, Greater Lincolnshire, England, United Kingdom",
+    "query": "Little Steeping, Lincolnshire, England"
+  },
+  "Llandaff": {
+    "lat": 51.495523,
+    "lon": -3.2194743,
+    "label": "Llandaff, Cardiff, Cymru / Wales, United Kingdom",
+    "query": "Llandaff, Cardiff, Wales"
+  },
+  "Llanelly": {
+    "lat": 51.816293,
+    "lon": -3.1249957,
+    "label": "Llanelly, Clydach, Monmouthshire, Wales, United Kingdom",
+    "query": "Llanelly, Wales"
+  },
+  "Llangattock": {
+    "lat": 51.8423527,
+    "lon": -3.1700893,
+    "label": "Llangattock, Crickhowell, Powys, Cymru / Wales, United Kingdom",
+    "query": "Llangattock, Crickhowell, Powys, Wales"
+  },
+  "Llangynwyd": {
+    "lat": 51.5880084,
+    "lon": -3.6340365,
+    "label": "Llangynwyd, Bridgend, Cymru / Wales, CF34 9SW, United Kingdom",
+    "query": "Llangynwyd, Bridgend, Wales"
+  },
+  "Llanharan": {
+    "lat": 51.5376296,
+    "lon": -3.4416549,
+    "label": "Llanharan, Chapel Road, Llanharan, Rhondda Cynon Taf, Cymru / Wales, CF72 9QA, United Kingdom",
+    "query": "Llanharan, Wales"
+  },
+  "Llantrisant": {
+    "lat": 51.5412874,
+    "lon": -3.3747857,
+    "label": "Llantrisant, Rhondda Cynon Taf, Cymru / Wales, CF72 8EU, United Kingdom",
+    "query": "Llantrisant, Rhondda Cynon Taf, Wales"
+  },
+  "London": {
+    "lat": 51.5074456,
+    "lon": -0.1277653,
+    "label": "Greater London, England, United Kingdom",
+    "query": "London, England"
+  },
+  "Low Moor": {
+    "lat": 53.7501367,
+    "lon": -1.7523839,
+    "label": "Low Moor, Cleckheaton Road, Low Moor, Oakenshaw, Bradford, West Yorkshire, England, BD12 0LX, United Kingdom",
+    "query": "Low Moor, Bradford, England"
+  },
+  "Luton": {
+    "lat": 51.8876905,
+    "lon": -0.4508907,
+    "label": "Luton, England, United Kingdom",
+    "query": "Luton, Bedfordshire, United Kingdom"
+  },
+  "Machen": {
+    "lat": 51.5963195,
+    "lon": -3.1406199,
+    "label": "Machen, Caerphilly, Cymru / Wales, CF83 8PQ, United Kingdom",
+    "query": "Machen, Caerphilly, Wales"
+  },
+  "Marylebone": {
+    "lat": 51.5196374,
+    "lon": -0.1519627,
+    "label": "Marylebone, City of Westminster, Greater London, England, W1U 4RQ, United Kingdom",
+    "query": "Marylebone, London, England"
+  },
+  "Melbourne": {
+    "lat": -37.8142454,
+    "lon": 144.9631732,
+    "label": "Melbourne, Victoria, Australia",
+    "query": "Melbourne, Victoria, Australia"
+  },
+  "Midhurst": {
+    "lat": 50.9841854,
+    "lon": -0.74043,
+    "label": "Midhurst, Chichester, West Sussex, England, United Kingdom",
+    "query": "Midhurst, West Sussex, England"
+  },
+  "Mittagong": {
+    "lat": -34.4500664,
+    "lon": 150.4473469,
+    "label": "Mittagong, New South Wales, Australia",
+    "query": "Mittagong, New South Wales, Australia"
+  },
+  "North Bierley": {
+    "lat": 53.7578803,
+    "lon": -1.7793715,
+    "label": "North Bierley Cemetery, Bradford, West Yorkshire, England, United Kingdom",
+    "query": "North Bierley, West Yorkshire"
+  },
+  "Northampton": {
+    "lat": 52.2343297,
+    "lon": -0.9028043,
+    "label": "Northampton, West Northamptonshire, England, United Kingdom",
+    "query": "Northampton, England"
+  },
+  "Ovenden": {
+    "lat": 53.7406049,
+    "lon": -1.880769,
+    "label": "Ovenden, Fountainhead, Calderdale, West Yorkshire, England, HX3 5SP, United Kingdom",
+    "query": "Ovenden, Halifax, England"
+  },
+  "Paddington": {
+    "lat": 51.5161629,
+    "lon": -0.1744856,
+    "label": "Paddington, City of Westminster, Greater London, England, W2 1HU, United Kingdom",
+    "query": "Paddington, London, England"
+  },
+  "Peterston-super-Montem": {
+    "lat": 51.557657,
+    "lon": -3.453674,
+    "label": "St Peter's church, Peterston-super-Montem, Glamorgan, Wales",
+    "query": "St Peter, Peterston-super-Montem, published church coordinates"
+  },
+  "Pinner": {
+    "lat": 51.5968712,
+    "lon": -0.3770142,
+    "label": "Pinner, London Borough of Harrow, Greater London, England, HA5 3AW, United Kingdom",
+    "query": "Pinner, London, England"
+  },
+  "Preston Candover": {
+    "lat": 51.1690805,
+    "lon": -1.1309504,
+    "label": "Preston Candover, Basingstoke and Deane, Hampshire, England, United Kingdom",
+    "query": "Preston Candover, Hampshire, England"
+  },
+  "Redhill": {
+    "lat": 51.2404691,
+    "lon": -0.1682816,
+    "label": "Redhill, Reigate and Banstead, Surrey, England, RH1 1RJ, United Kingdom",
+    "query": "Redhill, Surrey, England"
+  },
+  "Rotherham": {
+    "lat": 53.4310417,
+    "lon": -1.355187,
+    "label": "Rotherham, South Yorkshire, England, United Kingdom",
+    "query": "Rotherham, England"
+  },
+  "Saltaire": {
+    "lat": 53.8371089,
+    "lon": -1.7906734,
+    "label": "Saltaire, Shipley, Baildon, Bradford, West Yorkshire, England, United Kingdom",
+    "query": "Saltaire, West Yorkshire, England"
+  },
+  "Sheffield": {
+    "lat": 53.3806626,
+    "lon": -1.4702278,
+    "label": "Sheffield, South Yorkshire, England, United Kingdom",
+    "query": "Sheffield, England"
+  },
+  "Sherborne": {
+    "lat": 50.950265,
+    "lon": -2.5179235,
+    "label": "Sherborne, Dorset, England, United Kingdom",
+    "query": "Sherborne, Dorset, England"
+  },
+  "Shipley": {
+    "lat": 53.8321814,
+    "lon": -1.7779777,
+    "label": "Shipley, Baildon, Bradford, West Yorkshire, England, United Kingdom",
+    "query": "Shipley, West Yorkshire, England"
+  },
+  "St Albans": {
+    "lat": 51.753051,
+    "lon": -0.3379675,
+    "label": "St Albans, Hertfordshire, England, United Kingdom",
+    "query": "St Albans, Hertfordshire, England"
+  },
+  "St Leonards-on-Sea": {
+    "lat": 50.8521318,
+    "lon": 0.5603008,
+    "label": "St Leonards, Hastings, East Sussex, England, United Kingdom",
+    "query": "St Leonards, Hastings, East Sussex"
+  },
+  "St Pancras": {
+    "lat": 51.5259149,
+    "lon": -0.1290973,
+    "label": "St Pancras, London Borough of Camden, Greater London, England, WC1H 9JZ, United Kingdom",
+    "query": "St Pancras, London, England"
+  },
+  "Stedham": {
+    "lat": 50.9941,
+    "lon": -0.772464,
+    "label": "Stedham, Chichester, West Sussex, England, GU29 0NH, United Kingdom",
+    "query": "Stedham, West Sussex, England"
+  },
+  "Sydney": {
+    "lat": -33.8698439,
+    "lon": 151.2082848,
+    "label": "Sydney, New South Wales, Australia",
+    "query": "Sydney, New South Wales, Australia"
+  },
+  "Thurgoland": {
+    "lat": 53.5068839,
+    "lon": -1.5647135,
+    "label": "Thurgoland, Green Moor, Barnsley, South Yorkshire, England, United Kingdom",
+    "query": "Thurgoland, South Yorkshire, England"
+  },
+  "Tinsley": {
+    "lat": 53.4136273,
+    "lon": -1.3975413,
+    "label": "Tinsley, Sheffield, South Yorkshire, England, S9 1UA, United Kingdom",
+    "query": "Tinsley, Sheffield, England"
+  },
+  "Undercliffe": {
+    "lat": 53.8093061,
+    "lon": -1.7248436,
+    "label": "Undercliffe, Bradford, West Yorkshire, England, BD2 3JU, United Kingdom",
+    "query": "Undercliffe, Bradford, England"
+  },
+  "Warley": {
+    "lat": 53.7199311,
+    "lon": -1.9151607,
+    "label": "Warley Town, Calderdale, West Yorkshire, England, United Kingdom",
+    "query": "Warley, West Yorkshire, England"
+  },
+  "Welwyn Garden City": {
+    "lat": 51.802037,
+    "lon": -0.2087453,
+    "label": "Welwyn Garden City, Welwyn Hatfield, Hertfordshire, England, AL8 6DH, United Kingdom",
+    "query": "Welwyn Garden City, England"
+  },
+  "West Ashby": {
+    "lat": 53.2413222,
+    "lon": -0.1077052,
+    "label": "West Ashby, East Lindsey, Lincolnshire, Greater Lincolnshire, England, United Kingdom",
+    "query": "West Ashby, Lincolnshire, England"
+  },
+  "Wimbledon": {
+    "lat": 51.4214787,
+    "lon": -0.2064027,
+    "label": "Wimbledon, Greater London, England, SW19 7NL, United Kingdom",
+    "query": "Wimbledon, London, England"
+  },
+  "Wortley": {
+    "lat": 53.4914128,
+    "lon": -1.5376446,
+    "label": "Wortley, Crane Moor, Barnsley, South Yorkshire, England, United Kingdom",
+    "query": "Wortley, South Yorkshire, England"
+  }
+}
