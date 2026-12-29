@@ -1,0 +1,19 @@
+body.clip-page{margin:0;background:#2c2a26;color:#1e242b;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.clip-bar{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e1dbd0}
+.clip-bar h1{font-family:Georgia,'Times New Roman',serif;font-size:1rem;font-weight:700;margin:0;flex:1 1 180px}
+.clip-bar .clip-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.clip-bar button,.clip-bar a.clip-button{padding:7px 12px;border:1px solid #244775;background:#244775;color:#fff;border-radius:6px;font-size:.84rem;cursor:pointer;text-decoration:none;display:inline-block}
+.clip-bar a.drive-link{color:#244775;font-size:.88rem}
+.clip-picks{display:flex;gap:6px;flex-wrap:wrap;width:100%}
+.clip-picks button{background:#fff;color:#1e242b;border-color:#cfd6df}
+.clip-picks button[aria-pressed="true"]{background:#244775;color:#fff;border-color:#244775}
+.clip-stage{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;background:#2c2a26}
+.clip-frame{position:relative;overflow:hidden;margin:0 auto;background:#111}
+.clip-frame img{display:block;max-width:none;height:auto;user-select:none}
+.clip-page.full .clip-frame{overflow:visible;background:transparent}
+.clip-page.full .clip-frame img{width:100%;height:auto}
+@media(max-width:720px){
+  .clip-bar{padding:8px 10px}
+  .clip-bar h1{font-size:.92rem}
+  .clip-bar button,.clip-bar a.clip-button{padding:8px 12px}
+}

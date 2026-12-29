@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "sync-assets": "node scripts/sync-assets.mjs",
+    "scale-boxes": "node scripts/scale-article-boxes.mjs",
     "dev": "node scripts/sync-assets.mjs && next dev --port 43123 --hostname 127.0.0.1",
     "build": "node scripts/sync-assets.mjs && next build && node scripts/migrate.mjs",
     "start": "next start --port 43123 --hostname 127.0.0.1"

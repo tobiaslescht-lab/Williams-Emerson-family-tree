@@ -1,0 +1,758 @@
+{
+ "Belfast_NewsLetter_02_August_1985_0011.jpg": {
+  "full_width": 3626,
+  "full_height": 4937,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2963,
+    1985,
+    3367,
+    3110
+   ]
+  ]
+ },
+ "Birmingham_Daily_Post_14_June_1976_0005.jpg": {
+  "full_width": 6630,
+  "full_height": 10126,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1244,
+    4231,
+    1862,
+    4328
+   ]
+  ]
+ },
+ "Bradford_Daily_Telegraph_01_October_1898_0002.jpg": {
+  "full_width": 4594,
+  "full_height": 5173,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3900,
+    1925,
+    4412,
+    2192
+   ]
+  ]
+ },
+ "Bradford_Daily_Telegraph_04_June_1915_0005.jpg": {
+  "full_width": 4795,
+  "full_height": 5882,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3848,
+    2027,
+    4461,
+    2178
+   ]
+  ]
+ },
+ "Bradford_Daily_Telegraph_25_November_1914_0005.jpg": {
+  "full_width": 4724,
+  "full_height": 5728,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3751,
+    1713,
+    4328,
+    1832
+   ]
+  ]
+ },
+ "Bradford_Observer_09_March_1937_0008.jpg": {
+  "full_width": 4488,
+  "full_height": 6177,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    227,
+    1658,
+    799,
+    1820
+   ]
+  ]
+ },
+ "Bradford_Observer_10_November_1950_0005.jpg": {
+  "full_width": 4630,
+  "full_height": 6520,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1199,
+    3355,
+    1728,
+    4178
+   ]
+  ]
+ },
+ "Bradford_Observer_11_March_1942_0002.jpg": {
+  "full_width": 4323,
+  "full_height": 6142,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1193,
+    1788,
+    1678,
+    1912
+   ]
+  ]
+ },
+ "Bradford_Observer_11_November_1950_0002.jpg": {
+  "full_width": 4665,
+  "full_height": 6531,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    185,
+    1350,
+    700,
+    1528
+   ]
+  ]
+ },
+ "Bradford_Observer_18_June_1952_0005.jpg": {
+  "full_width": 4689,
+  "full_height": 6425,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3399,
+    1868,
+    3910,
+    2460
+   ]
+  ]
+ },
+ "Bradford_Observer_29_April_1852_0008.jpg": {
+  "full_width": 5622,
+  "full_height": 8266,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    264,
+    3658,
+    1157,
+    3746
+   ]
+  ]
+ },
+ "Brecon_County_Times_02_August_1873_0002.jpg": {
+  "full_width": 4535,
+  "full_height": 6106,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2357,
+    1514,
+    3033,
+    1606
+   ]
+  ]
+ },
+ "Brecon_Reporter_and_South_Wale_17_September_1864_0001.jpg": {
+  "full_width": 4406,
+  "full_height": 6319,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3317,
+    5375,
+    4091,
+    5485
+   ]
+  ]
+ },
+ "Bucks_Herald_04_August_1860_0008.jpg": {
+  "full_width": 6672,
+  "full_height": 8769,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2277,
+    5116,
+    3293,
+    5300
+   ]
+  ]
+ },
+ "Halifax_Daily_Guardian_06_November_1907_0006.jpg": {
+  "full_width": 5715,
+  "full_height": 7139,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2990,
+    4240,
+    3678,
+    5739
+   ]
+  ]
+ },
+ "Halifax_Daily_Guardian_07_April_1908_0006.jpg": {
+  "full_width": 5731,
+  "full_height": 6707,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    4560,
+    6000,
+    5170,
+    6075
+   ],
+   [
+    4551,
+    1130,
+    5190,
+    1830
+   ]
+  ]
+ },
+ "Halifax_Daily_Guardian_08_April_1908_0005.jpg": {
+  "full_width": 5747,
+  "full_height": 6707,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3243,
+    2219,
+    3881,
+    2772
+   ]
+  ]
+ },
+ "Halifax_Daily_Guardian_09_April_1908_0006.jpg": {
+  "full_width": 5747,
+  "full_height": 6691,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2509,
+    5010,
+    3160,
+    5885
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_02_October_1897_0004.jpg": {
+  "full_width": 5067,
+  "full_height": 5409,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    180,
+    2566,
+    765,
+    2620
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_03_June_1955_0006.jpg": {
+  "full_width": 5008,
+  "full_height": 6343,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1255,
+    3839,
+    1746,
+    4861
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_06_February_1925_0004.jpg": {
+  "full_width": 4713,
+  "full_height": 6130,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    479,
+    1088,
+    1012,
+    1196
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_07_December_1904_0005.jpg": {
+  "full_width": 4254,
+  "full_height": 5280,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2355,
+    350,
+    2885,
+    1955
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_07_December_1954_0002.jpg": {
+  "full_width": 4559,
+  "full_height": 6295,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3829,
+    4175,
+    4321,
+    4557
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_10_December_1947_0002.jpg": {
+  "full_width": 4606,
+  "full_height": 6012,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1588,
+    2263,
+    2055,
+    2978
+   ]
+  ]
+ },
+ "Halifax_Evening_Courier_20_January_1914_0006.jpg": {
+  "full_width": 4181,
+  "full_height": 5209,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3501,
+    891,
+    4012,
+    1036
+   ]
+  ]
+ },
+ "Hertford_Mercury_and_Reformer_12_October_1878_0003.jpg": {
+  "full_width": 4866,
+  "full_height": 6154,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3896,
+    5052,
+    4502,
+    5208
+   ]
+  ]
+ },
+ "Liverpool_Daily_Post_15_June_1985_0006.jpg": {
+  "full_width": 4457,
+  "full_height": 5809,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    920,
+    2205,
+    1538,
+    2366
+   ]
+  ]
+ },
+ "Liverpool_Daily_Post_Welsh_Edi_11_June_1988_0012.jpg": {
+  "full_width": 4606,
+  "full_height": 5994,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2411,
+    2528,
+    3049,
+    3368
+   ]
+  ]
+ },
+ "Liverpool_Daily_Post_Welsh_Edi_18_November_1982_0013.jpg": {
+  "full_width": 4614,
+  "full_height": 6030,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    392,
+    5206,
+    962,
+    5612
+   ]
+  ]
+ },
+ "Luton_News_and_Bedfordshire_Ch_31_July_1919_0015.jpg": {
+  "full_width": 4533,
+  "full_height": 6969,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2529,
+    1849,
+    3142,
+    1930
+   ]
+  ]
+ },
+ "Luton_Reporter_12_October_1878_0008.jpg": {
+  "full_width": 4819,
+  "full_height": 6390,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3250,
+    5816,
+    3965,
+    5982
+   ]
+  ]
+ },
+ "Luton_Times_and_Advertiser_04_September_1914_0006.jpg": {
+  "full_width": 5341,
+  "full_height": 6867,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3797,
+    587,
+    4504,
+    733
+   ]
+  ]
+ },
+ "Luton_Times_and_Advertiser_28_July_1860_0004.jpg": {
+  "full_width": 6033,
+  "full_height": 8209,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    4372,
+    5498,
+    5131,
+    5651
+   ]
+  ]
+ },
+ "Northampton_Mercury_14_October_1854_0003.jpg": {
+  "full_width": 8745,
+  "full_height": 10569,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1431,
+    5010,
+    2569,
+    5203
+   ]
+  ]
+ },
+ "Pawnbrokers_Gazette_16_November_1901_0007.jpg": {
+  "full_width": 4217,
+  "full_height": 5683,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2518,
+    3433,
+    3438,
+    4944
+   ]
+  ]
+ },
+ "Salisbury_and_Winchester_Journ_24_August_1829_0004.jpg": {
+  "full_width": 6509,
+  "full_height": 8789,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1213,
+    3856,
+    2192,
+    3934
+   ]
+  ]
+ },
+ "Shipley_Times_and_Express_27_January_1943_0001.jpg": {
+  "full_width": 3301,
+  "full_height": 4594,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2427,
+    2718,
+    3135,
+    2852
+   ]
+  ]
+ },
+ "Shropshire_Star_18_March_1972_0005.jpg": {
+  "full_width": 4492,
+  "full_height": 5635,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1170,
+    522,
+    1677,
+    1171
+   ]
+  ]
+ },
+ "The_Scotsman_19_August_1914_0004.jpg": {
+  "full_width": 6144,
+  "full_height": 8104,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    2309,
+    2982,
+    3039,
+    3106
+   ]
+  ]
+ },
+ "Welshman_13_December_1850_0003.jpg": {
+  "full_width": 6060,
+  "full_height": 8013,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3288,
+    2802,
+    4066,
+    2888
+   ]
+  ]
+ },
+ "Western_Daily_Press_10_June_2003_0012.jpg": {
+  "full_width": 4113,
+  "full_height": 4723,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    385,
+    440,
+    1900,
+    1735
+   ]
+  ]
+ },
+ "Yorkshire_Evening_Post_09_November_1950_0002.jpg": {
+  "full_width": 3791,
+  "full_height": 6024,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1537,
+    5358,
+    2166,
+    5595
+   ]
+  ]
+ },
+ "Bedfordshire_Mercury_10_May_1890_0005.jpg": {
+  "full_width": 4890,
+  "full_height": 6390,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3885,
+    4079,
+    4582,
+    4124
+   ]
+  ]
+ },
+ "Bradford_Daily_Telegraph_18_September_1917_0005.jpg": {
+  "full_width": 4406,
+  "full_height": 6071,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    711,
+    4328,
+    1322,
+    4968
+   ]
+  ]
+ },
+ "Dunstable_Gazette_21_September_1898_0005.jpg": {
+  "full_width": 4783,
+  "full_height": 6378,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3831,
+    5869,
+    4546,
+    5948
+   ]
+  ]
+ },
+ "Londonderry_Standard_09_August_1963_0003.jpg": {
+  "full_width": 5443,
+  "full_height": 6035,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    4141,
+    3760,
+    4764,
+    4724
+   ]
+  ]
+ },
+ "Luton_News_and_Bedfordshire_Ch_04_September_1958_0004.jpg": {
+  "full_width": 7101,
+  "full_height": 10334,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    5161,
+    8125,
+    5808,
+    8916
+   ]
+  ]
+ },
+ "Luton_Reporter_18_December_1886_0005.jpg": {
+  "full_width": 4606,
+  "full_height": 6815,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1525,
+    4120,
+    2225,
+    6420
+   ]
+  ]
+ },
+ "Luton_Reporter_25_December_1886_0005.jpg": {
+  "full_width": 4630,
+  "full_height": 6650,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1550,
+    3055,
+    2228,
+    3878
+   ]
+  ]
+ },
+ "Luton_News_and_Bedfordshire_Ch_06_February_1958_0002.jpg": {
+  "full_width": 7166,
+  "full_height": 10270,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    880,
+    5435,
+    1517,
+    5743
+   ],
+   [
+    1515,
+    511,
+    2154,
+    1295
+   ]
+  ]
+ },
+ "Luton_Reporter_19_January_1914_0008.jpg": {
+  "full_width": 4843,
+  "full_height": 6201,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    4016,
+    2061,
+    4624,
+    2164
+   ]
+  ]
+ },
+ "Luton_Reporter_26_March_1917_0002.jpg": {
+  "full_width": 4323,
+  "full_height": 6083,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    3606,
+    2071,
+    4146,
+    4605
+   ]
+  ]
+ },
+ "Shipley_Times_and_Express_21_September_1917_0005.jpg": {
+  "full_width": 4441,
+  "full_height": 7075,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1691,
+    880,
+    2518,
+    2297
+   ]
+  ]
+ },
+ "Northampton_Mercury_10_July_1869_0005.jpg": {
+  "full_width": 6970,
+  "full_height": 9301,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    4615,
+    4392,
+    5698,
+    4462
+   ]
+  ]
+ },
+ "Bedfordshire_Times_and_Indepen_10_May_1851_0002.jpg": {
+  "full_width": 5507,
+  "full_height": 6147,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    4248,
+    2915,
+    4846,
+    3242
+   ]
+  ]
+ },
+ "Sherborne_Mercury_26_February_1850_0004.jpg": {
+  "full_width": 7888,
+  "full_height": 10553,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    6631,
+    5070,
+    7662,
+    5240
+   ]
+  ]
+ },
+ "Surrey_Mirror_16_January_1914_0005.jpg": {
+  "full_width": 5706,
+  "full_height": 6985,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1511,
+    1451,
+    2160,
+    1686
+   ]
+  ]
+ },
+ "Yorkshire_Post_and_Leeds_Intel_08_May_1953_0004.jpg": {
+  "full_width": 5601,
+  "full_height": 7717,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    980,
+    1868,
+    1532,
+    1990
+   ]
+  ]
+ },
+ "Beds_and_Herts_Pictorial_19_May_1931_0002.jpg": {
+  "full_width": 3461,
+  "full_height": 4772,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    200,
+    250,
+    2070,
+    2080
+   ],
+   [
+    200,
+    2080,
+    1450,
+    3895
+   ],
+   [
+    200,
+    3895,
+    825,
+    4610
+   ]
+  ]
+ },
+ "Beds_and_Herts_Pictorial_26_May_1931_0016.jpg": {
+  "full_width": 3386,
+  "full_height": 4750,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1920,
+    590,
+    3265,
+    2545
+   ]
+  ]
+ },
+ "Beds_and_Herts_Pictorial_30_June_1931_0002.jpg": {
+  "full_width": 3461,
+  "full_height": 4701,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    1470,
+    360,
+    2078,
+    3455
+   ]
+  ]
+ }
+}
