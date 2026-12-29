@@ -26,4 +26,6 @@ Replace the files in `content/` and leave the rest of the repo unchanged.
 
 Do not edit `content/family_tree.html` to add the site header or comment form. The site adds those when it serves the page.
 
+Newspaper clipping links also get a "Read on Google Drive" link from `drive_article_links.json`. The site adds those when it serves the tree, the bios document, and the newspaper text files. Update that JSON if the Drive files change.
+
 Comments already submitted stay in the database when content is replaced.

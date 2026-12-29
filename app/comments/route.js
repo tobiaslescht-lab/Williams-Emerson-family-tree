@@ -1,3 +1,4 @@
+import { loadDriveArticles } from "../../src/lib/drive.js";
 import { pageShell } from "../../src/lib/html.js";
 
 export const runtime = "nodejs";
@@ -21,7 +22,8 @@ export async function GET() {
 <p id="commentEmpty" class="muted">No comments yet.</p>
 <ul id="commentList" class="comment-list"></ul>
 <script src="/comments-page.js"></script>`;
-  return new Response(pageShell({ title: "Comments & corrections", body }), {
+  const drive = await loadDriveArticles();
+  return new Response(pageShell({ title: "Comments & corrections", body, footerUrl: drive.folderUrl }), {
     headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" },
   });
 }

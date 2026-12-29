@@ -1,5 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { driveLinksJson, loadDriveArticles } from "./drive.js";
+import { escapeHtml } from "./html.js";
 
 const SITE_HEAD = `
 <style>
@@ -21,6 +23,9 @@ const SITE_HEAD = `
 .comment-form button{margin-top:10px;padding:7px 12px;border:1px solid #244775;background:#244775;color:#fff;border-radius:6px;font-size:.82rem;cursor:pointer}
 .comment-form .hint,.comment-status{font-size:.75rem;color:#5c6672;margin-top:6px}
 .comment-empty{font-size:.82rem;color:#5c6672;margin:0 0 10px}
+#site-footer{flex-shrink:0;padding:6px 14px;background:#fff;border-top:1px solid #e1dbd0;font-size:.78rem}
+#site-footer a{color:#244775;text-decoration:none}
+#site-footer a:hover{text-decoration:underline}
 @media(max-width:720px){#site-bar{padding:8px 10px}#site-bar .site-title{font-size:.92rem}}
 </style>`;
 
@@ -29,6 +34,7 @@ export async function renderTreePage() {
   if (!html.includes("</head>") || !html.includes("<body>") || !html.includes("</body>")) {
     throw new Error("family_tree.html is missing expected page tags");
   }
+  const drive = await loadDriveArticles();
   html = html.replace(/<title>[^<]*<\/title>/, "<title>Williams – Emerson Family Tree</title>");
   html = html.replace("</head>", `${SITE_HEAD}\n</head>`);
   html = html.replace(
@@ -42,6 +48,16 @@ export async function renderTreePage() {
   </nav>
 </div>`,
   );
-  html = html.replace("</body>", `<script src="/tree-comments.js"></script>\n</body>`);
+  const footer = drive.folderUrl
+    ? `<div id="site-footer"><a href="${escapeHtml(drive.folderUrl)}" target="_blank" rel="noopener">All newspaper articles (Google Drive)</a></div>`
+    : "";
+  html = html.replace(
+    "</body>",
+    `${footer}
+<script type="application/json" id="drive-articles">${driveLinksJson(drive.byPath)}</script>
+<script src="/drive-links.js"></script>
+<script src="/tree-comments.js"></script>
+</body>`,
+  );
   return html;
 }

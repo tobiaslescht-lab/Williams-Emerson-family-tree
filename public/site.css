@@ -25,4 +25,7 @@ body.plain-page{min-height:100vh}
 .owner-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .status-hidden{color:#832f44}
 .status-incorporated{color:#1c7c54}
+#site-footer{padding:10px 16px;border-top:1px solid var(--line);background:#fff;font-size:.84rem}
+#site-footer a{color:var(--link);text-decoration:none}
+#site-footer a:hover{text-decoration:underline}
 @media(max-width:720px){#site-bar{padding:8px 12px}.plain-main{padding:16px 12px 36px}}

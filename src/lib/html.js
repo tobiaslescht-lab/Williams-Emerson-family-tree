@@ -19,7 +19,10 @@ export function siteBar() {
 </div>`;
 }
 
-export function pageShell({ title, body }) {
+export function pageShell({ title, body, footerUrl }) {
+  const footer = footerUrl
+    ? `<footer id="site-footer"><a href="${escapeHtml(footerUrl)}" target="_blank" rel="noopener">All newspaper articles (Google Drive)</a></footer>`
+    : "";
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,6 +36,7 @@ ${siteBar()}
 <main class="plain-main">
 ${body}
 </main>
+${footer}
 </body>
 </html>`;
 }

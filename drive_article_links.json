@@ -1,0 +1,1196 @@
+{
+  "folder_name": "Williams-Emerson Family Tree – Newspaper Articles",
+  "folder_id": "102oJAVlVV-iUy84w5adiziMl3DF5eJ4q",
+  "folder_url": "https://drive.google.com/drive/folders/102oJAVlVV-iUy84w5adiziMl3DF5eJ4q",
+  "drive_account": "personal (tobiaslescht@gmail.com)",
+  "article_count": 61,
+  "public_access": {
+    "status": "not set",
+    "reason": "The personal Google Drive connector's share tool only grants access to named users, groups or domains; it does not offer 'Anyone with the link'. Folder and files are currently owner-only (checked via permissions listing; unauthenticated folder fetch redirected to Google sign-in).",
+    "how_to_fix": "In Drive, open the folder > Share > General access > Anyone with the link > Viewer. Files inside inherit the folder's access."
+  },
+  "articles": [
+    {
+      "original_clipping_path": "newspapers/clippings/Bedfordshire_Mercury_10_May_1890_0005.jpg",
+      "drive_file_id": "1arPK1NGa1BvzApTlIHuy2zim21u_H05B",
+      "drive_view_url": "https://drive.google.com/file/d/1arPK1NGa1BvzApTlIHuy2zim21u_H05B/view?usp=sharing",
+      "drive_file_name": "1890-05-10 Bedfordshire Mercury – Deaths (Emma Waters).jpg",
+      "readable_title": "1890-05-10 Bedfordshire Mercury – Deaths (Emma Waters)",
+      "source_label": "Bedfordshire Mercury, 10 May 1890, p.5, 'Deaths' (British Newspaper Archive; full notice)",
+      "newspaper": "Bedfordshire Mercury",
+      "date": "10 May 1890",
+      "page": "5",
+      "people": [
+        "Emma Waters"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bedfordshire_Times_and_Indepen_10_May_1851_0002.jpg",
+      "drive_file_id": "1wJhf_7RoYoeWDhZYb_8DD3o7SZ0j_1PR",
+      "drive_view_url": "https://drive.google.com/file/d/1wJhf_7RoYoeWDhZYb_8DD3o7SZ0j_1PR/view?usp=sharing",
+      "drive_file_name": "1851-05-10 Bedfordshire Times and Independent – Notice, estate of John Williams.jpg",
+      "readable_title": "1851-05-10 Bedfordshire Times and Independent – Notice, estate of John Williams",
+      "source_label": "Bedfordshire Times and Independent, 10 May 1851, p.2, 'NOTICE.' (estate of John Williams; British Newspaper Archive; full text)",
+      "newspaper": "Bedfordshire Times and Independent",
+      "date": "10 May 1851",
+      "page": "2",
+      "people": [
+        "John Williams",
+        "Caroline Hacker",
+        "Evan Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Beds_and_Herts_Pictorial_19_May_1931_0002.jpg",
+      "drive_file_id": "1Ni96-qdVstHZNRjoqGCulsCtsGMYiLEH",
+      "drive_view_url": "https://drive.google.com/file/d/1Ni96-qdVstHZNRjoqGCulsCtsGMYiLEH/view?usp=sharing",
+      "drive_file_name": "1931-05-19 Beds and Herts Pictorial – Death of Ald. H. O. Williams, 40 Years a Public Servant.jpg",
+      "readable_title": "1931-05-19 Beds and Herts Pictorial – Death of Ald. H. O. Williams, 40 Years a Public Servant",
+      "source_label": "Beds and Herts Pictorial, 19 May 1931, p.2, 'DEATH OF ALD. H. O. WILLIAMS — Luton's Great Loss: 40 YEARS A PUBLIC SERVANT — FATHER OF THE TOWN COUNCIL' (British Newspaper Archive; full text)",
+      "newspaper": "Beds and Herts Pictorial",
+      "date": "19 May 1931",
+      "page": "2",
+      "people": [
+        "John Williams",
+        "Robert Edwards",
+        "Evan Owen Williams",
+        "Herbert Owen Williams",
+        "Edith Jane Edwards",
+        "Gwynne Evan Owen Williams",
+        "Dorothy Frances Williams",
+        "Gladys Myfanwy Williams",
+        "Una [Williams]",
+        "Judith Mary Owen Williams",
+        "2nd Lt Meredyth Robert Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B1_1_Beds_and_Herts_Pictorial_19_May_1931_p_2_40_YEARS_A_PUBLIC_SERVANT.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Beds_and_Herts_Pictorial_26_May_1931_0016.jpg",
+      "drive_file_id": "1bgXm8JxJHEI10POgJdGMzvdSwTYzhaO0",
+      "drive_view_url": "https://drive.google.com/file/d/1bgXm8JxJHEI10POgJdGMzvdSwTYzhaO0/view?usp=sharing",
+      "drive_file_name": "1931-05-26 Beds and Herts Pictorial – Alderman Williams' Funeral.jpg",
+      "readable_title": "1931-05-26 Beds and Herts Pictorial – Alderman Williams' Funeral",
+      "source_label": "Beds and Herts Pictorial, 26 May 1931, p.16, 'Alderman Williams' Funeral' (British Newspaper Archive; full text)",
+      "newspaper": "Beds and Herts Pictorial",
+      "date": "26 May 1931",
+      "page": "16",
+      "people": [
+        "Herbert Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B1_2_Beds_and_Herts_Pictorial_26_May_1931_p_16_Alderman_Williams_Funeral.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Beds_and_Herts_Pictorial_30_June_1931_0002.jpg",
+      "drive_file_id": "16k-HWumNJNSAlGVXtzuxfyYdLrcushJn",
+      "drive_view_url": "https://drive.google.com/file/d/16k-HWumNJNSAlGVXtzuxfyYdLrcushJn/view?usp=sharing",
+      "drive_file_name": "1931-06-30 Beds and Herts Pictorial – Death of Mrs. H. O. Williams.jpg",
+      "readable_title": "1931-06-30 Beds and Herts Pictorial – Death of Mrs. H. O. Williams",
+      "source_label": "Beds and Herts Pictorial, 30 June 1931, p.2, 'DEATH OF MRS. H. O. WILLIAMS — Family Twice Bereaved in Six Weeks' (British Newspaper Archive; full text)",
+      "newspaper": "Beds and Herts Pictorial",
+      "date": "30 June 1931",
+      "page": "2",
+      "people": [
+        "Robert Edwards",
+        "Edith Jane Edwards",
+        "Gwynne Evan Owen Williams",
+        "Dorothy Frances Williams",
+        "Gladys Myfanwy Williams",
+        "Una [Williams]",
+        "Judith Mary Owen Williams",
+        "2nd Lt Meredyth Robert Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B1_3_Beds_and_Herts_Pictorial_30_Jun_1931_p_2_DEATH_OF_MRS_H_O_WILLIAMS.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Belfast_NewsLetter_02_August_1985_0011.jpg",
+      "drive_file_id": "1oLuF40cCMZQG7I0gX8e6wSGcMkS9Ayd-",
+      "drive_view_url": "https://drive.google.com/file/d/1oLuF40cCMZQG7I0gX8e6wSGcMkS9Ayd-/view?usp=sharing",
+      "drive_file_name": "1985-08-02 Belfast News-Letter – Agency denial (John Meredith Williams).jpg",
+      "readable_title": "1985-08-02 Belfast News-Letter – Agency denial (John Meredith Williams)",
+      "source_label": "Belfast News-Letter, 2 August 1985, p.11, 'Agency denial' (British Newspaper Archive; full page OCR saved)",
+      "newspaper": "Belfast News-Letter",
+      "date": "2 August 1985",
+      "page": "11",
+      "people": [
+        "John Meredith Williams CBE"
+      ],
+      "transcription_paths": [
+        "newspapers/B3_Agency_denial_1985.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Birmingham_Daily_Post_14_June_1976_0005.jpg",
+      "drive_file_id": "1T6o-j_fervHcwegJqgb7DfFTUangHAJm",
+      "drive_view_url": "https://drive.google.com/file/d/1T6o-j_fervHcwegJqgb7DfFTUangHAJm/view?usp=sharing",
+      "drive_file_name": "1976-06-14 Birmingham Daily Post – Honours list, Prof. Robert Evan Owen Williams.jpg",
+      "readable_title": "1976-06-14 Birmingham Daily Post – Honours list, Prof. Robert Evan Owen Williams",
+      "source_label": "Birmingham Daily Post, 14 June 1976, p.5, 'Honours list — Prof. Robert Evan Owen Williams' (British Newspaper Archive; saved extract)",
+      "newspaper": "Birmingham Daily Post",
+      "date": "14 June 1976",
+      "page": "5",
+      "people": [
+        "Sir Robert Evan Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Robert_Williams_knighthood_1976.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Daily_Telegraph_01_October_1898_0002.jpg",
+      "drive_file_id": "1roZJsFvl-kqUJHA570LMt3fe7UKduT9K",
+      "drive_view_url": "https://drive.google.com/file/d/1roZJsFvl-kqUJHA570LMt3fe7UKduT9K/view?usp=sharing",
+      "drive_file_name": "1898-10-01 Bradford Daily Telegraph – Property sales (T. S. Emerson).jpg",
+      "readable_title": "1898-10-01 Bradford Daily Telegraph – Property sales (T. S. Emerson)",
+      "source_label": "Bradford Daily Telegraph, 1 October 1898, p.2, 'PROPERTY SALES.' (British Newspaper Archive; saved extract)",
+      "newspaper": "Bradford Daily Telegraph",
+      "date": "1 October 1898",
+      "page": "2",
+      "people": [
+        "Thomas Simpson Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Emerson_property_sale_1898.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Daily_Telegraph_04_June_1915_0005.jpg",
+      "drive_file_id": "1kl8sBqZkTcXC2SwDyoiQwBdPerwAWvoD",
+      "drive_view_url": "https://drive.google.com/file/d/1kl8sBqZkTcXC2SwDyoiQwBdPerwAWvoD/view?usp=sharing",
+      "drive_file_name": "1915-06-04 Bradford Daily Telegraph – Death notice, Mary Westwood.jpg",
+      "readable_title": "1915-06-04 Bradford Daily Telegraph – Death notice, Mary Westwood",
+      "source_label": "Bradford Daily Telegraph, 4 June 1915, p.5, 'Death notice — Mary Westwood' (British Newspaper Archive; full text; probable match)",
+      "newspaper": "Bradford Daily Telegraph",
+      "date": "4 June 1915",
+      "page": "5",
+      "people": [
+        "William Westwood",
+        "Mary Crowther"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Mary_Westwood_death_1915.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Daily_Telegraph_18_September_1917_0005.jpg",
+      "drive_file_id": "14A9v0J1iQJfTrTB-6FdsDEEjPVt-2BVC",
+      "drive_view_url": "https://drive.google.com/file/d/14A9v0J1iQJfTrTB-6FdsDEEjPVt-2BVC/view?usp=sharing",
+      "drive_file_name": "1917-09-18 Bradford Daily Telegraph – Bradford Heroes Decorated (Cpl. Emerson).jpg",
+      "readable_title": "1917-09-18 Bradford Daily Telegraph – Bradford Heroes Decorated (Cpl. Emerson)",
+      "source_label": "Bradford Daily Telegraph, 18 September 1917, p.5, 'BRADFORD HEROES DECORATED' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Daily Telegraph",
+      "date": "18 September 1917",
+      "page": "5",
+      "people": [
+        "John Harold Emerson, M.M."
+      ],
+      "transcription_paths": [
+        "newspapers/B1_5_Bradford_Daily_Telegraph_18_Sep_1917_p_5_BRADFORD_HEROES_DECORATED.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Daily_Telegraph_25_November_1914_0005.jpg",
+      "drive_file_id": "1RR3YGk2X-0zLoP2gl7pLlzcojuimsJEx",
+      "drive_view_url": "https://drive.google.com/file/d/1RR3YGk2X-0zLoP2gl7pLlzcojuimsJEx/view?usp=sharing",
+      "drive_file_name": "1914-11-25 Bradford Daily Telegraph – Death notice, William Westwood.jpg",
+      "readable_title": "1914-11-25 Bradford Daily Telegraph – Death notice, William Westwood",
+      "source_label": "Bradford Daily Telegraph, 25 November 1914, p.5, 'Death notice — William Westwood' (British Newspaper Archive; full text; probable match)",
+      "newspaper": "Bradford Daily Telegraph",
+      "date": "25 November 1914",
+      "page": "5",
+      "people": [
+        "William Westwood",
+        "Mary Crowther"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_William_Westwood_death_1914.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Observer_09_March_1937_0008.jpg",
+      "drive_file_id": "13702BPkTR_PjTm2sH8_EHfy6jG1zIsCH",
+      "drive_view_url": "https://drive.google.com/file/d/13702BPkTR_PjTm2sH8_EHfy6jG1zIsCH/view?usp=sharing",
+      "drive_file_name": "1937-03-09 Bradford Observer – Deaths, Elizabeth Hartley.jpg",
+      "readable_title": "1937-03-09 Bradford Observer – Deaths, Elizabeth Hartley",
+      "source_label": "Bradford Observer, 9 March 1937, p.8, 'Deaths — Elizabeth Hartley' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Observer",
+      "date": "9 March 1937",
+      "page": "8",
+      "people": [
+        "Elizabeth Westwood"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Elizabeth_Hartley_death_1937.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Observer_10_November_1950_0005.jpg",
+      "drive_file_id": "1uX5LgbNfy-VO7kXbDaXyhjLHwnz0z2cg",
+      "drive_view_url": "https://drive.google.com/file/d/1uX5LgbNfy-VO7kXbDaXyhjLHwnz0z2cg/view?usp=sharing",
+      "drive_file_name": "1950-11-10 Bradford Observer – Shipley Golfer Dies at Work (Luther Hartley).jpg",
+      "readable_title": "1950-11-10 Bradford Observer – Shipley Golfer Dies at Work (Luther Hartley)",
+      "source_label": "Bradford Observer, 10 November 1950, p.5, 'SHIPLEY GOLFER DIES AT WORK — Salts dyehouse manager' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Observer",
+      "date": "10 November 1950",
+      "page": "5",
+      "people": [
+        "Luther Hartley"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Luther_Shipley_Golfer_1950.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Observer_11_March_1942_0002.jpg",
+      "drive_file_id": "10uiNNvr96B_3t5E89jQBwSKohshAXkdV",
+      "drive_view_url": "https://drive.google.com/file/d/10uiNNvr96B_3t5E89jQBwSKohshAXkdV/view?usp=sharing",
+      "drive_file_name": "1942-03-11 Bradford Observer – Deaths, Albert George Hartley.jpg",
+      "readable_title": "1942-03-11 Bradford Observer – Deaths, Albert George Hartley",
+      "source_label": "Bradford Observer, 11 March 1942, p.2, 'Deaths — Albert George Hartley' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Observer",
+      "date": "11 March 1942",
+      "page": "2",
+      "people": [
+        "Albert George Hartley"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Albert_Hartley_death_1942.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Observer_11_November_1950_0002.jpg",
+      "drive_file_id": "1ezjGJnUumT1XCcq9ChXpf2si2XpRx_G7",
+      "drive_view_url": "https://drive.google.com/file/d/1ezjGJnUumT1XCcq9ChXpf2si2XpRx_G7/view?usp=sharing",
+      "drive_file_name": "1950-11-11 Bradford Observer – Deaths, Luther Hartley.jpg",
+      "readable_title": "1950-11-11 Bradford Observer – Deaths, Luther Hartley",
+      "source_label": "Bradford Observer, 11 November 1950, p.2, 'Deaths — Luther Hartley' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Observer",
+      "date": "11 November 1950",
+      "page": "2",
+      "people": [
+        "Luther Hartley",
+        "Doris Oddy"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Luther_death_notice_1950.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Observer_18_June_1952_0005.jpg",
+      "drive_file_id": "1uMfMrA2L0bEtc3QZNwi3BN6TzyZBHIty",
+      "drive_view_url": "https://drive.google.com/file/d/1uMfMrA2L0bEtc3QZNwi3BN6TzyZBHIty/view?usp=sharing",
+      "drive_file_name": "1952-06-18 Bradford Observer – Services' Queen (Jean Emerson).jpg",
+      "readable_title": "1952-06-18 Bradford Observer – Services' Queen (Jean Emerson)",
+      "source_label": "Bradford Observer, 18 June 1952, p.5, 'SERVICES' \"QUEEN\"' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Observer",
+      "date": "18 June 1952",
+      "page": "5",
+      "people": [
+        "Jean Constance Emerson",
+        "Louis Emerson",
+        "Helen Fleming",
+        "Jean Emerson (daughter of Louis Emerson)",
+        "Unnamed daughter of Louis and Helen Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B9_Jean_Emerson_Services_Queen_1952.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bradford_Observer_29_April_1852_0008.jpg",
+      "drive_file_id": "1p4i-uivJIvoxwNYMVC163OsrHE3Ri4nK",
+      "drive_view_url": "https://drive.google.com/file/d/1p4i-uivJIvoxwNYMVC163OsrHE3Ri4nK/view?usp=sharing",
+      "drive_file_name": "1852-04-29 Bradford Observer – Marriages, Westwood and Crowther.jpg",
+      "readable_title": "1852-04-29 Bradford Observer – Marriages, Westwood and Crowther",
+      "source_label": "Bradford Observer, 29 April 1852, p.8, 'MARRIAGES — Westwood and Crowther' (British Newspaper Archive; full text)",
+      "newspaper": "Bradford Observer",
+      "date": "29 April 1852",
+      "page": "8",
+      "people": [
+        "William Westwood",
+        "Mary Crowther"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Westwood_Crowther_marriage_1852.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Brecon_County_Times_02_August_1873_0002.jpg",
+      "drive_file_id": "1xnd_683Vf81V-7eNULMl-DrW8QYVlyiB",
+      "drive_view_url": "https://drive.google.com/file/d/1xnd_683Vf81V-7eNULMl-DrW8QYVlyiB/view?usp=sharing",
+      "drive_file_name": "1873-08-02 Brecon County Times – Deaths, Jane Edwards.jpg",
+      "readable_title": "1873-08-02 Brecon County Times – Deaths, Jane Edwards",
+      "source_label": "Brecon County Times, 2 August 1873, p.2, 'DEATHS. — Jane Edwards' (British Newspaper Archive; full notice)",
+      "newspaper": "Brecon County Times",
+      "date": "2 August 1873",
+      "page": "2",
+      "people": [
+        "Jane Williams",
+        "Edith Jane Edwards"
+      ],
+      "transcription_paths": [
+        "newspapers/B8_Jane_Edwards_death_1873.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Brecon_Reporter_and_South_Wale_17_September_1864_0001.jpg",
+      "drive_file_id": "1jPnI0ce7cbD27VQwU5lTc7YrkxL-WCBX",
+      "drive_view_url": "https://drive.google.com/file/d/1jPnI0ce7cbD27VQwU5lTc7YrkxL-WCBX/view?usp=sharing",
+      "drive_file_name": "1864-09-17 Brecon Reporter – Death, Robert Edwards.jpg",
+      "readable_title": "1864-09-17 Brecon Reporter – Death, Robert Edwards",
+      "source_label": "Brecon Reporter and South Wales General Advertiser, 17 September 1864, p.1, 'Death. — Robert Edwards' (British Newspaper Archive; full notice)",
+      "newspaper": "Brecon Reporter and South Wales General Advertiser",
+      "date": "17 September 1864",
+      "page": "1",
+      "people": [
+        "Jane Williams",
+        "Robert Edwards",
+        "Edith Jane Edwards"
+      ],
+      "transcription_paths": [
+        "newspapers/B8_Robert_Edwards_death_1864.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Bucks_Herald_04_August_1860_0008.jpg",
+      "drive_file_id": "1vceSNF9c-pZ3ygC3-LwuXRChawS-yirC",
+      "drive_view_url": "https://drive.google.com/file/d/1vceSNF9c-pZ3ygC3-LwuXRChawS-yirC/view?usp=sharing",
+      "drive_file_name": "1860-08-04 Bucks Herald – Marriage, Scott and Williams.jpg",
+      "readable_title": "1860-08-04 Bucks Herald – Marriage, Scott and Williams",
+      "source_label": "Bucks Herald, 4 August 1860, p.8, 'BIRTHS, MARRIAGES, DEATHS. — Scott—Williams' (British Newspaper Archive; full text)",
+      "newspaper": "Bucks Herald",
+      "date": "4 August 1860",
+      "page": "8",
+      "people": [
+        "Emma Williams (Scott)"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Emma_Williams_Bucks_marriage_1860.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Dunstable_Gazette_21_September_1898_0005.jpg",
+      "drive_file_id": "1AcrKcnU0PKKQJSIrwedswJD3Ftm2foCc",
+      "drive_view_url": "https://drive.google.com/file/d/1AcrKcnU0PKKQJSIrwedswJD3Ftm2foCc/view?usp=sharing",
+      "drive_file_name": "1898-09-21 Dunstable Gazette – Deaths (John Williams, probable).jpg",
+      "readable_title": "1898-09-21 Dunstable Gazette – Deaths (John Williams, probable)",
+      "source_label": "Dunstable Gazette, 21 September 1898, p.5, 'DEATHS.' (probable match; British Newspaper Archive; full notice)",
+      "newspaper": "Dunstable Gazette",
+      "date": "21 September 1898",
+      "page": "5",
+      "people": [
+        "John Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Daily_Guardian_06_November_1907_0006.jpg",
+      "drive_file_id": "1FXc6wsLq8SkL3oJbGHUussjsWUcCasjc",
+      "drive_view_url": "https://drive.google.com/file/d/1FXc6wsLq8SkL3oJbGHUussjsWUcCasjc/view?usp=sharing",
+      "drive_file_name": "1907-11-06 Halifax Daily Guardian – Halifax Antiquarian Society, Elland Sixty-Five Years Ago.jpg",
+      "readable_title": "1907-11-06 Halifax Daily Guardian – Halifax Antiquarian Society, Elland Sixty-Five Years Ago",
+      "source_label": "Halifax Daily Guardian, 6 November 1907, p.6, 'HALIFAX ANTIQUARIAN SOCIETY. ELLAND SIXTY-FIVE YEARS AGO.' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Daily Guardian",
+      "date": "6 November 1907",
+      "page": "6",
+      "people": [
+        "Thomas Simpson Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B9_Halifax_Antiquarian_Society_1907.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Daily_Guardian_07_April_1908_0006.jpg",
+      "drive_file_id": "14KN3iC5GnXJqFiOcsJVblPPz7XQ-ZCoL",
+      "drive_view_url": "https://drive.google.com/file/d/14KN3iC5GnXJqFiOcsJVblPPz7XQ-ZCoL/view?usp=sharing",
+      "drive_file_name": "1908-04-07 Halifax Daily Guardian – Death of Mr. T. S. Emerson.jpg",
+      "readable_title": "1908-04-07 Halifax Daily Guardian – Death of Mr. T. S. Emerson",
+      "source_label": [
+        "Halifax Daily Guardian, 7 April 1908, p.6, 'DEATHS — Thomas S. Emerson' (British Newspaper Archive; full text)",
+        "Halifax Daily Guardian, 7 April 1908, p.6, 'DEATH OF MR. T. S. EMERSON — Former Well-known Landlord.' (British Newspaper Archive; full text)"
+      ],
+      "newspaper": "Halifax Daily Guardian",
+      "date": "7 April 1908",
+      "page": "6",
+      "people": [
+        "Thomas Simpson Emerson",
+        "Christiana Millward"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Thomas_death_1908.md",
+        "newspapers/B5_Thomas_obituary_1908.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Daily_Guardian_08_April_1908_0005.jpg",
+      "drive_file_id": "1QSrrRlHW85kwG4B55JLFl0UiFfAQw1ze",
+      "drive_view_url": "https://drive.google.com/file/d/1QSrrRlHW85kwG4B55JLFl0UiFfAQw1ze/view?usp=sharing",
+      "drive_file_name": "1908-04-08 Halifax Daily Guardian – Halifax Antiquarians, death of the late Mr. Emerson.jpg",
+      "readable_title": "1908-04-08 Halifax Daily Guardian – Halifax Antiquarians, death of the late Mr. Emerson",
+      "source_label": "Halifax Daily Guardian, 8 April 1908, p.5, 'HALIFAX ANTIQUARIANS. / THE DEATH OF THE LATE MR. EMERSON.' (British Newspaper Archive; saved extract)",
+      "newspaper": "Halifax Daily Guardian",
+      "date": "8 April 1908",
+      "page": "5",
+      "people": [
+        "Thomas Simpson Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Halifax_Antiquarians_1908.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Daily_Guardian_09_April_1908_0006.jpg",
+      "drive_file_id": "145HWccg9ybE34c2YR2rD0am8WtuIKQzn",
+      "drive_view_url": "https://drive.google.com/file/d/145HWccg9ybE34c2YR2rD0am8WtuIKQzn/view?usp=sharing",
+      "drive_file_name": "1908-04-09 Halifax Daily Guardian – Funeral of Mr. T. S. Emerson.jpg",
+      "readable_title": "1908-04-09 Halifax Daily Guardian – Funeral of Mr. T. S. Emerson",
+      "source_label": "Halifax Daily Guardian, 9 April 1908, p.6, 'FUNERAL OF MR. T. S. EMERSON.' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Daily Guardian",
+      "date": "9 April 1908",
+      "page": "6",
+      "people": [
+        "Thomas Simpson Emerson",
+        "Christiana Millward",
+        "George Edward Emerson",
+        "Mary Hannah Pickles",
+        "Louis Emerson",
+        "Annie (Anne) Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Thomas_funeral_1908.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_02_October_1897_0004.jpg",
+      "drive_file_id": "1yYHEPVHQlpKMPXHjrV9Tsf0wbhkuSAaD",
+      "drive_view_url": "https://drive.google.com/file/d/1yYHEPVHQlpKMPXHjrV9Tsf0wbhkuSAaD/view?usp=sharing",
+      "drive_file_name": "1897-10-02 Halifax Evening Courier – Royal Oak Inn advert (Mrs. Emerson).jpg",
+      "readable_title": "1897-10-02 Halifax Evening Courier – Royal Oak Inn advert (Mrs. Emerson)",
+      "source_label": "Halifax Evening Courier, 2 October 1897, p.4, 'WANTED — Mrs. Emerson, Royal Oak Inn' (British Newspaper Archive; full text; probable identification of Mrs Emerson as Christiana)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "2 October 1897",
+      "page": "4",
+      "people": [
+        "Thomas Simpson Emerson",
+        "Christiana Millward"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Royal_Oak_advert_1897.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_03_June_1955_0006.jpg",
+      "drive_file_id": "16ZVZ--_OWKhdkadQvroVpnLcpnPV4inA",
+      "drive_view_url": "https://drive.google.com/file/d/16ZVZ--_OWKhdkadQvroVpnLcpnPV4inA/view?usp=sharing",
+      "drive_file_name": "1955-06-03 Halifax Evening Courier – Tribute to a housekeeper (Anne Emerson).jpg",
+      "readable_title": "1955-06-03 Halifax Evening Courier – Tribute to a housekeeper (Anne Emerson)",
+      "source_label": "Halifax Evening Courier, 3 June 1955, p.6, 'Tribute to a housekeeper' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "3 June 1955",
+      "page": "6",
+      "people": [
+        "Annie (Anne) Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B9_Anne_bequest_1955.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_06_February_1925_0004.jpg",
+      "drive_file_id": "1iCgy5wqlVlvPGN6IQ0MWqzGL6GuvN7IU",
+      "drive_view_url": "https://drive.google.com/file/d/1iCgy5wqlVlvPGN6IQ0MWqzGL6GuvN7IU/view?usp=sharing",
+      "drive_file_name": "1925-02-06 Halifax Evening Courier – Death notice, Christiana Emerson.jpg",
+      "readable_title": "1925-02-06 Halifax Evening Courier – Death notice, Christiana Emerson",
+      "source_label": "Halifax Evening Courier, 6 February 1925, p.4, 'Death notice — Christiana Emerson' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "6 February 1925",
+      "page": "4",
+      "people": [
+        "Thomas Simpson Emerson",
+        "Christiana Millward"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Christiana_death_1925.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_07_December_1904_0005.jpg",
+      "drive_file_id": "1A4iBeXf7YEfFzEfDmcqJKFmD5ja1n28Y",
+      "drive_view_url": "https://drive.google.com/file/d/1A4iBeXf7YEfFzEfDmcqJKFmD5ja1n28Y/view?usp=sharing",
+      "drive_file_name": "1904-12-07 Halifax Evening Courier – Halifax Antiquarian Society annual meeting.jpg",
+      "readable_title": "1904-12-07 Halifax Evening Courier – Halifax Antiquarian Society annual meeting",
+      "source_label": "Halifax Evening Courier, 7 December 1904, p.5, 'HALIFAX ANTIQUARIAN SOCIETY. ANNUAL MEETING.' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "7 December 1904",
+      "page": "5",
+      "people": [
+        "Thomas Simpson Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B9_Halifax_Antiquarian_Society_1904.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_07_December_1954_0002.jpg",
+      "drive_file_id": "1pNBmkm9RiB7j3id5zP9Pt-QvPwkPs7-3",
+      "drive_view_url": "https://drive.google.com/file/d/1pNBmkm9RiB7j3id5zP9Pt-QvPwkPs7-3/view?usp=sharing",
+      "drive_file_name": "1954-12-07 Halifax Evening Courier – Death of Mrs. L. Emerson.jpg",
+      "readable_title": "1954-12-07 Halifax Evening Courier – Death of Mrs. L. Emerson",
+      "source_label": "Halifax Evening Courier, 7 December 1954, p.2, 'Death of Mrs. L. Emerson' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "7 December 1954",
+      "page": "2",
+      "people": [
+        "Louis Emerson",
+        "Helen Fleming",
+        "Jean Emerson (daughter of Louis Emerson)",
+        "Unnamed daughter of Louis and Helen Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B9_Helen_Emerson_death_1954.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_10_December_1947_0002.jpg",
+      "drive_file_id": "12w6rO9-f21Ts9ssCnpBJgT3_ZnixBvRx",
+      "drive_view_url": "https://drive.google.com/file/d/12w6rO9-f21Ts9ssCnpBJgT3_ZnixBvRx/view?usp=sharing",
+      "drive_file_name": "1947-12-10 Halifax Evening Courier – Housewives' Exchange (Anne Emerson).jpg",
+      "readable_title": "1947-12-10 Halifax Evening Courier – Housewives' Exchange (Anne Emerson)",
+      "source_label": "Halifax Evening Courier, 10 December 1947, p.2, 'Those Workman Fares / In Housewives' Exchange' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "10 December 1947",
+      "page": "2",
+      "people": [
+        "Annie (Anne) Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B9_Anne_Womans_Hour_1947.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Halifax_Evening_Courier_20_January_1914_0006.jpg",
+      "drive_file_id": "1NwLOXzFtHlenNqjvwwvH5Lvbna__bM6z",
+      "drive_view_url": "https://drive.google.com/file/d/1NwLOXzFtHlenNqjvwwvH5Lvbna__bM6z/view?usp=sharing",
+      "drive_file_name": "1914-01-20 Halifax Evening Courier – Deaths, George Edward Emerson.jpg",
+      "readable_title": "1914-01-20 Halifax Evening Courier – Deaths, George Edward Emerson",
+      "source_label": "Halifax Evening Courier, 20 January 1914, p.6, 'Deaths — George Edward Emerson' (British Newspaper Archive; full text)",
+      "newspaper": "Halifax Evening Courier",
+      "date": "20 January 1914",
+      "page": "6",
+      "people": [
+        "Thomas Simpson Emerson",
+        "Christiana Millward",
+        "George Edward Emerson",
+        "Mary Hannah Pickles"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_George_Edward_death_1914.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Hertford_Mercury_and_Reformer_12_October_1878_0003.jpg",
+      "drive_file_id": "19vz1KxlHbBNINgNGkg4WvM9UARMspLhT",
+      "drive_view_url": "https://drive.google.com/file/d/19vz1KxlHbBNINgNGkg4WvM9UARMspLhT/view?usp=sharing",
+      "drive_file_name": "1878-10-12 Hertford Mercury and Reformer – Marriage, Williams and Edwards.jpg",
+      "readable_title": "1878-10-12 Hertford Mercury and Reformer – Marriage, Williams and Edwards",
+      "source_label": "Hertford Mercury and Reformer, 12 October 1878, p.3, 'WILLIAMS—EDWARDS.' (British Newspaper Archive; full notice)",
+      "newspaper": "Hertford Mercury and Reformer",
+      "date": "12 October 1878",
+      "page": "3",
+      "people": [
+        "Robert Edwards",
+        "Herbert Owen Williams",
+        "Edith Jane Edwards"
+      ],
+      "transcription_paths": [
+        "newspapers/B8_Herbert_Edith_Hertford_marriage_1878.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Liverpool_Daily_Post_15_June_1985_0006.jpg",
+      "drive_file_id": "1LepIDmyH8UwpdRQMDo9-Em2_TvdumjLS",
+      "drive_view_url": "https://drive.google.com/file/d/1LepIDmyH8UwpdRQMDo9-Em2_TvdumjLS/view?usp=sharing",
+      "drive_file_name": "1985-06-15 Liverpool Daily Post – Queen's Birthday Honours, David Innes Williams.jpg",
+      "readable_title": "1985-06-15 Liverpool Daily Post – Queen's Birthday Honours, David Innes Williams",
+      "source_label": "Liverpool Daily Post, 15 June 1985, p.6, 'QUEEN'S BIRTHDAY HONOURS — Knights Bachelor — David Innes Williams' (British Newspaper Archive; saved extract)",
+      "newspaper": "Liverpool Daily Post",
+      "date": "15 June 1985",
+      "page": "6",
+      "people": [
+        "Sir David Innes Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_David_Williams_knighthood_1985.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Liverpool_Daily_Post_Welsh_Edi_11_June_1988_0012.jpg",
+      "drive_file_id": "1QDnKyRwIPAlTWNqGEktErwEjoksJ8cye",
+      "drive_view_url": "https://drive.google.com/file/d/1QDnKyRwIPAlTWNqGEktErwEjoksJ8cye/view?usp=sharing",
+      "drive_file_name": "1988-06-11 Liverpool Daily Post (Welsh Edition) – Queen's Birthday Honours (John Meredith Williams CBE).jpg",
+      "readable_title": "1988-06-11 Liverpool Daily Post (Welsh Edition) – Queen's Birthday Honours (John Meredith Williams CBE)",
+      "source_label": "Liverpool Daily Post (Welsh Edition), 11 June 1988, p.12, Queen's Birthday Honours (British Newspaper Archive; full page OCR saved)",
+      "newspaper": "Liverpool Daily Post (Welsh Edition)",
+      "date": "11 June 1988",
+      "page": "12",
+      "people": [
+        "John Meredith Williams CBE"
+      ],
+      "transcription_paths": [
+        "newspapers/B3_CBE_1988.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Liverpool_Daily_Post_Welsh_Edi_18_November_1982_0013.jpg",
+      "drive_file_id": "1nODkw9ecY2-QR4N9hEJQmlOVGbzg1a78",
+      "drive_view_url": "https://drive.google.com/file/d/1nODkw9ecY2-QR4N9hEJQmlOVGbzg1a78/view?usp=sharing",
+      "drive_file_name": "1982-11-18 Liverpool Daily Post (Welsh Edition) – WDA chief (John Meredith Williams).jpg",
+      "readable_title": "1982-11-18 Liverpool Daily Post (Welsh Edition) – WDA chief (John Meredith Williams)",
+      "source_label": "Liverpool Daily Post (Welsh Edition), 18 November 1982, p.13, 'WDA chief' (British Newspaper Archive; full page OCR saved)",
+      "newspaper": "Liverpool Daily Post (Welsh Edition)",
+      "date": "18 November 1982",
+      "page": "13",
+      "people": [
+        "John Meredith Williams CBE"
+      ],
+      "transcription_paths": [
+        "newspapers/B3_WDA_chief_1982.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Londonderry_Standard_09_August_1963_0003.jpg",
+      "drive_file_id": "1aaSvtQxWnFRxn6dJJttxSVgN7MfQwrXY",
+      "drive_view_url": "https://drive.google.com/file/d/1aaSvtQxWnFRxn6dJJttxSVgN7MfQwrXY/view?usp=sharing",
+      "drive_file_name": "1963-08-09 Londonderry Standard – Appointments at Maydown Works.jpg",
+      "readable_title": "1963-08-09 Londonderry Standard – Appointments at Maydown Works",
+      "source_label": "Londonderry Standard, 9 August 1963, p.3, 'Appointments at Maydown Works' (probable match; British Newspaper Archive; full page OCR saved)",
+      "newspaper": "Londonderry Standard",
+      "date": "9 August 1963",
+      "page": "3",
+      "people": [
+        "John Meredith Williams CBE"
+      ],
+      "transcription_paths": [
+        "newspapers/B3_Maydown_1963.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_News_and_Bedfordshire_Ch_04_September_1958_0004.jpg",
+      "drive_file_id": "1F_KJ7w-BlRUBHKP--rt-EZwNL51Vb1S8",
+      "drive_view_url": "https://drive.google.com/file/d/1F_KJ7w-BlRUBHKP--rt-EZwNL51Vb1S8/view?usp=sharing",
+      "drive_file_name": "1958-09-04 Luton News and Bedfordshire Chronicle – Wills and estates, Gwynne Evan Owen Williams.jpg",
+      "readable_title": "1958-09-04 Luton News and Bedfordshire Chronicle – Wills and estates, Gwynne Evan Owen Williams",
+      "source_label": "Luton News and Bedfordshire Chronicle, 4 September 1958, p.4, 'WILLS AND ESTATES — Mr. Gwynne Evan Owen Williams' (British Newspaper Archive; full text)",
+      "newspaper": "Luton News and Bedfordshire Chronicle",
+      "date": "4 September 1958",
+      "page": "4",
+      "people": [
+        "Gwynne Evan Owen Williams",
+        "Cecily Mary Innes",
+        "Sir Robert Evan Owen Williams",
+        "Sir David Innes Williams",
+        "John Meredith Williams CBE"
+      ],
+      "transcription_paths": [
+        "newspapers/B4_Gwynne_will_1958.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_News_and_Bedfordshire_Ch_06_February_1958_0002.jpg",
+      "drive_file_id": "1L32D6tvWL_DPXZ6eRXG11I5pxkcqkRn4",
+      "drive_view_url": "https://drive.google.com/file/d/1L32D6tvWL_DPXZ6eRXG11I5pxkcqkRn4/view?usp=sharing",
+      "drive_file_name": "1958-02-06 Luton News and Bedfordshire Chronicle – Surgeon Dies in London Hospital, G. E. O. Williams.jpg",
+      "readable_title": "1958-02-06 Luton News and Bedfordshire Chronicle – Surgeon Dies in London Hospital, G. E. O. Williams",
+      "source_label": [
+        "Luton News and Bedfordshire Chronicle, 6 February 1958, p.2, 'Deaths — WILLIAMS' (British Newspaper Archive; full text)",
+        "Luton News and Bedfordshire Chronicle, 6 February 1958, p.2, 'Surgeon Dies In London Hospital — MR. G. E. O. WILLIAMS' (British Newspaper Archive; full text)"
+      ],
+      "newspaper": "Luton News and Bedfordshire Chronicle",
+      "date": "6 February 1958",
+      "page": "2",
+      "people": [
+        "Gwynne Evan Owen Williams",
+        "Cecily Mary Innes",
+        "Dorothy Frances Williams",
+        "Gladys Myfanwy Williams",
+        "Judith Mary Owen Williams",
+        "Sir Robert Evan Owen Williams",
+        "Sir David Innes Williams",
+        "John Meredith Williams CBE"
+      ],
+      "transcription_paths": [
+        "newspapers/B4_Gwynne_death_notice_1958.md",
+        "newspapers/B4_Gwynne_Surgeon_Dies_1958.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_News_and_Bedfordshire_Ch_31_July_1919_0015.jpg",
+      "drive_file_id": "1OImDPld3PCI2VoLSq5uP-3uv5KGKQWv4",
+      "drive_view_url": "https://drive.google.com/file/d/1OImDPld3PCI2VoLSq5uP-3uv5KGKQWv4/view?usp=sharing",
+      "drive_file_name": "1919-07-31 Luton News and Bedfordshire Chronicle – Deaths, Cecilia Williams.jpg",
+      "readable_title": "1919-07-31 Luton News and Bedfordshire Chronicle – Deaths, Cecilia Williams",
+      "source_label": "Luton News and Bedfordshire Chronicle, 31 July 1919, p.15, 'DEATHS. — Cecilia Williams' (British Newspaper Archive; full text)",
+      "newspaper": "Luton News and Bedfordshire Chronicle",
+      "date": "31 July 1919",
+      "page": "15",
+      "people": [
+        "Cecilia Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Cecilia_Williams_death_1919.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Reporter_12_October_1878_0008.jpg",
+      "drive_file_id": "1AsRNBLsrC-MDwmO-EaaQ5niVqTOOqH3Z",
+      "drive_view_url": "https://drive.google.com/file/d/1AsRNBLsrC-MDwmO-EaaQ5niVqTOOqH3Z/view?usp=sharing",
+      "drive_file_name": "1878-10-12 Luton Reporter – Marriages, Herbert Owen Williams and Edith Jane Edwards.jpg",
+      "readable_title": "1878-10-12 Luton Reporter – Marriages, Herbert Owen Williams and Edith Jane Edwards",
+      "source_label": "Luton Reporter, 12 October 1878, p.8, 'MARRIAGES. — Herbert Owen Williams and Edith Jane Edwards' (British Newspaper Archive; full notice)",
+      "newspaper": "Luton Reporter",
+      "date": "12 October 1878",
+      "page": "8",
+      "people": [
+        "Robert Edwards",
+        "Herbert Owen Williams",
+        "Edith Jane Edwards"
+      ],
+      "transcription_paths": [
+        "newspapers/B8_Herbert_Edith_Luton_marriage_1878.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Reporter_18_December_1886_0005.jpg",
+      "drive_file_id": "1SihV6-J8E1M0SNT5KM-YyQ1_u9nO86UJ",
+      "drive_view_url": "https://drive.google.com/file/d/1SihV6-J8E1M0SNT5KM-YyQ1_u9nO86UJ/view?usp=sharing",
+      "drive_file_name": "1886-12-18 Luton Reporter – Death of Mr. E. O. Williams.jpg",
+      "readable_title": "1886-12-18 Luton Reporter – Death of Mr. E. O. Williams",
+      "source_label": "Luton Reporter, 18 December 1886, p.5, 'DEATH OF MR. E. O. WILLIAMS.' (British Newspaper Archive; full text)",
+      "newspaper": "Luton Reporter",
+      "date": "18 December 1886",
+      "page": "5",
+      "people": [
+        "John Williams",
+        "Evan Owen Williams",
+        "Emma Waters"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Reporter_19_January_1914_0008.jpg",
+      "drive_file_id": "19ABloR_mKnPXonFsPBHkeVGga9DvtESN",
+      "drive_view_url": "https://drive.google.com/file/d/19ABloR_mKnPXonFsPBHkeVGga9DvtESN/view?usp=sharing",
+      "drive_file_name": "1914-01-19 Luton Reporter – Deaths, Caroline Williams.jpg",
+      "readable_title": "1914-01-19 Luton Reporter – Deaths, Caroline Williams",
+      "source_label": "Luton Reporter, 19 January 1914, p.8, 'DUNSTABLE. / DEATHS.' (British Newspaper Archive; full notice)",
+      "newspaper": "Luton Reporter",
+      "date": "19 January 1914",
+      "page": "8",
+      "people": [
+        "Caroline Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Reporter_25_December_1886_0005.jpg",
+      "drive_file_id": "1ENw48aSBTUv2V7tINZr4U82D9-w8zgMj",
+      "drive_view_url": "https://drive.google.com/file/d/1ENw48aSBTUv2V7tINZr4U82D9-w8zgMj/view?usp=sharing",
+      "drive_file_name": "1886-12-25 Luton Reporter – Funeral of Mr. E. O. Williams.jpg",
+      "readable_title": "1886-12-25 Luton Reporter – Funeral of Mr. E. O. Williams",
+      "source_label": "Luton Reporter, 25 December 1886, p.5, 'FUNERAL OF MR. E. O. WILLIAMS.' (British Newspaper Archive; full text)",
+      "newspaper": "Luton Reporter",
+      "date": "25 December 1886",
+      "page": "5",
+      "people": [
+        "Evan Owen Williams",
+        "Emma Waters"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Reporter_26_March_1917_0002.jpg",
+      "drive_file_id": "1TaUhrdMJBhozE-dkboOjjzUFZefn4WWS",
+      "drive_view_url": "https://drive.google.com/file/d/1TaUhrdMJBhozE-dkboOjjzUFZefn4WWS/view?usp=sharing",
+      "drive_file_name": "1917-03-26 Luton Reporter – Luton Alderman's Loss, Noble Young Life Cut Down.jpg",
+      "readable_title": "1917-03-26 Luton Reporter – Luton Alderman's Loss, Noble Young Life Cut Down",
+      "source_label": [
+        "Luton Reporter, 26 March 1917, 'Luton Alderman's Loss: Noble Young Life Cut Down' (quoted by IWM War Memorials Register; BNA viewer link)",
+        "Luton Reporter, 26 March 1917, p.2, 'Luton Alderman's Loss. NOBLE YOUNG LIFE CUT DOWN' (British Newspaper Archive; full text)"
+      ],
+      "newspaper": "Luton Reporter",
+      "date": "26 March 1917",
+      "page": "2",
+      "people": [
+        "Herbert Owen Williams",
+        "Edith Jane Edwards",
+        "Gwynne Evan Owen Williams",
+        "2nd Lt Meredyth Robert Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B1_4_Luton_Reporter_26_Mar_1917_p_2_Luton_Alderman_s_Loss.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Times_and_Advertiser_04_September_1914_0006.jpg",
+      "drive_file_id": "1kdZh3CbCc6EG7uBp0B3WMDnsGasIqBI2",
+      "drive_view_url": "https://drive.google.com/file/d/1kdZh3CbCc6EG7uBp0B3WMDnsGasIqBI2/view?usp=sharing",
+      "drive_file_name": "1914-09-04 Luton Times and Advertiser – Marriages (Gwynne Williams and Cecily Innes).jpg",
+      "readable_title": "1914-09-04 Luton Times and Advertiser – Marriages (Gwynne Williams and Cecily Innes)",
+      "source_label": "Luton Times and Advertiser, 4 September 1914, p.6, 'Births, Marriages, and Deaths — MARRIAGES' (British Newspaper Archive; full text)",
+      "newspaper": "Luton Times and Advertiser",
+      "date": "4 September 1914",
+      "page": "6",
+      "people": [
+        "Gwynne Evan Owen Williams",
+        "Cecily Mary Innes"
+      ],
+      "transcription_paths": [
+        "newspapers/B4_Gwynne_Cecily_marriage_1914.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Luton_Times_and_Advertiser_28_July_1860_0004.jpg",
+      "drive_file_id": "1NDQGGj0LudGJz5zZgZr07tWqJCydjkmM",
+      "drive_view_url": "https://drive.google.com/file/d/1NDQGGj0LudGJz5zZgZr07tWqJCydjkmM/view?usp=sharing",
+      "drive_file_name": "1860-07-28 Luton Times and Advertiser – Marriages, Joel Scott and Emma Williams.jpg",
+      "readable_title": "1860-07-28 Luton Times and Advertiser – Marriages, Joel Scott and Emma Williams",
+      "source_label": "Luton Times and Advertiser, 28 July 1860, p.4, 'Marriages. — Joel Scott and Emma Williams' (British Newspaper Archive; full text)",
+      "newspaper": "Luton Times and Advertiser",
+      "date": "28 July 1860",
+      "page": "4",
+      "people": [
+        "Emma Williams (Scott)"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Emma_Williams_Luton_marriage_1860.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Northampton_Mercury_10_July_1869_0005.jpg",
+      "drive_file_id": "14kSW5j_QVF7ZFBOzuM561Q-_AxaNLjjI",
+      "drive_view_url": "https://drive.google.com/file/d/14kSW5j_QVF7ZFBOzuM561Q-_AxaNLjjI/view?usp=sharing",
+      "drive_file_name": "1869-07-10 Northampton Mercury – Births, marriages and deaths (Caroline Williams).jpg",
+      "readable_title": "1869-07-10 Northampton Mercury – Births, marriages and deaths (Caroline Williams)",
+      "source_label": "Northampton Mercury, 10 July 1869, p.5, birth, marriage and death notices (British Newspaper Archive; full notice)",
+      "newspaper": "Northampton Mercury",
+      "date": "10 July 1869",
+      "page": "5",
+      "people": [
+        "Caroline Hacker"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Northampton_Mercury_14_October_1854_0003.jpg",
+      "drive_file_id": "1k8m-v4T_HkhOOdUITNXilyEG0ywKVzuS",
+      "drive_view_url": "https://drive.google.com/file/d/1k8m-v4T_HkhOOdUITNXilyEG0ywKVzuS/view?usp=sharing",
+      "drive_file_name": "1854-10-14 Northampton Mercury – Married, Daniel Williams and Eliza Myles.jpg",
+      "readable_title": "1854-10-14 Northampton Mercury – Married, Daniel Williams and Eliza Myles",
+      "source_label": "Northampton Mercury, 14 October 1854, p.3, 'MARRIED. — Daniel Williams and Eliza Myles' (British Newspaper Archive; full text)",
+      "newspaper": "Northampton Mercury",
+      "date": "14 October 1854",
+      "page": "3",
+      "people": [
+        "Daniel Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Daniel_Williams_marriage_1854.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Pawnbrokers_Gazette_16_November_1901_0007.jpg",
+      "drive_file_id": "1w0BsPOzMvXB3O0kWv-AsD4FTsNy1qGTp",
+      "drive_view_url": "https://drive.google.com/file/d/1w0BsPOzMvXB3O0kWv-AsD4FTsNy1qGTp/view?usp=sharing",
+      "drive_file_name": "1901-11-16 Pawnbrokers' Gazette – Letter from Geo. E. Emerson, Halifax.jpg",
+      "readable_title": "1901-11-16 Pawnbrokers' Gazette – Letter from Geo. E. Emerson, Halifax",
+      "source_label": "Pawnbrokers' Gazette, 16 November 1901, p.7, 'Letter from Geo. E. Emerson, Halifax' (British Newspaper Archive; full text; probable match)",
+      "newspaper": "Pawnbrokers' Gazette",
+      "date": "16 November 1901",
+      "page": "7",
+      "people": [
+        "George Edward Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_George_pawnbroker_letter_1901.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Salisbury_and_Winchester_Journ_24_August_1829_0004.jpg",
+      "drive_file_id": "10RBNEN7yN9gvoKEXrtvAZS6alDyLlWW8",
+      "drive_view_url": "https://drive.google.com/file/d/10RBNEN7yN9gvoKEXrtvAZS6alDyLlWW8/view?usp=sharing",
+      "drive_file_name": "1829-08-24 Salisbury and Winchester Journal – Death notice, Rev. Thomas Williams.jpg",
+      "readable_title": "1829-08-24 Salisbury and Winchester Journal – Death notice, Rev. Thomas Williams",
+      "source_label": "Salisbury and Winchester Journal, 24 August 1829, p.4, 'Death notice — Rev. Thomas Williams, Curate of Preston Candover' (British Newspaper Archive; full notice)",
+      "newspaper": "Salisbury and Winchester Journal",
+      "date": "24 August 1829",
+      "page": "4",
+      "people": [
+        "Rev. Thomas Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B8_Rev_Thomas_Williams_death_1829.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Sherborne_Mercury_26_February_1850_0004.jpg",
+      "drive_file_id": "1ZMLYMrql9QjFue-2dBOm4T3wU62v_P-W",
+      "drive_view_url": "https://drive.google.com/file/d/1ZMLYMrql9QjFue-2dBOm4T3wU62v_P-W/view?usp=sharing",
+      "drive_file_name": "1850-02-26 Sherborne Mercury – Births, marriages, deaths (John Williams).jpg",
+      "readable_title": "1850-02-26 Sherborne Mercury – Births, marriages, deaths (John Williams)",
+      "source_label": "Sherborne Mercury, 26 February 1850, p.4, 'BIRTHS. MARRIAGES, DEATHS.' (British Newspaper Archive; full notice)",
+      "newspaper": "Sherborne Mercury",
+      "date": "26 February 1850",
+      "page": "4",
+      "people": [
+        "John Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Shipley_Times_and_Express_21_September_1917_0005.jpg",
+      "drive_file_id": "1iqa6qvHRvPMHNa-4SnWkvABvXEOX9DzH",
+      "drive_view_url": "https://drive.google.com/file/d/1iqa6qvHRvPMHNa-4SnWkvABvXEOX9DzH/view?usp=sharing",
+      "drive_file_name": "1917-09-21 Shipley Times and Express – Clayton, Cpl. Emerson Wins Distinction.jpg",
+      "readable_title": "1917-09-21 Shipley Times and Express – Clayton, Cpl. Emerson Wins Distinction",
+      "source_label": "Shipley Times and Express, 21 September 1917, p.5, 'CLAYTON. CPL. EMERSON WINS DISTINCTION' (British Newspaper Archive; full text)",
+      "newspaper": "Shipley Times and Express",
+      "date": "21 September 1917",
+      "page": "5",
+      "people": [
+        "John Harold Emerson, M.M."
+      ],
+      "transcription_paths": [
+        "newspapers/B1_6_Shipley_Times_and_Express_21_Sep_1917_p_5_CLAYTON_CPL_EMERSON_WINS_DISTINCTION.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Shipley_Times_and_Express_27_January_1943_0001.jpg",
+      "drive_file_id": "1jTyLdNsNlIseJfXW81tYm0QeUPgiDKdk",
+      "drive_view_url": "https://drive.google.com/file/d/1jTyLdNsNlIseJfXW81tYm0QeUPgiDKdk/view?usp=sharing",
+      "drive_file_name": "1943-01-27 Shipley Times and Express – Deaths, Mary Hannah Emerson.jpg",
+      "readable_title": "1943-01-27 Shipley Times and Express – Deaths, Mary Hannah Emerson",
+      "source_label": "Shipley Times and Express, 27 January 1943, p.1, 'DEATHS — Mary Hannah Emerson' (British Newspaper Archive; full text)",
+      "newspaper": "Shipley Times and Express",
+      "date": "27 January 1943",
+      "page": "1",
+      "people": [
+        "Mary Hannah Pickles"
+      ],
+      "transcription_paths": [
+        "newspapers/B5_Mary_Hannah_death_1943.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Shropshire_Star_18_March_1972_0005.jpg",
+      "drive_file_id": "1g8pDbz9gm4mPtC6LmYcUqTcwRkcOcwrk",
+      "drive_view_url": "https://drive.google.com/file/d/1g8pDbz9gm4mPtC6LmYcUqTcwRkcOcwrk/view?usp=sharing",
+      "drive_file_name": "1972-03-18 Shropshire Star – New health lab leader (Robert Evan Owen Williams).jpg",
+      "readable_title": "1972-03-18 Shropshire Star – New health lab leader (Robert Evan Owen Williams)",
+      "source_label": "Shropshire Star, 18 March 1972, p.5, 'New health lab leader' (British Newspaper Archive; full text)",
+      "newspaper": "Shropshire Star",
+      "date": "18 March 1972",
+      "page": "5",
+      "people": [
+        "Sir Robert Evan Owen Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Robert_Williams_appointment_1972.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Surrey_Mirror_16_January_1914_0005.jpg",
+      "drive_file_id": "12i3hHppdQLnGVKMMgoaPht-rAWP0lTWf",
+      "drive_view_url": "https://drive.google.com/file/d/12i3hHppdQLnGVKMMgoaPht-rAWP0lTWf/view?usp=sharing",
+      "drive_file_name": "1914-01-16 Surrey Mirror – Death of Miss C. Williams.jpg",
+      "readable_title": "1914-01-16 Surrey Mirror – Death of Miss C. Williams",
+      "source_label": "Surrey Mirror, 16 January 1914, p.5, 'Death of Miss C. Williams.' (British Newspaper Archive; full text)",
+      "newspaper": "Surrey Mirror",
+      "date": "16 January 1914",
+      "page": "5",
+      "people": [
+        "Caroline Williams"
+      ],
+      "transcription_paths": [
+        "newspapers/B2_Luton_Williams_1800s_full_report.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/The_Scotsman_19_August_1914_0004.jpg",
+      "drive_file_id": "1g7R2kPtS4K8URHbPjgT0ZI3grXKyydpv",
+      "drive_view_url": "https://drive.google.com/file/d/1g7R2kPtS4K8URHbPjgT0ZI3grXKyydpv/view?usp=sharing",
+      "drive_file_name": "1914-08-19 The Scotsman – Marriage, Gwynne Williams and Cecily Innes.jpg",
+      "readable_title": "1914-08-19 The Scotsman – Marriage, Gwynne Williams and Cecily Innes",
+      "source_label": "The Scotsman, 19 August 1914, p.4, 'Social news (no separate headline)' (British Newspaper Archive; full text)",
+      "newspaper": "The Scotsman",
+      "date": "19 August 1914",
+      "page": "4",
+      "people": [
+        "Gwynne Evan Owen Williams",
+        "Cecily Mary Innes"
+      ],
+      "transcription_paths": [
+        "newspapers/B4_Gwynne_Cecily_Scotsman_1914.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Welshman_13_December_1850_0003.jpg",
+      "drive_file_id": "184y2wrZnW_RWXPPCLzv0rSAi_ClEOCFr",
+      "drive_view_url": "https://drive.google.com/file/d/184y2wrZnW_RWXPPCLzv0rSAi_ClEOCFr/view?usp=sharing",
+      "drive_file_name": "1850-12-13 Welshman – Married, Robert Edwards and Jane Williams.jpg",
+      "readable_title": "1850-12-13 Welshman – Married, Robert Edwards and Jane Williams",
+      "source_label": "Welshman, 13 December 1850, p.3, 'MARRIED. — Robert Edwards and Jane Williams' (British Newspaper Archive; full notice)",
+      "newspaper": "Welshman",
+      "date": "13 December 1850",
+      "page": "3",
+      "people": [
+        "Jane Williams",
+        "Robert Edwards"
+      ],
+      "transcription_paths": [
+        "newspapers/B8_Robert_Jane_Edwards_marriage_1850.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Western_Daily_Press_10_June_2003_0012.jpg",
+      "drive_file_id": "1iVIuFZ-rYo6lwiwdBLZTWPKox1_KG8Ip",
+      "drive_view_url": "https://drive.google.com/file/d/1iVIuFZ-rYo6lwiwdBLZTWPKox1_KG8Ip/view?usp=sharing",
+      "drive_file_name": "2003-06-10 Western Daily Press – Hospital infections expert dies at 86 (Sir Robert Williams).jpg",
+      "readable_title": "2003-06-10 Western Daily Press – Hospital infections expert dies at 86 (Sir Robert Williams)",
+      "source_label": "Western Daily Press, 10 June 2003, p.12, 'Hospital infections expert dies at 86' (British Newspaper Archive; full text)",
+      "newspaper": "Western Daily Press",
+      "date": "10 June 2003",
+      "page": "12",
+      "people": [
+        "Cecily Mary Innes",
+        "Sir Robert Evan Owen Williams",
+        "Margaret 'Peggy' Lumsden"
+      ],
+      "transcription_paths": [
+        "newspapers/B7_Robert_Williams_obituary_2003.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Yorkshire_Evening_Post_09_November_1950_0002.jpg",
+      "drive_file_id": "14SMe6HbEexfS11v6SH0gh7fj6vwnFK9b",
+      "drive_view_url": "https://drive.google.com/file/d/14SMe6HbEexfS11v6SH0gh7fj6vwnFK9b/view?usp=sharing",
+      "drive_file_name": "1950-11-09 Yorkshire Evening Post – Manager Dies at Mill (Luther Hartley).jpg",
+      "readable_title": "1950-11-09 Yorkshire Evening Post – Manager Dies at Mill (Luther Hartley)",
+      "source_label": "Yorkshire Evening Post, 9 November 1950, p.2, 'MANAGER DIES AT MILL' (British Newspaper Archive; full text)",
+      "newspaper": "Yorkshire Evening Post",
+      "date": "9 November 1950",
+      "page": "2",
+      "people": [
+        "Luther Hartley"
+      ],
+      "transcription_paths": [
+        "newspapers/B6_Luther_Manager_Dies_1950.md"
+      ],
+      "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/Yorkshire_Post_and_Leeds_Intel_08_May_1953_0004.jpg",
+      "drive_file_id": "1EZ48Vu3-UN2PVJbkzKYpynqCtNp4IjeR",
+      "drive_view_url": "https://drive.google.com/file/d/1EZ48Vu3-UN2PVJbkzKYpynqCtNp4IjeR/view?usp=sharing",
+      "drive_file_name": "1953-05-08 Yorkshire Post and Leeds Intelligencer – Engagement notice (John Meredith Williams and Jean Emerson).jpg",
+      "readable_title": "1953-05-08 Yorkshire Post and Leeds Intelligencer – Engagement notice (John Meredith Williams and Jean Emerson)",
+      "source_label": "Yorkshire Post and Leeds Intelligencer, 8 May 1953, p.4, engagement notice (British Newspaper Archive; full notice)",
+      "newspaper": "Yorkshire Post and Leeds Intelligencer",
+      "date": "8 May 1953",
+      "page": "4",
+      "people": [
+        "Gwynne Evan Owen Williams",
+        "John Harold Emerson, M.M.",
+        "John Meredith Williams CBE",
+        "Jean Constance Emerson"
+      ],
+      "transcription_paths": [
+        "newspapers/B3_engagement_1953.md"
+      ],
+      "public_anyone_with_link": false
+    }
+  ]
+}
