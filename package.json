@@ -1,0 +1,17 @@
+{
+  "name": "williams-emerson-family-tree",
+  "private": true,
+  "scripts": {
+    "sync-assets": "node scripts/sync-assets.mjs",
+    "dev": "node scripts/sync-assets.mjs && next dev --port 43123 --hostname 127.0.0.1",
+    "build": "node scripts/sync-assets.mjs && next build && node scripts/migrate.mjs",
+    "start": "next start --port 43123 --hostname 127.0.0.1"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

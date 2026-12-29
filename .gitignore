@@ -1,0 +1,11 @@
+node_modules/
+AGENTS.md
+.next/
+
+.pglite/
+.env
+.env.*
+content/newspapers/clippings/*.jpg
+content/newspapers/clippings/*.JPG
+content/newspapers/clippings/*.jpeg
+public/__cursor/assets/

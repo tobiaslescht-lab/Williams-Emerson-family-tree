@@ -1,0 +1,27 @@
+# Williams – Emerson Family Tree
+
+Public family tree site. The tree, biographies, newspaper files, and records live in `content/`. Comments are stored in the database and are not part of that folder.
+
+## Pages
+
+- `/` — family tree
+- `/bios_deep.pdf` — bios PDF
+- `/comments` — comments and corrections
+- `/owner` — owner review (Grok Bot sign-in)
+
+## Update the tree content
+
+Replace the files in `content/` and leave the rest of the repo unchanged.
+
+1. Extract the new zips over `content/` so these paths exist:
+   - `content/family_tree.html`
+   - `content/bios_deep.pdf`
+   - `content/newspapers/`
+   - `content/records/` if the update includes records
+2. Run `npm run sync-assets`. This copies newspaper page images into the assets folder used for hosting.
+3. Commit the updated `content/` files except the large `.jpg` clippings, which stay out of git. The sync step puts those images in `public/__cursor/assets/`.
+4. Publish again.
+
+Do not edit `content/family_tree.html` to add the site header or comment form. The site adds those when it serves the page.
+
+Comments already submitted stay in the database when content is replaced.
