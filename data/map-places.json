@@ -508,5 +508,17 @@
     "lon": -1.5376446,
     "label": "Wortley, Crane Moor, Barnsley, South Yorkshire, England, United Kingdom",
     "query": "Wortley, South Yorkshire, England"
+  },
+  "Bendigo": {
+    "lat": -36.75818,
+    "lon": 144.28024,
+    "label": "Bendigo, Greater Bendigo, Victoria, Australia",
+    "query": "Bendigo, Victoria, Australia"
+  },
+  "Hurlingham": {
+    "lat": 51.46861111,
+    "lon": -0.20166667,
+    "label": "Hurlingham, Fulham, London, England",
+    "query": "Hurlingham, Fulham, London, England"
   }
 }

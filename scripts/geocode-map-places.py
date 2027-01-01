@@ -38,6 +38,8 @@ QUERIES = {
     "Fulletby": "Fulletby, Lincolnshire, England",
     "Gargrave": "Gargrave, North Yorkshire, England",
     "Geelong": "Geelong, Victoria, Australia",
+    "Bendigo": "Bendigo, Victoria, Australia",
+    "Hurlingham": "Hurlingham, Fulham, London, England",
     "Great Horton": "Great Horton, Bradford, England",
     "Halifax": "Halifax, West Yorkshire, England",
     "Hampstead": "Hampstead, London, England",

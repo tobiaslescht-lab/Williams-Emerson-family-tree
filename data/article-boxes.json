@@ -1,4 +1,16 @@
 {
+  "1977-03_death_notice_Mark_Jonathan_Williams.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "boxes": [
+      [
+        312,
+        520,
+        1198,
+        830
+      ]
+    ]
+  },
   "Bedfordshire_Mercury_10_May_1890_0005.jpg": {
     "width": 2400,
     "height": 3136,

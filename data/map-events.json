@@ -3447,7 +3447,7 @@
     "type": "residence",
     "placeText": "London",
     "town": "London",
-    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958)"
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958); Hurlingham, Fulham, London (1977)"
   },
   {
     "personId": "john_meredith_williams",
@@ -3457,7 +3457,7 @@
     "type": "residence",
     "placeText": "Calcutta, India (c. 1950\u201351)",
     "town": "Calcutta",
-    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958)"
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958); Hurlingham, Fulham, London (1977)"
   },
   {
     "personId": "john_meredith_williams",
@@ -3467,7 +3467,27 @@
     "type": "residence",
     "placeText": "Welwyn Garden City, Herts (1958)",
     "town": "Welwyn Garden City",
-    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958)"
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958); Hurlingham, Fulham, London (1977)"
+  },
+  {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "Hurlingham, Fulham, London (1977)",
+    "town": "Hurlingham",
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958); Hurlingham, Fulham, London (1977)"
+  },
+  {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "Hurlingham, Fulham, London (1977)",
+    "town": "London",
+    "source": "places: London; Calcutta, India (c. 1950\u201351); Welwyn Garden City, Herts (1958); Hurlingham, Fulham, London (1977)"
   },
   {
     "personId": "john_meredith_williams",
@@ -3480,6 +3500,16 @@
     "source": "He married Jean Constance Emerson in the last quarter of 1953 in Marylebone, London, joining the Williams and Emerson\u2013Hartley families."
   },
   {
+    "personId": "john_meredith_williams",
+    "name": "John Meredith Williams CBE",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "1977: Family living at Hurlingham and Welwyn Garden City (Mark's death notice).",
+    "town": "Welwyn Garden City",
+    "source": "1977: Family living at Hurlingham and Welwyn Garden City (Mark's death notice)."
+  },
+  {
     "personId": "jean_constance_emerson",
     "name": "Jean Constance Emerson",
     "side": "joined",
@@ -3487,7 +3517,7 @@
     "type": "residence",
     "placeText": "North Bierley, West Yorkshire",
     "town": "North Bierley",
-    "source": "places: North Bierley, West Yorkshire \u2192 London"
+    "source": "places: North Bierley, West Yorkshire \u2192 London; Hurlingham, Fulham, London, and Welwyn Garden City (1977)"
   },
   {
     "personId": "jean_constance_emerson",
@@ -3497,7 +3527,37 @@
     "type": "residence",
     "placeText": "London",
     "town": "London",
-    "source": "places: North Bierley, West Yorkshire \u2192 London"
+    "source": "places: North Bierley, West Yorkshire \u2192 London; Hurlingham, Fulham, London, and Welwyn Garden City (1977)"
+  },
+  {
+    "personId": "jean_constance_emerson",
+    "name": "Jean Constance Emerson",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "Hurlingham, Fulham, London, and Welwyn Garden City (1977)",
+    "town": "Welwyn Garden City",
+    "source": "places: North Bierley, West Yorkshire \u2192 London; Hurlingham, Fulham, London, and Welwyn Garden City (1977)"
+  },
+  {
+    "personId": "jean_constance_emerson",
+    "name": "Jean Constance Emerson",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "Hurlingham, Fulham, London, and Welwyn Garden City (1977)",
+    "town": "Hurlingham",
+    "source": "places: North Bierley, West Yorkshire \u2192 London; Hurlingham, Fulham, London, and Welwyn Garden City (1977)"
+  },
+  {
+    "personId": "jean_constance_emerson",
+    "name": "Jean Constance Emerson",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "Hurlingham, Fulham, London, and Welwyn Garden City (1977)",
+    "town": "London",
+    "source": "places: North Bierley, West Yorkshire \u2192 London; Hurlingham, Fulham, London, and Welwyn Garden City (1977)"
   },
   {
     "personId": "jean_constance_emerson",
@@ -3591,13 +3651,43 @@
   },
   {
     "personId": "mark_williams",
-    "name": "Mark J. Williams",
+    "name": "Mark Jonathan Williams",
     "side": "joined",
     "year": null,
     "type": "residence",
     "placeText": "St Pancras, London",
     "town": "St Pancras",
-    "source": "places: St Pancras, London"
+    "source": "places: St Pancras, London; died near Bendigo, Victoria, Australia"
+  },
+  {
+    "personId": "mark_williams",
+    "name": "Mark Jonathan Williams",
+    "side": "joined",
+    "year": 1977,
+    "type": "death",
+    "placeText": "died near Bendigo, Victoria, Australia",
+    "town": "Bendigo",
+    "source": "places: St Pancras, London; died near Bendigo, Victoria, Australia"
+  },
+  {
+    "personId": "mark_williams",
+    "name": "Mark Jonathan Williams",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "1977: Death notice gives the family's homes as Hurlingham and Welwyn Garden City, and names his sisters as Jane and Sarah.",
+    "town": "Welwyn Garden City",
+    "source": "1977: Death notice gives the family's homes as Hurlingham and Welwyn Garden City, and names his sisters as Jane and Sarah."
+  },
+  {
+    "personId": "mark_williams",
+    "name": "Mark Jonathan Williams",
+    "side": "joined",
+    "year": 1977,
+    "type": "residence",
+    "placeText": "1977: Death notice gives the family's homes as Hurlingham and Welwyn Garden City, and names his sisters as Jane and Sarah.",
+    "town": "Hurlingham",
+    "source": "1977: Death notice gives the family's homes as Hurlingham and Welwyn Garden City, and names his sisters as Jane and Sarah."
   },
   {
     "personId": "cecily_hennessy",

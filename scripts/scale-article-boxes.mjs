@@ -5,7 +5,6 @@ const root = process.cwd();
 const sourcePath = path.join(root, "data", "article-boxes-full.json");
 const imageDir = path.join(root, "content", "newspapers", "clippings");
 const outPath = path.join(root, "data", "article-boxes.json");
-const DISPLAY_WIDTH = 2400;
 
 function jpegSize(buffer) {
   if (buffer.length < 4 || buffer[0] !== 0xff || buffer[1] !== 0xd8) {
@@ -67,9 +66,6 @@ for (const name of names) {
   }
   const record = source[name];
   const size = jpegSize(await readFile(path.join(imageDir, name)));
-  if (size.width !== DISPLAY_WIDTH) {
-    throw new Error(`${name} is ${size.width}px wide, expected ${DISPLAY_WIDTH}`);
-  }
   scaled[name] = {
     width: size.width,
     height: size.height,

@@ -3,7 +3,7 @@
   "folder_id": "102oJAVlVV-iUy84w5adiziMl3DF5eJ4q",
   "folder_url": "https://drive.google.com/drive/folders/102oJAVlVV-iUy84w5adiziMl3DF5eJ4q",
   "drive_account": "personal (tobiaslescht@gmail.com)",
-  "article_count": 61,
+  "article_count": 62,
   "public_access": {
     "status": "not set",
     "reason": "The personal Google Drive connector's share tool only grants access to named users, groups or domains; it does not offer 'Anyone with the link'. Folder and files are currently owner-only (checked via permissions listing; unauthenticated folder fetch redirected to Google sign-in).",
@@ -1191,6 +1191,28 @@
         "newspapers/B3_engagement_1953.md"
       ],
       "public_anyone_with_link": false
+    },
+    {
+      "original_clipping_path": "newspapers/clippings/1977-03_death_notice_Mark_Jonathan_Williams.jpg",
+      "drive_file_id": "1tpd5lwSvyzRRfIlLvj7rXuEZO7nW172g",
+      "drive_view_url": "https://drive.google.com/file/d/1tpd5lwSvyzRRfIlLvj7rXuEZO7nW172g/view?usp=sharing",
+      "drive_file_name": "1977-03 Death notice – Mark Jonathan Williams.jpg",
+      "readable_title": "1977-03 Death notice – Mark Jonathan Williams",
+      "source_label": "Family copy of newspaper death notice (title not visible), c. 31 March 1977; photo supplied by Tobias Lescht.",
+      "newspaper": "Not visible on family copy",
+      "date": "c. 31 March 1977",
+      "page": "",
+      "people": [
+        "Mark Jonathan Williams",
+        "John Meredith Williams CBE",
+        "Jean Constance Emerson",
+        "Cecily Jane Hennessy",
+        "Sarah Lescht (née Williams)"
+      ],
+      "transcription_paths": [
+        "newspapers/Mark_Jonathan_Williams_death_notice_1977.md"
+      ],
+      "public_anyone_with_link": true
     }
   ]
 }

@@ -84,6 +84,8 @@ PLACES = [
     ("Sydney", ["Sydney", "Drummoyne", "Rookwood"]),
     ("Melbourne", ["Melbourne"]),
     ("Geelong", ["Geelong"]),
+    ("Bendigo", ["Bendigo"]),
+    ("Hurlingham", ["Hurlingham"]),
     ("Mittagong", ["Mittagong"]),
     ("Caundle Marsh", ["Caundle Marsh"]),
     ("Calcutta", ["Calcutta", "Kolkata"]),
@@ -432,7 +434,7 @@ def extract_places(events, unresolved, person):
                 add(events, unresolved, person, "residence", None, before, "places: " + field, towns_in(before))
             add(events, unresolved, person, "death", death_year, death_bit, "places: " + field)
             continue
-        elif re.search(r"\bd\.\s|death", part, re.I):
+        elif re.search(r"\bd\.\s|\bdied\b|death", part, re.I):
             kind, year = "death", years[-1] if years else death_year
         elif re.search(r"buried", part, re.I):
             kind, year = "burial", years[0] if years else death_year

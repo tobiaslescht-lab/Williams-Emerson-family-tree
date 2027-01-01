@@ -32,13 +32,22 @@ export function driveLinksJson(byPath) {
 }
 
 export function addDriveLinksToBios(text, byPath) {
-  return text.replace(
+  const withSaved = text.replace(
     /\[saved page image\]\((newspapers\/clippings\/[^)]+)\)( \(\[Read on Google Drive\]\([^)]+\)\))?/g,
     (match, clippingPath, already) => {
       if (already) return match;
       const url = byPath[clippingPath];
       if (!url) return match;
       return `[saved page image](${clippingPath}) ([Read on Google Drive](${url}))`;
+    },
+  );
+  return withSaved.replace(
+    /\[([^\]]+)\]\((newspapers\/clippings\/[^)]+)\)( \(\[Read on Google Drive\]\([^)]+\)\))?/g,
+    (match, label, clippingPath, already) => {
+      if (already || label === "saved page image") return match;
+      const url = byPath[clippingPath];
+      if (!url) return match;
+      return `[${label}](${clippingPath}) ([Read on Google Drive](${url}))`;
     },
   );
 }

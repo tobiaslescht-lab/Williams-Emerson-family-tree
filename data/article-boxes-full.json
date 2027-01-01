@@ -754,5 +754,17 @@
     3455
    ]
   ]
+ },
+ "1977-03_death_notice_Mark_Jonathan_Williams.jpg": {
+  "full_width": 1600,
+  "full_height": 1200,
+  "boxes_full_res_x1y1x2y2": [
+   [
+    312,
+    520,
+    1198,
+    830
+   ]
+  ]
  }
 }

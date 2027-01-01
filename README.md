@@ -28,6 +28,6 @@ Do not edit `content/family_tree.html` to add the site header or comment form. T
 
 Newspaper clipping links also get a "Read on Google Drive" link from `drive_article_links.json`. The site adds those when it serves the tree, the bios document, and the newspaper text files. Update that JSON if the Drive files change.
 
-Opening a saved page image shows the highlighted article first, cropped and zoomed. "Show full page" switches to the whole newspaper page. The highlight boxes are in `data/article-boxes.json`, scaled to the 2400px images. If the page images or the full-resolution boxes in `data/article-boxes-full.json` change, run `npm run scale-boxes` after the images are in `content/newspapers/clippings/`.
+Opening a saved page image shows the highlighted article first, cropped and zoomed. "Show full page" switches to the whole newspaper page. The highlight boxes are in `data/article-boxes.json`, scaled from `data/article-boxes-full.json` to each saved image. If the page images or those full-resolution boxes change, run `npm run scale-boxes` after the images are in `content/newspapers/clippings/`.
 
 Comments already submitted stay in the database when content is replaced.

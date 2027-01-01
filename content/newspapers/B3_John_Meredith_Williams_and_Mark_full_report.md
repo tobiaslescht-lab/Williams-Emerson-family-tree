@@ -24,8 +24,8 @@ BNA remained signed in. The archive confirms that John Meredith Williams was cha
 - Coventry Evening Telegraph, 5 September 1956: a Johnny Williams, also named John Meredith Williams, born 1920 and educated at Queen Elizabeth Grammar School, who tested aircraft engines.
 - Other unrelated Meredith Williams results include an alderman in Cardiganshire, a clergyman in Atherstone, and the late farmer Lewis Meredith Williams (Flint & Holywell Chronicle, 19 December 1997).
 
-**Mark J. Williams**
-I found no birth notice, death notice, inquest, accident report or other article that can be linked to him. I searched 1974 into early 1975 for "Mark Williams" with Jean, Meredith, Emerson, died, killed, accident, inquest and BOC, plus "Mark J Williams" and his 1955 birth year. The results that did identify someone were different people: for example, a seven-year-old Mark Williams of Nuneaton (Coventry Evening Telegraph, 22 April 1974), and David Mark Williams of Brecon, aged 19, who received an award after a college fire in 1974.
+**Mark Jonathan Williams**
+A family copy of a newspaper death notice, supplied later, records that Mark Jonathan Williams died on 28 March 1977, aged 21, in a road accident near Bendigo, Australia. The newspaper title is not visible on that copy. The transcription is in newspapers/Mark_Jonathan_Williams_death_notice_1977.md. An earlier British Newspaper Archive search, made before that notice was available, found no birth notice, death notice, inquest, accident report or other article that could be linked to him.
 
 **Other items not found**
 - The 1953 wedding notice, and birth announcements for 1955 and 1957.
@@ -33,4 +33,4 @@ I found no birth notice, death notice, inquest, accident report or other article
 - Any mention naming him with Shaw Wallace in Calcutta, or in Royal Signals, Sherborne or Trinity Hall records from his student years. The searches for "J. M. Williams" with Welsh Development Agency, WDA and chairman in 1980–1990 found nothing relevant.
 
 **Coverage**
-I checked which titles had any results for "Williams" in the periods concerned. The Liverpool Daily Post returned results for 1953–57, 1974 and September–December 1997, as did the Illustrated London News, though the latter had only two results in late 1997. Western Mail and The Tatler returned results only for 1953–57 among those three periods. The London Daily Telegraph returned none for any of them.
+I checked which titles had any results for "Williams" in the periods concerned. The Liverpool Daily Post returned results for 1953–57 and September–December 1997, as did the Illustrated London News, though the latter had only two results in late 1997. Western Mail and The Tatler returned results only for 1953–57 among those three periods. The London Daily Telegraph returned none for any of them.
